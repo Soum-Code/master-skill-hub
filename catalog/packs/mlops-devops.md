@@ -2,7 +2,7 @@
 
 CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management.
 
-54 skill(s). Back to the [catalog](../README.md).
+55 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -30,8 +30,9 @@ CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release m
 | [`huggingface/skills:hf-cloud-sagemaker-deployment-planner`](../skills/huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) | Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS | verified |
 | [`huggingface/skills:hf-cloud-sagemaker-iam-preflight`](../skills/huggingface-skills-hf-cloud-sagemaker-iam-preflight.md) | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any re | verified |
 | [`microsoft/skills:aks-troubleshooting`](../skills/microsoft-skills-aks-troubleshooting.md) | Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled, ImagePullBa | verified |
-| [`microsoft/skills:azure-advisor`](../skills/microsoft-skills-azure-advisor.md) | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". DO NOT USE FOR: fixes (use a | verified |
-| [`microsoft/skills:azure-advisor-actionability`](../skills/microsoft-skills-azure-advisor-actionability.md) | Remediate Azure Advisor recommendations. WHEN: "fix Advisor recommendation". | verified |
+| [`microsoft/skills:azure-advisor`](../skills/microsoft-skills-azure-advisor.md) | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". Unused-resource discovery an | verified |
+| [`microsoft/skills:azure-advisor-actionability`](../skills/microsoft-skills-azure-advisor-actionability.md) | Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resour | verified |
+| [`microsoft/skills:azure-advisor-cost-optimization`](../skills/microsoft-skills-azure-advisor-cost-optimization.md) | Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: "find unused Azure resources", "what resources am I pay | verified |
 | [`microsoft/skills:azure-ai-voicelive-dotnet`](../skills/microsoft-skills-azure-ai-voicelive-dotnet.md) | Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time | verified |
 | [`microsoft/skills:azure-eventgrid-dotnet`](../skills/microsoft-skills-azure-eventgrid-dotnet.md) | Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvent | verified |
 | [`microsoft/skills:azure-eventhub-dotnet`](../skills/microsoft-skills-azure-eventhub-dotnet.md) | Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient), receiving events (EventPr | verified |

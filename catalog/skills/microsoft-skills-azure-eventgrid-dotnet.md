@@ -73,7 +73,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-eventgrid-dotnet`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet --commit 0696600436a9669184ce47e8d8b2ceac62e4bfac --expect-tree 4ed67a7d7854f0ecacf30e95bf859fc73d7f3754dec66a666975c69772786423 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet --commit f03ec5392f7a0f3aca12af47477e92f1edf7b44c --expect-tree 4ed67a7d7854f0ecacf30e95bf859fc73d7f3754dec66a666975c69772786423 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

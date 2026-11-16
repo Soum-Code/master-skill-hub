@@ -35,7 +35,7 @@
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:solo`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/math-proof/skills/solo --commit f75f5b25ae94f4332be4ff5f18435741d2589bdb --expect-tree 3eecbb23f82abab4f715610ff1441d9957718d37d75dded7f48c6798beb9f4fa --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/math-proof/skills/solo --commit b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6 --expect-tree 3eecbb23f82abab4f715610ff1441d9957718d37d75dded7f48c6798beb9f4fa --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -62,7 +62,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:daily-production-report`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit f75f5b25ae94f4332be4ff5f18435741d2589bdb --expect-tree 921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6 --expect-tree 921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

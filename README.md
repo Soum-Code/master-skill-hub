@@ -7,7 +7,7 @@ One skill that picks the right skill. It knows 200+ skills grouped by industry a
 Works in **Claude Code** (global, all projects) and **claude.ai** (upload a zip).
 
 <!-- STATS:START -->
-**743 skills** in 20 packs - 400 candidates awaiting approval - 49 quarantined. Registry updated 2026-11-13.
+**744 skills** in 20 packs - 400 candidates awaiting approval - 50 quarantined. Registry updated 2026-11-16.
 
 | Pack | Skills |
 |---|---|
@@ -15,7 +15,7 @@ Works in **Claude Code** (global, all projects) and **claude.ai** (upload a zip)
 | [Spec-driven Dev Workflow](catalog/packs/dev-workflow.md) | 86 |
 | [AI / ML Engineering](catalog/packs/ai-ml.md) | 72 |
 | [Claude / Skills / Plugin Tooling](catalog/packs/meta-tooling.md) | 65 |
-| [MLOps / DevOps / Cloud](catalog/packs/mlops-devops.md) | 54 |
+| [MLOps / DevOps / Cloud](catalog/packs/mlops-devops.md) | 55 |
 | [Web, Frontend & UI Design](catalog/packs/web-frontend-design.md) | 54 |
 | [Documents, Writing & Content](catalog/packs/docs-content.md) | 36 |
 | [Data & Analytics](catalog/packs/data-analytics.md) | 28 |

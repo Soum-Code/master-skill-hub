@@ -1,6 +1,6 @@
 # Skill catalog
 
-743 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+744 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
@@ -10,7 +10,7 @@
 | [Spec-driven Dev Workflow](packs/dev-workflow.md) | 86 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
 | [AI / ML Engineering](packs/ai-ml.md) | 72 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
 | [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 65 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
-| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 54 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
+| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 55 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
 | [Web, Frontend & UI Design](packs/web-frontend-design.md) | 54 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | [Data & Analytics](packs/data-analytics.md) | 28 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
@@ -54,7 +54,7 @@
 ## Pending review
 
 - [400 candidates](candidates.md) vetted and waiting for a human OK
-- [49 quarantined](quarantine.md) repos that failed vetting
+- [50 quarantined](quarantine.md) repos that failed vetting
 
 ## Everything, A to Z
 
@@ -659,8 +659,9 @@
 | [`microsoft/skills:aks-network-capture`](skills/microsoft-skills-aks-network-capture.md) | careers-jobs | Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: "capture packets on an AKS node", "take |
 | [`microsoft/skills:aks-troubleshooting`](skills/microsoft-skills-aks-troubleshooting.md) | mlops-devops | Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OO |
 | [`microsoft/skills:applicationinsights-web-ts`](skills/microsoft-skills-applicationinsights-web-ts.md) | browser-automation | Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web). Use for Real User Monitoring (RUM) — pa |
-| [`microsoft/skills:azure-advisor`](skills/microsoft-skills-azure-advisor.md) | mlops-devops | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". DO NOT U |
-| [`microsoft/skills:azure-advisor-actionability`](skills/microsoft-skills-azure-advisor-actionability.md) | mlops-devops | Remediate Azure Advisor recommendations. WHEN: "fix Advisor recommendation". |
+| [`microsoft/skills:azure-advisor`](skills/microsoft-skills-azure-advisor.md) | mlops-devops | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". Unused-r |
+| [`microsoft/skills:azure-advisor-actionability`](skills/microsoft-skills-azure-advisor-actionability.md) | mlops-devops | Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT US |
+| [`microsoft/skills:azure-advisor-cost-optimization`](skills/microsoft-skills-azure-advisor-cost-optimization.md) | mlops-devops | Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: "find unused Azure resources", "wha |
 | [`microsoft/skills:azure-ai-agents-persistent-dotnet`](skills/microsoft-skills-azure-ai-agents-persistent-dotnet.md) | ai-ml | Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools. Use for agent CRUD |
 | [`microsoft/skills:azure-ai-document-intelligence-dotnet`](skills/microsoft-skills-azure-ai-document-intelligence-dotnet.md) | ai-ml | Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models. Use for invoic |
 | [`microsoft/skills:azure-ai-openai-dotnet`](skills/microsoft-skills-azure-ai-openai-dotnet.md) | ai-ml | Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcri |

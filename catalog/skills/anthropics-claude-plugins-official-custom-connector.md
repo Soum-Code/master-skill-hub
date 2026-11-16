@@ -59,7 +59,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:custom-connector`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/custom-connector --commit f75f5b25ae94f4332be4ff5f18435741d2589bdb --expect-tree 3920f2f951b1c4e64590d60e5de79761b9a9113cdd69cad1f2001030be35b45d --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/custom-connector --commit b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6 --expect-tree 3920f2f951b1c4e64590d60e5de79761b9a9113cdd69cad1f2001030be35b45d --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -1,6 +1,6 @@
 # azure-advisor
 
-> Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". DO NOT USE FOR: fixes (use azure-advisor-actionability).
+> Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here. DO NOT USE FOR: fixes (use azure-advisor-actionability).
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [microsoft/skills](https://github.com/microsoft/skills) |
 | **License** | MIT |
-| **Size** | 39 lines in SKILL.md, 1 file(s) |
+| **Size** | 53 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
@@ -18,7 +18,7 @@
 
 ## What it says up front
 
-> Prefer Azure Advisor MCP tools. Use their current schemas for parameters and limits; discover unfamiliar parameters rather than inventing them.
+> Prefer Advisor MCP tools over Resource Graph or generic ARM calls. Reuse supplied scope and identifiers; ask only for missing input.
 
 ## How it is structured
 
@@ -30,7 +30,7 @@ The skill's own section headings, in order:
 
 ## What it bundles
 
-- Just the SKILL.md (instructions only, no scripts).
+- reference docs: `references/workflow.md`
 
 ## Permissions and risk notes
 
@@ -38,12 +38,14 @@ The skill's own section headings, in order:
 
 ## Related skills
 
-- [microsoft/skills:azure-advisor-actionability](microsoft-skills-azure-advisor-actionability.md) - Remediate Azure Advisor recommendations. WHEN: "fix Advisor recommendation".
+- [microsoft/skills:azure-advisor-actionability](microsoft-skills-azure-advisor-actionability.md) - Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, 
+- [microsoft/skills:azure-advisor-cost-optimization](microsoft-skills-azure-advisor-cost-optimization.md) - Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. W
+- [microsoft/skills:cost-optimization](microsoft-skills-cost-optimization.md) - Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: "optimize Azure costs", "re
 
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-advisor`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor --commit 0696600436a9669184ce47e8d8b2ceac62e4bfac --expect-tree 451240444e0150e07d25d643e3981354bcb99fa6ce0986e8bc4604f9c5818d36 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor --commit f03ec5392f7a0f3aca12af47477e92f1edf7b44c --expect-tree d9d6ad98fe5e06677c6b5b38ec1e0f5be60c961d3b71ef57c935d234e3715519 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

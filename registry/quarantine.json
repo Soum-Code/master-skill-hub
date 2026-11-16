@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "commit": "a6ea4024767df85ce4f99140d4f12ecfc5a81eb6",
+      "commit": "b861852dda79273bd9d2e01c3160d42e2df510d2",
       "first_seen": "2026-10-24",
       "id": "Egonex-AI/Understand-Anything:understand-domain",
       "repo": "Egonex-AI/Understand-Anything",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "commit": "301b02b12bff98e4688e6984af6556802322bbde",
+      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
       "first_seen": "2026-10-24",
       "id": "addyosmani/agent-skills:source-driven-development",
       "repo": "addyosmani/agent-skills",
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "commit": "02717ef04446b6ef5aa4b8af15bb536d79f42ed0",
+      "commit": "e91a134584eb798bac7fb0379358006a2b63b965",
       "first_seen": "2026-10-24",
       "id": "anthropics/knowledge-work-plugins:nextflow-development",
       "repo": "anthropics/knowledge-work-plugins",
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579",
+      "commit": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
       "first_seen": "2026-10-24",
       "id": "anthropics/skills:claude-api",
       "repo": "anthropics/skills",
@@ -255,7 +255,7 @@
       ]
     },
     {
-      "commit": "e83160c1705a44bcdb83b93be1f55757589662aa",
+      "commit": "7b473ec95451f9b1725c277184fbaf10120e92c8",
       "first_seen": "2026-11-02",
       "id": "career-ops-hq/career-ops:career-ops",
       "repo": "career-ops-hq/career-ops",
@@ -275,7 +275,7 @@
       ]
     },
     {
-      "commit": "2faeda01eaee3bba9c65ac20ab78151371181dfb",
+      "commit": "5622d72c306e2e1d2769321768b78449ff3ab4aa",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:data-scientist",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "commit": "2faeda01eaee3bba9c65ac20ab78151371181dfb",
+      "commit": "5622d72c306e2e1d2769321768b78449ff3ab4aa",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:frontend",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "commit": "2faeda01eaee3bba9c65ac20ab78151371181dfb",
+      "commit": "5622d72c306e2e1d2769321768b78449ff3ab4aa",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:programming",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -353,7 +353,7 @@
       ]
     },
     {
-      "commit": "2faeda01eaee3bba9c65ac20ab78151371181dfb",
+      "commit": "5622d72c306e2e1d2769321768b78449ff3ab4aa",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:ultimate-browsing",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -367,7 +367,7 @@
       ]
     },
     {
-      "commit": "96798cf38736ecdba015a1d2b0521b0c8f8f41dd",
+      "commit": "1f837447b20bb6f0e72d87b80ece1c221c362c7d",
       "first_seen": "2026-10-24",
       "id": "coreyhaines31/marketingskills:directory-submissions",
       "repo": "coreyhaines31/marketingskills",
@@ -401,7 +401,7 @@
       ]
     },
     {
-      "commit": "21be197f100a12b8d0dd9a211cc244c8179f84d3",
+      "commit": "1530598131e773d2dc1bdefa7d28df64a7d6b656",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:claude-code-guide",
       "repo": "davila7/claude-code-templates",
@@ -415,7 +415,7 @@
       ]
     },
     {
-      "commit": "21be197f100a12b8d0dd9a211cc244c8179f84d3",
+      "commit": "1530598131e773d2dc1bdefa7d28df64a7d6b656",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:owasp-security",
       "repo": "davila7/claude-code-templates",
@@ -442,6 +442,44 @@
           "file": "examples/prompt-injection.txt",
           "line": 32,
           "rule": "inj-override",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "first_seen": "2026-11-16",
+      "id": "emilkowalski/skills:ask-sonner",
+      "repo": "emilkowalski/skills",
+      "top_findings": [
+        {
+          "file": "API.md",
+          "line": 60,
+          "rule": "exfil-sink",
+          "severity": "high"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 37,
+          "rule": "exfil-sink",
+          "severity": "high"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 44,
+          "rule": "exfil-sink",
+          "severity": "high"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 84,
+          "rule": "exfil-sink",
+          "severity": "high"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 85,
+          "rule": "exfil-sink",
           "severity": "high"
         }
       ]
@@ -603,7 +641,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-cursor",
       "repo": "nanocoai/nanoclaw",
@@ -623,7 +661,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-dashboard",
       "repo": "nanocoai/nanoclaw",
@@ -637,7 +675,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-iron-proxy",
       "repo": "nanocoai/nanoclaw",
@@ -657,7 +695,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-onecli",
       "repo": "nanocoai/nanoclaw",
@@ -683,7 +721,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-teams",
       "repo": "nanocoai/nanoclaw",
@@ -697,7 +735,7 @@
       ]
     },
     {
-      "commit": "bdfb2f1df70cfa49b7141bb59ec886dbacfbc366",
+      "commit": "b0007a96b5446601a7fc6421507f2830948140e9",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-telegram",
       "repo": "nanocoai/nanoclaw",
@@ -717,7 +755,7 @@
       ]
     },
     {
-      "commit": "07a86b1041531bfa0bec1006d9c0993985fee560",
+      "commit": "beacaae6e1222c4f76ed88c8c1aedd49f55a8f6d",
       "first_seen": "2026-10-24",
       "id": "nexu-io/open-design:docs-page",
       "repo": "nexu-io/open-design",
@@ -837,7 +875,7 @@
       ]
     },
     {
-      "commit": "828257c3037dc7c3c3ec987decc5a603025a0ce5",
+      "commit": "8f1eb06978b026c5434284202c22215792c3071c",
       "first_seen": "2026-10-24",
       "id": "sickn33/agentic-awesome-skills:agent-evaluation",
       "repo": "sickn33/agentic-awesome-skills",
@@ -897,21 +935,21 @@
       ]
     },
     {
-      "commit": "989a98a2fb7978354497df46c4e17101f54ba9a3",
+      "commit": "82d3602e2e43503ffd39c180b2af5f7521fc457b",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:Agent Cost Report",
       "repo": "thedotmack/claude-mem",
       "top_findings": [
         {
           "file": "scripts/tests/test_render.py",
-          "line": 168,
+          "line": 163,
           "rule": "cred-paths",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "989a98a2fb7978354497df46c4e17101f54ba9a3",
+      "commit": "82d3602e2e43503ffd39c180b2af5f7521fc457b",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:do",
       "repo": "thedotmack/claude-mem",
@@ -931,7 +969,7 @@
       ]
     },
     {
-      "commit": "989a98a2fb7978354497df46c4e17101f54ba9a3",
+      "commit": "82d3602e2e43503ffd39c180b2af5f7521fc457b",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:mode-creator",
       "repo": "thedotmack/claude-mem",
@@ -945,7 +983,7 @@
       ]
     },
     {
-      "commit": "989a98a2fb7978354497df46c4e17101f54ba9a3",
+      "commit": "82d3602e2e43503ffd39c180b2af5f7521fc457b",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:openclaw",
       "repo": "thedotmack/claude-mem",
@@ -976,33 +1014,33 @@
         },
         {
           "file": "install.sh",
-          "line": 1495,
+          "line": 597,
           "rule": "exec-remote",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "989a98a2fb7978354497df46c4e17101f54ba9a3",
+      "commit": "82d3602e2e43503ffd39c180b2af5f7521fc457b",
       "first_seen": "2026-11-09",
       "id": "thedotmack/claude-mem:request-progress",
       "repo": "thedotmack/claude-mem",
       "top_findings": [
         {
           "file": "scripts/request-groups.mjs",
-          "line": 3216,
+          "line": 1949,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 3224,
+          "line": 1957,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 3318,
+          "line": 2071,
           "rule": "exfil-sink",
           "severity": "high"
         }
@@ -1029,5 +1067,5 @@
       ]
     }
   ],
-  "updated": "2026-11-13T09:08:55Z"
+  "updated": "2026-11-16T11:23:29Z"
 }

@@ -8,7 +8,7 @@ Pick the pack that matches the task, then open `packs/<pack>.md`.
 | `dev-workflow` Spec-driven Dev Workflow | 86 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
 | `ai-ml` AI / ML Engineering | 72 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
 | `meta-tooling` Claude / Skills / Plugin Tooling | 65 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
-| `mlops-devops` MLOps / DevOps / Cloud | 54 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
+| `mlops-devops` MLOps / DevOps / Cloud | 55 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
 | `web-frontend-design` Web, Frontend & UI Design | 54 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | `docs-content` Documents, Writing & Content | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | `data-analytics` Data & Analytics | 28 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
