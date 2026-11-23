@@ -2,7 +2,7 @@
 
 CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management.
 
-55 skill(s). Back to the [catalog](../README.md).
+59 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -30,6 +30,7 @@ CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release m
 | [`huggingface/skills:hf-cloud-sagemaker-deployment-planner`](../skills/huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) | Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS | verified |
 | [`huggingface/skills:hf-cloud-sagemaker-iam-preflight`](../skills/huggingface-skills-hf-cloud-sagemaker-iam-preflight.md) | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any re | verified |
 | [`microsoft/skills:aks-troubleshooting`](../skills/microsoft-skills-aks-troubleshooting.md) | Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled, ImagePullBa | verified |
+| [`microsoft/skills:assess-observability-health`](../skills/microsoft-skills-assess-observability-health.md) | Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry: failed requests, runtime/tool errors and application | verified |
 | [`microsoft/skills:azure-advisor`](../skills/microsoft-skills-azure-advisor.md) | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". Unused-resource discovery an | verified |
 | [`microsoft/skills:azure-advisor-actionability`](../skills/microsoft-skills-azure-advisor-actionability.md) | Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resour | verified |
 | [`microsoft/skills:azure-advisor-cost-optimization`](../skills/microsoft-skills-azure-advisor-cost-optimization.md) | Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: "find unused Azure resources", "what resources am I pay | verified |
@@ -47,8 +48,11 @@ CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release m
 | [`microsoft/skills:azure-mgmt-apimanagement-dotnet`](../skills/microsoft-skills-azure-mgmt-apimanagement-dotnet.md) | Azure Resource Manager SDK for API Management in .NET. Use for MANAGEMENT PLANE operations: creating/managing APIM services, APIs, products, subscriptions, policies, user | verified |
 | [`microsoft/skills:azure-search-nav`](../skills/microsoft-skills-azure-search-nav.md) | Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Kubernetes, and Microsoft.Compute resources using the a | verified |
 | [`microsoft/skills:cloud-solution-architect`](../skills/microsoft-skills-cloud-solution-architect.md) | Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, reviewing system designs,  | verified |
+| [`microsoft/skills:connect-observability`](../skills/microsoft-skills-connect-observability.md) | Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operational diagnosis request. Confirm  | verified |
 | [`microsoft/skills:debugview`](../skills/microsoft-skills-debugview.md) | Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line. USE FOR: capturing OutputDebugStr | verified |
 | [`microsoft/skills:github-issue-creator`](../skills/microsoft-skills-github-issue-creator.md) | Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or in | verified |
+| [`microsoft/skills:troubleshoot-observability`](../skills/microsoft-skills-troubleshoot-observability.md) | Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency, telemetry, monitoring, alerts, evidence-backed fixe | verified |
+| [`microsoft/skills:verify-observability-fix`](../skills/microsoft-skills-verify-observability-fix.md) | Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using supplied original/post-change evidence and agreed symptom/ | verified |
 | [`openai/skills:gh-address-comments`](../skills/openai-skills-gh-address-comments.md) | Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in. | verified |
 | [`openai/skills:gh-fix-ci`](../skills/openai-skills-gh-fix-ci.md) | Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan | verified |
 | [`openai/skills:netlify-deploy`](../skills/openai-skills-netlify-deploy.md) | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview a | verified |

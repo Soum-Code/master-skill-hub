@@ -35,7 +35,7 @@
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:pirate-skill`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit 4ed06ed0ddc523a6d356a4ad35ddfea331041888 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

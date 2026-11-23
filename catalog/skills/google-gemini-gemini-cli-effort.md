@@ -35,14 +35,10 @@ The skill's own section headings, in order:
 
 - Declares no pre-approved tools; Claude asks as usual.
 
-## Related skills
-
-- [huggingface/skills:hf-mem](huggingface-skills-hf-mem.md) - Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from 
-
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:effort`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort --commit 4ed06ed0ddc523a6d356a4ad35ddfea331041888 --expect-tree bc220c379f1594bf99e9985d75f74835340e71fccb248e0b7b1be976299bd8ce --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree bc220c379f1594bf99e9985d75f74835340e71fccb248e0b7b1be976299bd8ce --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

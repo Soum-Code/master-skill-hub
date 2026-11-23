@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) |
 | **License** | Apache-2.0 |
-| **Size** | 505 lines in SKILL.md, 2 file(s) |
+| **Size** | 507 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
@@ -73,7 +73,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-skills:gemini-api-dev`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-api-dev --commit 87fb0173d36fea4f87de4c3fbd0678cf929c0588 --expect-tree 378d31454158b72459126e970ff58e07aa2915663321635b78986fc52864ce45 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-api-dev --commit c4d0c62c1240e08a90546186bf320600ab6a039a --expect-tree 9177cad84ad79e72f32a69f521fed469488be48c11d370d805bba29b8ea4e015 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

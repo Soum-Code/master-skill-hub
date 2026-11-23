@@ -47,7 +47,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:code_explorer`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer --commit 4ed06ed0ddc523a6d356a4ad35ddfea331041888 --expect-tree 25707ef84500db2c8231ae345d3676eb61dddebfd474bf5e635f3866f8d89f34 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 25707ef84500db2c8231ae345d3676eb61dddebfd474bf5e635f3866f8d89f34 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

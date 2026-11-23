@@ -57,12 +57,12 @@ The skill's own section headings, in order:
 - [huggingface/skills:huggingface-lora-space-builder](huggingface-skills-huggingface-lora-space-builder.md) - Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to crea
 - [huggingface/skills:huggingface-zerogpu](huggingface-skills-huggingface-zerogpu.md) - AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing cod
 - [huggingface/skills:huggingface-community-evals](huggingface-skills-huggingface-community-evals.md) - Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend 
-- [huggingface/skills:hf-mem](huggingface-skills-hf-mem.md) - Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from 
+- [huggingface/skills:hf-mcp](huggingface-skills-hf-mcp.md) - Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch do
 
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-spaces`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit 25910b3d0ba31a2ba102f901cdc9e008c278a69c --expect-tree 96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -43,7 +43,7 @@ The skill's own section headings, in order:
 - [huggingface/skills:hf-mcp](huggingface-skills-hf-mcp.md) - Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch do
 - [huggingface/skills:huggingface-vision-trainer](huggingface-skills-huggingface-vision-trainer.md) - Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classificati
 - [huggingface/skills:huggingface-spaces](huggingface-skills-huggingface-spaces.md) - Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and d
-- [huggingface/skills:hf-mem](huggingface-skills-hf-mem.md) - Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from 
+- [huggingface/skills:hf-mem](huggingface-skills-hf-mem.md) - Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whet
 
 ## Invoke / install
 

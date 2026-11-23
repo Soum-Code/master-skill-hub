@@ -49,7 +49,7 @@ The skill's own section headings, in order:
 - [operations:change-request](operations-change-request.md) - Create a change management request with impact analysis and rollback plan. Use when proposing a system or proc
 - [affaan-m/ECC:production-audit](affaan-m-ecc-production-audit.md) - Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what b
 - [engineering:deploy-checklist](engineering-deploy-checklist.md) - Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migr
-- [affaan-m/ECC:module-regression](affaan-m-ecc-module-regression.md) - Govern cross-module regression in large repositories with a REGRESSION.md ledger that records each module's do
+- [microsoft/skills:verify-observability-fix](microsoft-skills-verify-observability-fix.md) - Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, usin
 
 ## Invoke / install
 

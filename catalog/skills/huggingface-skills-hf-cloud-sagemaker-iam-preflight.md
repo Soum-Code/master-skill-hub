@@ -49,6 +49,7 @@ The skill's own section headings, in order:
 - [huggingface/skills:hf-cloud-python-env-setup](huggingface-skills-hf-cloud-python-env-setup.md) - Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto
 - [huggingface/skills:hf-cloud-serving-image-selection](huggingface-skills-hf-cloud-serving-image-selection.md) - Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this ski
 - [huggingface/skills:hf-cloud-sagemaker-deployment-planner](huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) - Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants t
+- [microsoft/skills:troubleshoot-observability](microsoft-skills-troubleshoot-observability.md) - Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational 
 
 ## Invoke / install
 

@@ -20,7 +20,6 @@
 - `bm:note` - Zero-friction idea capture. Append, list, or promote notes to todos.
 - `bm:remember-access` - Capture or review how this project connects to external systems (GitHub, AWS, npm, SSH, etc.) so future sessions know the auth recipe. Auto-detection hook logs candidate captures to an inbox
 - `google-gemini/gemini-cli:memory` - Expertise in maintaining persistent bot memory, synchronizing with previous sessions via the Task Ledger, and preserving decision logs.
-- `huggingface/skills:hf-mem` - Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub
 - `loop` - Run a prompt or slash command on a recurring interval, or let the model self-pace. Use when the user wants to poll for status or repeat something on a schedule.
 - `productivity:memory-management` - Two-tier memory system that makes Claude a true workplace collaborator. Decodes shorthand, acronyms, nicknames, and internal language so Claude understands requests like a colleague would. C
 - `productivity:start` - Initialize the productivity system and open the dashboard. Use when setting up the plugin for the first time, bootstrapping working memory from your existing task list, or decoding the short

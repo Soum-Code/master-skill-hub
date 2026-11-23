@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-advisor-actionability`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor-actionability --commit f03ec5392f7a0f3aca12af47477e92f1edf7b44c --expect-tree 464e2abc7e5dc7b5633cc55f43df593655df74a36f6edb83e492424f6ceacd57 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor-actionability --commit 47eb3888eb42aef074fcb617931bf6e5934e45d9 --expect-tree 464e2abc7e5dc7b5633cc55f43df593655df74a36f6edb83e492424f6ceacd57 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

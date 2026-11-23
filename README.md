@@ -7,20 +7,20 @@ One skill that picks the right skill. It knows 200+ skills grouped by industry a
 Works in **Claude Code** (global, all projects) and **claude.ai** (upload a zip).
 
 <!-- STATS:START -->
-**744 skills** in 20 packs - 400 candidates awaiting approval - 50 quarantined. Registry updated 2026-11-16.
+**748 skills** in 20 packs - 400 candidates awaiting approval - 55 quarantined. Registry updated 2026-11-23.
 
 | Pack | Skills |
 |---|---|
 | [Software Development](catalog/packs/software-dev.md) | 130 |
 | [Spec-driven Dev Workflow](catalog/packs/dev-workflow.md) | 86 |
-| [AI / ML Engineering](catalog/packs/ai-ml.md) | 72 |
+| [AI / ML Engineering](catalog/packs/ai-ml.md) | 73 |
 | [Claude / Skills / Plugin Tooling](catalog/packs/meta-tooling.md) | 65 |
-| [MLOps / DevOps / Cloud](catalog/packs/mlops-devops.md) | 55 |
+| [MLOps / DevOps / Cloud](catalog/packs/mlops-devops.md) | 59 |
 | [Web, Frontend & UI Design](catalog/packs/web-frontend-design.md) | 54 |
 | [Documents, Writing & Content](catalog/packs/docs-content.md) | 36 |
 | [Data & Analytics](catalog/packs/data-analytics.md) | 28 |
-| [Productivity & Automation](catalog/packs/productivity-automation.md) | 26 |
 | [Operations & Business](catalog/packs/operations-business.md) | 25 |
+| [Productivity & Automation](catalog/packs/productivity-automation.md) | 25 |
 | [Browser & Web Automation](catalog/packs/browser-automation.md) | 24 |
 | [Communication & Collaboration](catalog/packs/communication-collab.md) | 22 |
 | [Product Management](catalog/packs/product-mgmt.md) | 21 |

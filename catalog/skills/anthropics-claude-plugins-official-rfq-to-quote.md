@@ -56,7 +56,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:rfq-to-quote`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6 --expect-tree 5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

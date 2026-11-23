@@ -38,6 +38,10 @@ The skill's own section headings, in order:
 
 - Declares no pre-approved tools; Claude asks as usual.
 
+## Related skills
+
+- [microsoft/skills:connect-observability](microsoft-skills-connect-observability.md) - Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring,
+
 ## Invoke / install
 
 - Invoke: `/affaan-m/ECC:enterprise-agent-ops`

@@ -63,7 +63,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:supplier-quote-request`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-quote-request --commit b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6 --expect-tree 16fd900ef402294ad32f59a53848ddffac9f683e7e343f248c0f6c04978babe3 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-quote-request --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 16fd900ef402294ad32f59a53848ddffac9f683e7e343f248c0f6c04978babe3 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -2,7 +2,7 @@
 
 LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research.
 
-72 skill(s). Back to the [catalog](../README.md).
+73 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -53,6 +53,7 @@ LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML rese
 | [`google-gemini/gemini-cli:behavioral-evals`](../skills/google-gemini-gemini-cli-behavioral-evals.md) | Guidance for creating, running, fixing, and promoting behavioral evaluations. Use when verifying agent decision logic, debugging failures, debugging prompt steering, or a | verified |
 | [`huggingface/skills:hf-cloud-serving-image-selection`](../skills/huggingface-skills-hf-cloud-serving-image-selection.md) | Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint  | verified |
 | [`huggingface/skills:hf-mcp`](../skills/huggingface-skills-hf-mcp.md) | Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI t | verified |
+| [`huggingface/skills:hf-mem`](../skills/huggingface-skills-hf-mem.md) | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. Use when  | verified |
 | [`huggingface/skills:huggingface-community-evals`](../skills/huggingface-skills-huggingface-community-evals.md) | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Tran | verified |
 | [`huggingface/skills:huggingface-datasets`](../skills/huggingface-skills-huggingface-datasets.md) | Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read  | verified |
 | [`huggingface/skills:huggingface-gradio`](../skills/huggingface-skills-huggingface-gradio.md) | Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots. | verified |

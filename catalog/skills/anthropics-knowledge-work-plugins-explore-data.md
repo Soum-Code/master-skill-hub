@@ -61,7 +61,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:explore-data`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/explore-data --commit e91a134584eb798bac7fb0379358006a2b63b965 --expect-tree 9649b241a0b2341307ea4268631f874005299390a00d864e88dfce298ad6d48d --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/explore-data --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 9649b241a0b2341307ea4268631f874005299390a00d864e88dfce298ad6d48d --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

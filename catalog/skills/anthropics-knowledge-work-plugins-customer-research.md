@@ -61,7 +61,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:customer-research`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-research --commit e91a134584eb798bac7fb0379358006a2b63b965 --expect-tree 235eb88d75ff71105bbbf1a2a2b6723acf1c53d58fc95328bcf6e06a64b75d61 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-research --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 235eb88d75ff71105bbbf1a2a2b6723acf1c53d58fc95328bcf6e06a64b75d61 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

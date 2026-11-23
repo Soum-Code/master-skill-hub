@@ -55,7 +55,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:deploy-to-vercel`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/deploy-to-vercel --commit 1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62 --expect-tree 09741b0ee68e9deb9d32f3c89a4f3a41d1b56ec518fe78b2ac71349357a7ae96 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/deploy-to-vercel --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree 09741b0ee68e9deb9d32f3c89a4f3a41d1b56ec518fe78b2ac71349357a7ae96 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

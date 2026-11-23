@@ -1,6 +1,6 @@
 # Skill catalog
 
-744 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+748 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
@@ -8,14 +8,14 @@
 |---|---|---|
 | [Software Development](packs/software-dev.md) | 130 | Writing, reviewing, debugging, testing and architecting code across languages. |
 | [Spec-driven Dev Workflow](packs/dev-workflow.md) | 86 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
-| [AI / ML Engineering](packs/ai-ml.md) | 72 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
+| [AI / ML Engineering](packs/ai-ml.md) | 73 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
 | [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 65 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
-| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 55 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
+| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 59 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
 | [Web, Frontend & UI Design](packs/web-frontend-design.md) | 54 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | [Data & Analytics](packs/data-analytics.md) | 28 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
-| [Productivity & Automation](packs/productivity-automation.md) | 26 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Operations & Business](packs/operations-business.md) | 25 | Process design, capacity planning, vendor management, status reports, change management. |
+| [Productivity & Automation](packs/productivity-automation.md) | 25 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Browser & Web Automation](packs/browser-automation.md) | 24 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
 | [Communication & Collaboration](packs/communication-collab.md) | 22 | Slack, email, meetings, standups, internal comms, stakeholder updates, briefings. |
 | [Product Management](packs/product-mgmt.md) | 21 | PRDs, roadmaps, specs, sprint planning, stakeholder updates, user research synthesis. |
@@ -54,7 +54,7 @@
 ## Pending review
 
 - [400 candidates](candidates.md) vetted and waiting for a human OK
-- [50 quarantined](quarantine.md) repos that failed vetting
+- [55 quarantined](quarantine.md) repos that failed vetting
 
 ## Everything, A to Z
 
@@ -619,7 +619,7 @@
 | [`huggingface/skills:hf-cloud-sagemaker-iam-preflight`](skills/huggingface-skills-hf-cloud-sagemaker-iam-preflight.md) | mlops-devops | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, tra |
 | [`huggingface/skills:hf-cloud-serving-image-selection`](skills/huggingface-skills-hf-cloud-serving-image-selection.md) | ai-ml | Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a |
 | [`huggingface/skills:hf-mcp`](skills/huggingface-skills-hf-mcp.md) | ai-ml | Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use G |
-| [`huggingface/skills:hf-mem`](skills/huggingface-skills-hf-mem.md) | productivity-automation | Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub |
+| [`huggingface/skills:hf-mem`](skills/huggingface-skills-hf-mem.md) | ai-ml | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downl |
 | [`huggingface/skills:huggingface-community-evals`](skills/huggingface-skills-huggingface-community-evals.md) | ai-ml | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing |
 | [`huggingface/skills:huggingface-datasets`](skills/huggingface-skills-huggingface-datasets.md) | ai-ml | Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download par |
 | [`huggingface/skills:huggingface-gradio`](skills/huggingface-skills-huggingface-gradio.md) | ai-ml | Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots. |
@@ -659,6 +659,7 @@
 | [`microsoft/skills:aks-network-capture`](skills/microsoft-skills-aks-network-capture.md) | careers-jobs | Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: "capture packets on an AKS node", "take |
 | [`microsoft/skills:aks-troubleshooting`](skills/microsoft-skills-aks-troubleshooting.md) | mlops-devops | Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OO |
 | [`microsoft/skills:applicationinsights-web-ts`](skills/microsoft-skills-applicationinsights-web-ts.md) | browser-automation | Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web). Use for Real User Monitoring (RUM) — pa |
+| [`microsoft/skills:assess-observability-health`](skills/microsoft-skills-assess-observability-health.md) | mlops-devops | Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry: failed requests, runtime/tool er |
 | [`microsoft/skills:azure-advisor`](skills/microsoft-skills-azure-advisor.md) | mlops-devops | Use Azure Advisor. WHEN: "show recommendations", "top Advisor actions", "prioritize recommendations", "service retirements", "update status". Unused-r |
 | [`microsoft/skills:azure-advisor-actionability`](skills/microsoft-skills-azure-advisor-actionability.md) | mlops-devops | Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT US |
 | [`microsoft/skills:azure-advisor-cost-optimization`](skills/microsoft-skills-azure-advisor-cost-optimization.md) | mlops-devops | Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: "find unused Azure resources", "wha |
@@ -680,6 +681,7 @@
 | [`microsoft/skills:azure-mgmt-apimanagement-dotnet`](skills/microsoft-skills-azure-mgmt-apimanagement-dotnet.md) | mlops-devops | Azure Resource Manager SDK for API Management in .NET. Use for MANAGEMENT PLANE operations: creating/managing APIM services, APIs, products, subscript |
 | [`microsoft/skills:azure-search-nav`](skills/microsoft-skills-azure-search-nav.md) | mlops-devops | Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Kubernetes, and Microsoft.Compute r |
 | [`microsoft/skills:cloud-solution-architect`](skills/microsoft-skills-cloud-solution-architect.md) | mlops-devops | Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, review |
+| [`microsoft/skills:connect-observability`](skills/microsoft-skills-connect-observability.md) | mlops-devops | Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operational diagnos |
 | [`microsoft/skills:continual-learning`](skills/microsoft-skills-continual-learning.md) | ai-ml | Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructur |
 | [`microsoft/skills:copilot-sdk`](skills/microsoft-skills-copilot-sdk.md) | meta-tooling | Build applications powered by GitHub Copilot using the Copilot SDK. Use when creating programmatic integrations with Copilot across Node.js/TypeScript |
 | [`microsoft/skills:cost-analysis`](skills/microsoft-skills-cost-analysis.md) | data-analytics | Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: "Azure cost breakdown", "most expensive resources", "why did my bill increase", " |
@@ -694,6 +696,8 @@
 | [`microsoft/skills:microsoft-docs`](skills/microsoft-skills-microsoft-docs.md) | software-dev | Understand Microsoft technologies by querying official documentation. Use whenever the user asks how something works, wants tutorials, needs configura |
 | [`microsoft/skills:podcast-generation`](skills/microsoft-skills-podcast-generation.md) | ai-ml | Generate AI-powered podcast-style audio narratives using Azure OpenAI's GPT Realtime Mini model via WebSocket. Use when building text-to-speech featur |
 | [`microsoft/skills:skill-creator`](skills/microsoft-skills-skill-creator.md) | meta-tooling | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skills or updat |
+| [`microsoft/skills:troubleshoot-observability`](skills/microsoft-skills-troubleshoot-observability.md) | mlops-devops | Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency, telemetry, monitoring, alerts,  |
+| [`microsoft/skills:verify-observability-fix`](skills/microsoft-skills-verify-observability-fix.md) | mlops-devops | Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using supplied original/post-change evidence |
 | [`modelcontextprotocol/specification:draft-sep`](skills/modelcontextprotocol-specification-draft-sep.md) | ai-ml | Research and draft a Specification Enhancement Proposal following the MCP SEP governance process |
 | [`modelcontextprotocol/specification:search-mcp-github`](skills/modelcontextprotocol-specification-search-mcp-github.md) | ai-ml | Search MCP PRs, issues, and discussions across the modelcontextprotocol GitHub org |
 | [`modern-web-guidance:chrome-extensions`](skills/modern-web-guidance-chrome-extensions.md) | browser-automation | Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Ch |

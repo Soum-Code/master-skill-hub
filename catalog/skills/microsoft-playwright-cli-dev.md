@@ -34,7 +34,7 @@
 ## Invoke / install
 
 - Invoke: `/microsoft/playwright-cli:dev`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path .claude/skills/dev --commit b21724888b8100b05ef8dee3a92f2bb03bf4dcde --expect-tree 85de6010a0e1eb5827f856c9caabf92252d3a8f5308bcc72f457435b9cdf20cf --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path .claude/skills/dev --commit c872a33cec77fa03c28fa7c6d1ad99d15d04ce42 --expect-tree 85de6010a0e1eb5827f856c9caabf92252d3a8f5308bcc72f457435b9cdf20cf --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -2,7 +2,7 @@
 
 Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows.
 
-26 skill(s). Back to the [catalog](../README.md).
+25 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -26,7 +26,6 @@ Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal 
 | [`bm:note`](../skills/bm-note.md) | Zero-friction idea capture. Append, list, or promote notes to todos. | installed |
 | [`bm:remember-access`](../skills/bm-remember-access.md) | Capture or review how this project connects to external systems (GitHub, AWS, npm, SSH, etc.) so future sessions know the auth recipe. Auto-detection hook logs candidate  | installed |
 | [`google-gemini/gemini-cli:memory`](../skills/google-gemini-gemini-cli-memory.md) | Expertise in maintaining persistent bot memory, synchronizing with previous sessions via the Task Ledger, and preserving decision logs. | verified |
-| [`huggingface/skills:hf-mem`](../skills/huggingface-skills-hf-mem.md) | Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub | verified |
 | [`loop`](../skills/loop.md) | Run a prompt or slash command on a recurring interval, or let the model self-pace. Use when the user wants to poll for status or repeat something on a schedule. | installed |
 | [`productivity:memory-management`](../skills/productivity-memory-management.md) | Two-tier memory system that makes Claude a true workplace collaborator. Decodes shorthand, acronyms, nicknames, and internal language so Claude understands requests like  | installed |
 | [`productivity:start`](../skills/productivity-start.md) | Initialize the productivity system and open the dashboard. Use when setting up the plugin for the first time, bootstrapping working memory from your existing task list, o | installed |

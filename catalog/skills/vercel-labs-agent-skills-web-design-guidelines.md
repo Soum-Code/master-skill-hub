@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | **License** | not declared |
-| **Size** | 40 lines in SKILL.md, 1 file(s) |
+| **Size** | 52 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
@@ -22,11 +22,12 @@ The skill's own section headings, in order:
 
 - How It Works
 - Guidelines Source
+- Updating the Guidelines
 - Usage
 
 ## What it bundles
 
-- Just the SKILL.md (instructions only, no scripts).
+- reference docs: `references/command.md`
 
 ## Permissions and risk notes
 
@@ -42,7 +43,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:web-design-guidelines`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/web-design-guidelines --commit 1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62 --expect-tree f0fac2445cc43534f55ae7c643abd701626758877ae8a554f44eec852c1c3f7e --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/web-design-guidelines --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree c8c8b82a1882e807d82c1fa91c93df02e8926fc2f3a7a6a0674b63d9cec12953 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

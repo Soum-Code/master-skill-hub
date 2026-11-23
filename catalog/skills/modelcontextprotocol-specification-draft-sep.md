@@ -44,7 +44,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/modelcontextprotocol/specification:draft-sep`
-- Install: `python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/draft-sep --commit ac00313ff7f5e9f47b0e0d1ebdf9c0ad6411380b --expect-tree fec1b24c444d6c5f203558520dc576182b8c9fa083c4875e1cd1baa5b836aa81 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/draft-sep --commit 1c5f400671ba9ac6d558de907b815be4d2c37548 --expect-tree fec1b24c444d6c5f203558520dc576182b8c9fa083c4875e1cd1baa5b836aa81 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -43,7 +43,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-browser:derive-client`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/derive-client --commit 53384771fbafc261ba67608ac806dd5aa70b84f0 --expect-tree e273d097f16b703e6a2f9ef2b80b027e9278338733790f891ddd9601b9d12839 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/derive-client --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree e273d097f16b703e6a2f9ef2b80b027e9278338733790f891ddd9601b9d12839 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

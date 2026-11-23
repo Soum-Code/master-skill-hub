@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/skills:triage`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/triage/skills/triage --commit 50894c1d98bc45ca1ab127213e59d6525065b5e7 --expect-tree 2dc5c97171c4c43acc342a60a299143ffbcbf3cbb2d361c16801299e4b9fdee9 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/triage/skills/triage --commit 57217cf86ba38148a57af9e90d14a4c049558330 --expect-tree 2dc5c97171c4c43acc342a60a299143ffbcbf3cbb2d361c16801299e4b9fdee9 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

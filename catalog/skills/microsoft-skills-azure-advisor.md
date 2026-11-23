@@ -40,12 +40,13 @@ The skill's own section headings, in order:
 
 - [microsoft/skills:azure-advisor-actionability](microsoft-skills-azure-advisor-actionability.md) - Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, 
 - [microsoft/skills:azure-advisor-cost-optimization](microsoft-skills-azure-advisor-cost-optimization.md) - Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. W
+- [microsoft/skills:troubleshoot-observability](microsoft-skills-troubleshoot-observability.md) - Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational 
 - [microsoft/skills:cost-optimization](microsoft-skills-cost-optimization.md) - Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: "optimize Azure costs", "re
 
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-advisor`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor --commit f03ec5392f7a0f3aca12af47477e92f1edf7b44c --expect-tree d9d6ad98fe5e06677c6b5b38ec1e0f5be60c961d3b71ef57c935d234e3715519 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor --commit 47eb3888eb42aef074fcb617931bf6e5934e45d9 --expect-tree d9d6ad98fe5e06677c6b5b38ec1e0f5be60c961d3b71ef57c935d234e3715519 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

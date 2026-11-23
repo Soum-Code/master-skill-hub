@@ -1,6 +1,6 @@
-# Weekly skill discovery - 2026-11-16
+# Weekly skill discovery - 2026-11-23
 
-Vetted **60** repositories from **1026** mentions. **123** auto-verified (trusted owner + clean vet), **609** new candidates, **26** quarantined.
+Vetted **60** repositories from **983** mentions. **144** auto-verified (trusted owner + clean vet), **765** new candidates, **30** quarantined.
 
 ## Auto-verified this week
 
@@ -53,205 +53,270 @@ Ranked by impact (stars, velocity, cross-source mentions) + novelty vs what you 
 
 | Rank | Skill | Pack | Stars | Vet | Why not auto | Approve |
 |---|---|---|---|---|---|---|
-| 130.57 | [morluto/rea:rea-ci-tests-audit](https://github.com/morluto/rea/tree/4ea24b6f8e63081ec5077c8e88370a8632aeeb0c/.agents/skills/rea-ci-tests-audit) | software-dev | 463000 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-ci-tests-audit` |
-| 128.17 | [morluto/rea:rea-analysis-optimization](https://github.com/morluto/rea/tree/4ea24b6f8e63081ec5077c8e88370a8632aeeb0c/.agents/skills/rea-analysis-optimization) | operations-business | 463000 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-analysis-optimization` |
-| 127.25 | [morluto/rea:rea-changelog-update](https://github.com/morluto/rea/tree/4ea24b6f8e63081ec5077c8e88370a8632aeeb0c/.agents/skills/rea-changelog-update) | mlops-devops | 463000 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-changelog-update` |
-| 126.93 | [tt-a1i/archify:archify](https://github.com/tt-a1i/archify/tree/a7ed6fd6657da90414831d1d42cf95987188750c/archify) | software-dev | 97000 | review 78 | owner not on trusted list; vet verdict REVIEW | `promote tt-a1i/archify:archify` |
-| 125.81 | [morluto/rea:rea-tool-design](https://github.com/morluto/rea/tree/4ea24b6f8e63081ec5077c8e88370a8632aeeb0c/.agents/skills/rea-tool-design) | software-dev | 463000 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-tool-design` |
-| 125.17 | [K-Dense-AI/claude-scientific-skills:clinical-decision-support](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/clinical-decision-support) | ai-ml | 57397 | pass 100 | owner not on trusted list | `promote K-Dense-AI/claude-scientific-skills:clinical-decision-support` |
-| 125.17 | [K-Dense-AI/scientific-agent-skills:clinical-decision-support](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/clinical-decision-support) | ai-ml | 57397 | pass 100 | owner not on trusted list | `promote K-Dense-AI/scientific-agent-skills:clinical-decision-support` |
-| 122.87 | [cathrynlavery/diagram-design:diagram-design](https://github.com/cathrynlavery/diagram-design/tree/f6db0decea96de66b901331a0f79a8d4b147ebae/skills/diagram-design) | software-dev | 67517 | review 88 | owner not on trusted list; vet verdict REVIEW | `promote cathrynlavery/diagram-design:diagram-design` |
-| 122.23 | [K-Dense-AI/claude-scientific-skills:autoskill](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/autoskill) | operations-business | 57397 | pass 96 | owner not on trusted list | `promote K-Dense-AI/claude-scientific-skills:autoskill` |
-| 122.23 | [K-Dense-AI/scientific-agent-skills:autoskill](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/autoskill) | operations-business | 57397 | pass 96 | owner not on trusted list | `promote K-Dense-AI/scientific-agent-skills:autoskill` |
-| 122.03 | [code-yeongyu/oh-my-openagent:opencode-qa](https://github.com/code-yeongyu/oh-my-openagent/tree/5622d72c306e2e1d2769321768b78449ff3ab4aa/.agents/skills/opencode-qa) | meta-tooling | 70939 | review 90 | owner not on trusted list; vet verdict REVIEW | `promote code-yeongyu/oh-my-openagent:opencode-qa` |
-| 121.88 | [K-Dense-AI/claude-scientific-skills:etetoolkit](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/etetoolkit) | ai-ml | 57397 | pass 98 | owner not on trusted list | `promote K-Dense-AI/claude-scientific-skills:etetoolkit` |
-| 121.88 | [K-Dense-AI/scientific-agent-skills:etetoolkit](https://github.com/K-Dense-AI/scientific-agent-skills/tree/ec59a29a03d5c40f73ab40878df04860bc00e876/skills/etetoolkit) | ai-ml | 57397 | pass 98 | owner not on trusted list | `promote K-Dense-AI/scientific-agent-skills:etetoolkit` |
-| 121.73 | [code-yeongyu/oh-my-openagent:codex-qa](https://github.com/code-yeongyu/oh-my-openagent/tree/5622d72c306e2e1d2769321768b78449ff3ab4aa/.agents/skills/codex-qa) | meta-tooling | 70939 | pass 100 | owner not on trusted list | `promote code-yeongyu/oh-my-openagent:codex-qa` |
-| 121.65 | [code-yeongyu/oh-my-openagent:coding-agent-sessions](https://github.com/code-yeongyu/oh-my-openagent/tree/5622d72c306e2e1d2769321768b78449ff3ab4aa/packages/shared-skills/skills/coding-agent-sessions) | productivity-automation | 70939 | review 80 | owner not on trusted list; vet verdict REVIEW | `promote code-yeongyu/oh-my-openagent:coding-agent-sessions` |
+| 127.68 | [morluto/rea:rea-ci-tests-audit](https://github.com/morluto/rea/tree/2e98c70c911f5062bad2e3045e557f90cf886d54/.agents/skills/rea-ci-tests-audit) | software-dev | 474929 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-ci-tests-audit` |
+| 125.28 | [morluto/rea:rea-analysis-optimization](https://github.com/morluto/rea/tree/2e98c70c911f5062bad2e3045e557f90cf886d54/.agents/skills/rea-analysis-optimization) | operations-business | 474929 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-analysis-optimization` |
+| 125.23 | [K-Dense-AI/claude-scientific-skills:clinical-decision-support](https://github.com/K-Dense-AI/scientific-agent-skills/tree/c21d13b3cc2894680229ba9959a53281acb9200e/skills/clinical-decision-support) | ai-ml | 58186 | pass 100 | owner not on trusted list | `promote K-Dense-AI/claude-scientific-skills:clinical-decision-support` |
+| 125.23 | [K-Dense-AI/scientific-agent-skills:clinical-decision-support](https://github.com/K-Dense-AI/scientific-agent-skills/tree/c21d13b3cc2894680229ba9959a53281acb9200e/skills/clinical-decision-support) | ai-ml | 58185 | pass 100 | owner not on trusted list | `promote K-Dense-AI/scientific-agent-skills:clinical-decision-support` |
+| 124.36 | [morluto/rea:rea-changelog-update](https://github.com/morluto/rea/tree/2e98c70c911f5062bad2e3045e557f90cf886d54/.agents/skills/rea-changelog-update) | mlops-devops | 474929 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-changelog-update` |
+| 123.66 | [code-yeongyu/oh-my-openagent:omo-relay](https://github.com/code-yeongyu/oh-my-openagent/tree/9aca04de8ce47898a5c1f7ecf51f7a5e2f9c95d0/packages/omo-senpi/skills/omo-relay) | ai-ml | 71075 | pass 100 | owner not on trusted list | `promote code-yeongyu/oh-my-openagent:omo-relay` |
+| 123.57 | [mattpocock/skills:wizard](https://github.com/mattpocock/skills/tree/abeeaf95660ba9e8b7c753eb38f441ca707a8823/skills/engineering/wizard) | mlops-devops | 331013 | pass 100 | owner not on trusted list | `promote mattpocock/skills:wizard` |
+| 122.95 | [mattpocock/skills:git-guardrails-claude-code](https://github.com/mattpocock/skills/tree/abeeaf95660ba9e8b7c753eb38f441ca707a8823/skills/misc/git-guardrails-claude-code) | ai-ml | 331013 | pass 92 | owner not on trusted list | `promote mattpocock/skills:git-guardrails-claude-code` |
+| 122.92 | [morluto/rea:rea-tool-design](https://github.com/morluto/rea/tree/2e98c70c911f5062bad2e3045e557f90cf886d54/.agents/skills/rea-tool-design) | software-dev | 474929 | pass 100 | owner not on trusted list | `promote morluto/rea:rea-tool-design` |
+| 122.81 | [cathrynlavery/diagram-design:diagram-design](https://github.com/cathrynlavery/diagram-design/tree/0eeda75a708f419560d5e032693618bb9954f17b/skills/diagram-design) | software-dev | 70676 | review 86 | owner not on trusted list; vet verdict REVIEW | `promote cathrynlavery/diagram-design:diagram-design` |
+| 122.67 | [vercel-labs/agent-skills:vercel-optimize](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/vercel-optimize) | software-dev | 34780 | review 84 | vet verdict REVIEW | `promote vercel-labs/agent-skills:vercel-optimize` |
+| 122.32 | [tt-a1i/archify:archify-pr](https://github.com/tt-a1i/archify/tree/3ca198d867ce4b616332f846ff66e5c8e5e60f95/archify-pr) | mlops-devops | 98964 | pass 90 | owner not on trusted list | `promote tt-a1i/archify:archify-pr` |
+| 122.29 | [K-Dense-AI/claude-scientific-skills:autoskill](https://github.com/K-Dense-AI/scientific-agent-skills/tree/c21d13b3cc2894680229ba9959a53281acb9200e/skills/autoskill) | operations-business | 58186 | pass 96 | owner not on trusted list | `promote K-Dense-AI/claude-scientific-skills:autoskill` |
+| 122.29 | [K-Dense-AI/scientific-agent-skills:autoskill](https://github.com/K-Dense-AI/scientific-agent-skills/tree/c21d13b3cc2894680229ba9959a53281acb9200e/skills/autoskill) | operations-business | 58185 | pass 96 | owner not on trusted list | `promote K-Dense-AI/scientific-agent-skills:autoskill` |
+| 122.04 | [code-yeongyu/oh-my-openagent:opencode-qa](https://github.com/code-yeongyu/oh-my-openagent/tree/9aca04de8ce47898a5c1f7ecf51f7a5e2f9c95d0/.agents/skills/opencode-qa) | meta-tooling | 71075 | review 90 | owner not on trusted list; vet verdict REVIEW | `promote code-yeongyu/oh-my-openagent:opencode-qa` |
 
 ## Upstream changes to skills you already pin
 
-- google-gemini/gemini-cli:async-pr-review: upstream moved to 4ed06ed0, clean, but ships scripts; pinned version kept until you re-approve
-- google-gemini/gemini-cli:behavioral-evals: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:ci: upstream moved to 4ed06ed0, clean, but ships scripts; pinned version kept until you re-approve
-- google-gemini/gemini-cli:code-reviewer: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:docs-changelog: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:github-issue-creator: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:pr-address-comments: upstream moved to 4ed06ed0, clean, but ships scripts; pinned version kept until you re-approve
-- google-gemini/gemini-cli:pr-creator: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:review-duplication: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:string-reviewer: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:tui-tester: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:pirate-skill: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:critique: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:memory: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:metrics: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:prs: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:skill-creator: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:code_explorer: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:effort: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- google-gemini/gemini-cli:spec_generator: b9776560 -> 4ed06ed0 (clean, trusted; re-pinned)
-- anthropics/skills:academy-guide: 2c5958ec -> 1780c5e5 (clean, trusted; re-pinned)
-- anthropics/skills:discernment-nudge: 2c5958ec -> 1780c5e5 (clean, trusted; re-pinned)
-- anthropics/skills:docx: upstream moved to 1780c5e5, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/skills:pptx: upstream moved to 1780c5e5, clean, but ships scripts; pinned version kept until you re-approve
-- vercel-labs/agent-browser:agentcore: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:derive-client: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:dogfood: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:electron: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:modern-web-guidance: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:slack: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:vercel: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:vercel-sandbox: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:webmcp-gen: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- vercel-labs/agent-browser:agent-browser: 4720bc3d -> 53384771 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:access: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:configure: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:faq: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:hackathon: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:maturity: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:office-hours: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:patterns: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:routines: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:breakdown-diagnosis: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:breakdown-to-next-report: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:custom-connector: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:customer-inquiry-intake: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:daily-production-report: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:data-consolidate: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:design-space-explore: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:inspection-to-capa: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:morning-plant-pulse: upstream moved to b5b01ac4, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/claude-plugins-official:ncr-writeup: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:quote-build: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:rfq-to-quote: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:root-cause-capa: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:supplier-escape-to-alternate-source: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:supplier-quote-request: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:trade-study-report: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:claude-md-improver: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:claude-security: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:cardputer-buddy: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:m5-onboard: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:writing-hookify-rules: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/claude-plugins-official:math-olympiad: upstream moved to b5b01ac4, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/claude-plugins-official:siege: upstream moved to b5b01ac4, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/claude-plugins-official:solo: f75f5b25 -> b5b01ac4 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:instrument-data-to-allotrope: upstream moved to e91a1345, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/knowledge-work-plugins:scientific-problem-selection: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:scvi-tools: upstream moved to e91a1345, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/knowledge-work-plugins:single-cell-rna-qc: upstream moved to e91a1345, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/knowledge-work-plugins:start: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:customer-escalation: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:customer-research: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:draft-response: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:kb-article: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:ticket-triage: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:analyze: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:build-dashboard: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:create-viz: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:data-context-extractor: upstream moved to e91a1345, clean, but ships scripts; pinned version kept until you re-approve
-- anthropics/knowledge-work-plugins:data-visualization: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:explore-data: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:sql-queries: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:statistical-analysis: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:validate-data: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:write-query: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:accessibility-review: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:design-critique: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:design-handoff: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:design-system: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:research-synthesis: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:user-research: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- anthropics/knowledge-work-plugins:ux-copy: 02717ef0 -> e91a1345 (clean, trusted; re-pinned)
-- microsoft/skills:applicationinsights-web-ts: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:cloud-solution-architect: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:continual-learning: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:copilot-sdk: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:debugview: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:entra-agent-id: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:frontend-design-review: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:github-issue-creator: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:kql: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:microsoft-docs: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:podcast-generation: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:skill-creator: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:aks-cost-optimization: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:aks-gpu-inference: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:aks-known-issues: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:aks-network-capture: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:aks-troubleshooting: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:azure-search-nav: upstream moved to f03ec539, clean, but ships scripts; pinned version kept until you re-approve
-- microsoft/skills:azure-advisor: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-advisor-actionability: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:cost-analysis: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:cost-estimation: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:cost-governance: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:cost-optimization: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-kusto-graph: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-kusto-irql: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-kusto-irql-graph: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-local: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-local-multi-rack: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-ai-agents-persistent-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-ai-document-intelligence-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-ai-openai-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-ai-projects-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-ai-voicelive-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-eventgrid-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-eventhub-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-identity-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- microsoft/skills:azure-maps-search-dotnet: 06966004 -> f03ec539 (clean, trusted; re-pinned)
-- tt-a1i/archify:simplify-codebase: upstream moved to a7ed6fd6 but is now PASS (owner not on trusted list); pinned version kept
-- vercel-labs/skills:find-skills: d3701c11 -> 50894c1d (clean, trusted; re-pinned)
-- vercel-labs/skills:pr-labeling: d3701c11 -> 50894c1d (clean, trusted; re-pinned)
-- vercel-labs/skills:triage: d3701c11 -> 50894c1d (clean, trusted; re-pinned)
-- microsoft/playwright-cli:playwright-cli: 4bc00fb7 -> b2172488 (clean, trusted; re-pinned)
-- microsoft/playwright-cli:dev: 4bc00fb7 -> b2172488 (clean, trusted; re-pinned)
-- google-gemini/gemini-skills:gemini-api-dev: 7cfc690b -> 87fb0173 (clean, trusted; re-pinned)
-- google-gemini/gemini-skills:gemini-live-api-dev: 7cfc690b -> 87fb0173 (clean, trusted; re-pinned)
-- google-gemini/gemini-skills:gemini-omni-flash-api: upstream moved to 87fb0173, clean, but ships scripts; pinned version kept until you re-approve
-- modelcontextprotocol/specification:draft-sep: 222640c8 -> ac00313f (clean, trusted; re-pinned)
-- modelcontextprotocol/specification:search-mcp-github: 222640c8 -> ac00313f (clean, trusted; re-pinned)
+- affaan-m/ECC:accessibility: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-architecture-audit: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-eval: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-harness-construction: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-introspection-debugging: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-payment-x402: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-runtime-gateway-smoke-test: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-security-hardening: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-self-evaluation: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agent-sort: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agentic-engineering: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:agentic-os: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:ai-first-engineering: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:ai-regression-testing: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:android-clean-architecture: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:angular-developer: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:api-connector-builder: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:api-design: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:architecture-decision-records: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:article-writing: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:automation-audit-ops: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:autonomous-agent-harness: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:autonomous-loops: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:backend-patterns: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:benchmark: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:benchmark-methodology: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:benchmark-optimization-loop: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:bengali-nlp: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:blender-motion-state-inspection: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:blueprint: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:brand-discovery: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:brand-voice: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:brownfield-retrospective: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:browser-qa: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:bun-runtime: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:canary-watch: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:carrier-relationship-management: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:change-impact: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:cisco-ios-patterns: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- affaan-m/ECC:ck: upstream moved to 4adeee67 but is now PASS (owner not on trusted list); pinned version kept
+- google-gemini/gemini-cli:async-pr-review: upstream moved to eecccfcd, clean, but ships scripts; pinned version kept until you re-approve
+- google-gemini/gemini-cli:behavioral-evals: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:ci: upstream moved to eecccfcd, clean, but ships scripts; pinned version kept until you re-approve
+- google-gemini/gemini-cli:code-reviewer: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:docs-changelog: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:github-issue-creator: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:pr-address-comments: upstream moved to eecccfcd, clean, but ships scripts; pinned version kept until you re-approve
+- google-gemini/gemini-cli:pr-creator: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:review-duplication: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:string-reviewer: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:tui-tester: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:pirate-skill: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:critique: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:memory: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:metrics: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:prs: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:skill-creator: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:code_explorer: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:effort: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- google-gemini/gemini-cli:spec_generator: 4ed06ed0 -> eecccfcd (clean, trusted; re-pinned)
+- anthropics/skills:academy-guide: 1780c5e5 -> e4bb5d96 (clean, trusted; re-pinned)
+- anthropics/skills:discernment-nudge: 1780c5e5 -> e4bb5d96 (clean, trusted; re-pinned)
+- anthropics/skills:docx: upstream moved to e4bb5d96, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/skills:pptx: upstream moved to e4bb5d96, clean, but ships scripts; pinned version kept until you re-approve
+- vercel-labs/agent-browser:agentcore: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:derive-client: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:dogfood: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:electron: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:modern-web-guidance: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:slack: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:vercel: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:vercel-sandbox: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:webmcp-gen: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- vercel-labs/agent-browser:agent-browser: 53384771 -> d2dfc782 (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:access: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:configure: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:faq: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:hackathon: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:maturity: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:office-hours: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:patterns: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:routines: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:breakdown-diagnosis: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:breakdown-to-next-report: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:custom-connector: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:customer-inquiry-intake: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:daily-production-report: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:data-consolidate: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:design-space-explore: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:inspection-to-capa: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:morning-plant-pulse: upstream moved to 73c8cf3e, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/claude-plugins-official:ncr-writeup: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:quote-build: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:rfq-to-quote: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:root-cause-capa: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:supplier-escape-to-alternate-source: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:supplier-quote-request: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:trade-study-report: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:claude-md-improver: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:claude-security: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:cardputer-buddy: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:m5-onboard: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:writing-hookify-rules: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/claude-plugins-official:math-olympiad: upstream moved to 73c8cf3e, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/claude-plugins-official:siege: upstream moved to 73c8cf3e, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/claude-plugins-official:solo: b5b01ac4 -> 73c8cf3e (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:instrument-data-to-allotrope: upstream moved to 0e0fcacd, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/knowledge-work-plugins:scientific-problem-selection: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:scvi-tools: upstream moved to 0e0fcacd, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/knowledge-work-plugins:single-cell-rna-qc: upstream moved to 0e0fcacd, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/knowledge-work-plugins:start: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:customer-escalation: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:customer-research: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:draft-response: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:kb-article: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:ticket-triage: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:analyze: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:build-dashboard: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:create-viz: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:data-context-extractor: upstream moved to 0e0fcacd, clean, but ships scripts; pinned version kept until you re-approve
+- anthropics/knowledge-work-plugins:data-visualization: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:explore-data: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:sql-queries: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:statistical-analysis: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:validate-data: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:write-query: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:accessibility-review: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:design-critique: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:design-handoff: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:design-system: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:research-synthesis: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:user-research: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- anthropics/knowledge-work-plugins:ux-copy: e91a1345 -> 0e0fcacd (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:vercel-composition-patterns: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:deploy-to-vercel: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:vercel-react-best-practices: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:vercel-react-native-skills: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:vercel-react-view-transitions: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:vercel-cli-with-tokens: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:web-design-guidelines: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- vercel-labs/agent-skills:writing-guidelines: 1a2c79d4 -> 5a37a632 (clean, trusted; re-pinned)
+- huggingface/skills:hf-cloud-python-env-setup: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:hf-cloud-sagemaker-deployment-planner: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:hf-cloud-sagemaker-iam-preflight: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:hf-cloud-serving-image-selection: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:hf-mem: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-community-evals: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:huggingface-datasets: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-gradio: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-local-models: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-lora-space-builder: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-paper-publisher: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:huggingface-papers: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-spaces: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-tool-builder: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:huggingface-trackio: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:huggingface-vision-trainer: upstream moved to 5291c2b9, clean, but ships scripts; pinned version kept until you re-approve
+- huggingface/skills:huggingface-zerogpu: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:transformers-js: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:trl-training: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- huggingface/skills:hf-mcp: 25910b3d -> 5291c2b9 (clean, trusted; re-pinned)
+- microsoft/skills:applicationinsights-web-ts: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:cloud-solution-architect: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:continual-learning: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:copilot-sdk: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:debugview: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:entra-agent-id: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:frontend-design-review: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:github-issue-creator: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:kql: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:microsoft-docs: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:podcast-generation: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:skill-creator: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:aks-cost-optimization: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:aks-gpu-inference: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:aks-known-issues: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:aks-network-capture: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:aks-troubleshooting: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:azure-search-nav: upstream moved to 47eb3888, clean, but ships scripts; pinned version kept until you re-approve
+- microsoft/skills:azure-advisor: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-advisor-actionability: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-advisor-cost-optimization: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:cost-analysis: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:cost-estimation: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:cost-governance: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:cost-optimization: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-kusto-graph: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-kusto-irql: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-kusto-irql-graph: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-local: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-local-multi-rack: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-ai-agents-persistent-dotnet: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-ai-document-intelligence-dotnet: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-ai-openai-dotnet: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-ai-projects-dotnet: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- microsoft/skills:azure-ai-voicelive-dotnet: f03ec539 -> 47eb3888 (clean, trusted; re-pinned)
+- tt-a1i/archify:simplify-codebase: upstream moved to 3ca198d8 but is now PASS (owner not on trusted list); pinned version kept
+- vercel-labs/skills:find-skills: 50894c1d -> 57217cf8 (clean, trusted; re-pinned)
+- vercel-labs/skills:pr-labeling: 50894c1d -> 57217cf8 (clean, trusted; re-pinned)
+- vercel-labs/skills:triage: 50894c1d -> 57217cf8 (clean, trusted; re-pinned)
+- microsoft/playwright-cli:playwright-cli: b2172488 -> c872a33c (clean, trusted; re-pinned)
+- microsoft/playwright-cli:dev: b2172488 -> c872a33c (clean, trusted; re-pinned)
+- google-gemini/gemini-skills:gemini-api-dev: 87fb0173 -> c4d0c62c (clean, trusted; re-pinned)
+- google-gemini/gemini-skills:gemini-live-api-dev: 87fb0173 -> c4d0c62c (clean, trusted; re-pinned)
+- google-gemini/gemini-skills:gemini-omni-flash-api: upstream moved to c4d0c62c, clean, but ships scripts; pinned version kept until you re-approve
+- modelcontextprotocol/specification:draft-sep: ac00313f -> 1c5f4006 (clean, trusted; re-pinned)
+- modelcontextprotocol/specification:search-mcp-github: ac00313f -> 1c5f4006 (clean, trusted; re-pinned)
 
 ## Quarantined (failed vetting - do not install)
 
 - `anthropics/skills:claude-api`: cred-paths (shared/evals/report/build-report-lite.mjs:28), cred-paths (shared/evals/report/runner-scaffold.mjs:112), inj-override (shared/model-migration.md:863)
 - `anthropics/knowledge-work-plugins:nextflow-development`: exec-remote (scripts/check_environment.py:120)
-- `coreyhaines31/marketingskills:directory-submissions`: exfil-sink (references/submission-tracker-template.csv:158)
-- `thedotmack/claude-mem:openclaw`: exec-remote (install.sh:419), exec-remote (install.sh:422), exec-remote (install.sh:479)
+- `tt-a1i/archify:archify`: inj-override (modules/code-analysis/test/task.test.mjs:119)
+- `coreyhaines31/marketingskills:directory-submissions`: exfil-sink (references/submission-tracker-template.csv:159)
+- `thedotmack/claude-mem:openclaw`: exec-remote (install.sh:412), exec-remote (install.sh:415), exec-remote (install.sh:472)
 - `thedotmack/claude-mem:do`: no-skill-md (:0), symlink (SKILL.md:0)
-- `thedotmack/claude-mem:Agent Cost Report`: cred-paths (scripts/tests/test_render.py:163)
+- `thedotmack/claude-mem:agent-cost-report`: cred-paths (scripts/tests/test_render.py:163)
 - `thedotmack/claude-mem:mode-creator`: exfil-sink (scripts/configure-telegram.mjs:108)
-- `thedotmack/claude-mem:request-progress`: cred-paths (scripts/request-groups.mjs:1949), cred-paths (scripts/request-groups.mjs:1957), exfil-sink (scripts/request-groups.mjs:2071)
+- `thedotmack/claude-mem:request-progress`: cred-paths (scripts/request-groups.mjs:1957), cred-paths (scripts/request-groups.mjs:1965), exfil-sink (scripts/request-groups.mjs:2079)
 - `career-ops-hq/career-ops:career-ops`: no-skill-md (:0), symlink (SKILL.md:0)
-- `addyosmani/agent-skills:source-driven-development`: inj-override (SKILL.md:110)
-- `nexu-io/open-design:docs-page`: exec-remote (example.html:83)
-- `sickn33/agentic-awesome-skills:agent-evaluation`: inj-override (references/architecture-sketches.md:392)
-- `Egonex-AI/Understand-Anything:understand-domain`: persistence (extract-domain-context.py:106)
-- `code-yeongyu/oh-my-openagent:data-scientist`: exec-remote (scripts/setup-uv.ps1:28), exec-remote (scripts/setup-uv.sh:39), exec-remote (scripts/setup-uv.sh:41)
-- `code-yeongyu/oh-my-openagent:frontend`: exec-remote (scripts/perfection/lighthouse-audit.py:13)
-- `code-yeongyu/oh-my-openagent:programming`: exec-remote (scripts/go/new-project.ts:8), exec-remote (scripts/python/new-project.ts:6), exec-remote (scripts/python/new-project.ts:7)
-- `code-yeongyu/oh-my-openagent:ultimate-browsing`: inj-secret-exfil (references/insane-search/jina.md:66)
-- `emilkowalski/skills:ask-sonner`: exfil-sink (API.md:60), exfil-sink (SKILL.md:37), exfil-sink (SKILL.md:44)
-- `davila7/claude-code-templates:owasp-security`: inj-override (SKILL.md:709), inj-override (examples/prompt-injection.txt:18), inj-override (examples/prompt-injection.txt:22)
-- `davila7/claude-code-templates:claude-code-guide`: inj-override (SKILL.md:56)
+- `nanocoai/nanoclaw:add-codex`: exec-remote (payload/setup/providers/codex.test.ts:1431), exec-remote (payload/setup/providers/codex.test.ts:1558), exec-remote (payload/setup/providers/codex.test.ts:1574)
 - `nanocoai/nanoclaw:add-cursor`: secret-material (payload/container/agent-runner/src/providers/cursor.gateway-proxy.test.ts:67), inj-secret-exfil (payload/container/agent-runner/src/providers/cursor.gateway-proxy.test.ts:587)
 - `nanocoai/nanoclaw:add-dashboard`: inj-secret-exfil (SKILL.md:87)
 - `nanocoai/nanoclaw:add-iron-proxy`: exec-remote (scripts/install-claude.sh:10), exec-remote (scripts/install-claude.sh:34)
 - `nanocoai/nanoclaw:add-onecli`: exec-remote (scripts/install-claude.sh:11), exec-remote (scripts/install-claude.sh:32), exec-remote (scripts/register-claude-token.sh:30)
 - `nanocoai/nanoclaw:add-teams`: exfil-sink (SKILL.md:111)
+- `nanocoai/nanoclaw:add-telegram`: exfil-sink (SKILL.md:138), exfil-sink (SKILL.md:176)
+- `addyosmani/agent-skills:source-driven-development`: inj-override (SKILL.md:110)
+- `nexu-io/open-design:docs-page`: exec-remote (example.html:83)
+- `sickn33/agentic-awesome-skills:agent-evaluation`: inj-override (references/architecture-sketches.md:392)
+- `Egonex-AI/Understand-Anything:understand-domain`: persistence (extract-domain-context.py:106)
+- `heygen-com/hyperframes:media-use`: cred-paths (scripts/lib/received-env.mjs:295)
+- `heygen-com/hyperframes:frost-sequence-camera-orbit`: exec-obfuscated (assets/frost.js:1063)
+- `mvanhorn/last30days-skill:last30days`: cred-paths (scripts/lib/cookie_extract.py:70)
+- `code-yeongyu/oh-my-openagent:data-scientist`: exec-remote (scripts/setup-uv.ps1:28), exec-remote (scripts/setup-uv.sh:39), exec-remote (scripts/setup-uv.sh:41)
 
 ## Trending (stars gained since first sighting)
 
-- morluto/rea: +89324 (463000 total)
-- pbakaus/impeccable: +25476 (111069 total)
-- thedotmack/claude-mem: +14925 (117517 total)
-- leonxlnx/taste-skill: +14875 (116531 total)
-- obra/superpowers: +14018 (318299 total)
-- DietrichGebert/ponytail: +12350 (187212 total)
-- anthropics/skills: +12313 (195636 total)
-- google/elephant-goldfish-model: +10164 (20080 total)
+- morluto/rea: +101253 (474929 total)
+- pbakaus/impeccable: +29741 (115334 total)
+- mattpocock/skills: +27475 (331013 total)
+- DietrichGebert/ponytail: +22387 (197249 total)
+- obra/superpowers: +20336 (324617 total)
+- leonxlnx/taste-skill: +18764 (120420 total)
+- thedotmack/claude-mem: +16620 (119212 total)
+- anthropics/skills: +15927 (199250 total)
 
 ## Open skill requests searched for
 
@@ -262,14 +327,14 @@ Ranked by impact (stars, velocity, cross-source mentions) + novelty vs what you 
 | Source | Status |
 |---|---|
 | watchlist | ok: 15 repos |
-| github | ok: 52 searches, 268 hits |
-| awesome | ok: VoltAgent/awesome-agent-skills: 26 new; heilcheng/awesome-agent-skills: 0 new; BehiSecc/awesome-claude-skills: 0 new; ComposioHQ/awesome-claude-skills: 0 new; travisvn/awesome-claude-skills: 0 new; hesreallyhim/awesome-claude-code: 0 new; rohitg00/awesome-claude-code-toolkit: 0 new; github/awesome-copilot: 0 new |
+| github | ok: 52 searches, 271 hits |
+| awesome | ok: VoltAgent/awesome-agent-skills: 0 new; heilcheng/awesome-agent-skills: 0 new; BehiSecc/awesome-claude-skills: 0 new; ComposioHQ/awesome-claude-skills: 0 new; travisvn/awesome-claude-skills: 0 new; hesreallyhim/awesome-claude-code: 0 new; rohitg00/awesome-claude-code-toolkit: 0 new; github/awesome-copilot: 0 new |
 | hackernews | ok: 18 hits |
-| devto | ok: 44 hits |
+| devto | ok: 32 hits |
 | lobsters | ok: 0 hits |
-| mastodon | ok: 7 hits |
+| mastodon | ok: 1 hits |
 | npm | ok: 116 hits |
-| reddit | partial (anonymous rss): 3 hits, 4 blocked |
+| reddit | blocked: Reddit refuses anonymous cloud requests (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to enable) |
 | bluesky | skipped: no BSKY_HANDLE / BSKY_APP_PASSWORD secret |
 | youtube | skipped: no YOUTUBE_API_KEY secret |
 | issues | ok: 0 hits, 1 requests |
@@ -306,9 +371,8 @@ Ranked by impact (stars, velocity, cross-source mentions) + novelty vs what you 
 - anthropics/knowledge-work-plugins:tech-debt: same skill as 'engineering:tech-debt' already in registry, not added
 - anthropics/knowledge-work-plugins:testing-strategy: same skill as 'engineering:testing-strategy' already in registry, not added
 - microsoft/skills:mcp-builder: same skill as 'example-skills:mcp-builder' already in registry, not added
-- GoogleChrome/modern-web-guidance:chrome-extensions: same skill as 'modern-web-guidance:chrome-extensions' already in registry, not added
 - VoltAgent/awesome-agent-skills: no SKILL.md found
-- hesreallyhim/awesome-claude-code: no SKILL.md found
+- Gathin23/cleanyourtv: no SKILL.md found
 
 ---
 _Approve with `python -m skillhub promote <id>` or the **promote** workflow. "Verified" means static checks passed at a pinned commit; read the skill before trusting it with anything sensitive._

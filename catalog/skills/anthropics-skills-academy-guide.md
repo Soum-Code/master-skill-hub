@@ -46,7 +46,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/skills:academy-guide`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/skills --path skills/academy-guide --commit 1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064 --expect-tree 009661a468a004f97cead5f38c87a8e148a23295dfeb430856b8b580d023ff61 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/skills --path skills/academy-guide --commit e4bb5d960d87126ff3b3a8af1a104b7db67560ba --expect-tree 009661a468a004f97cead5f38c87a8e148a23295dfeb430856b8b580d023ff61 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -46,7 +46,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:trl-training`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/trl-training --commit 25910b3d0ba31a2ba102f901cdc9e008c278a69c --expect-tree d13739d6f4873dc983026022a7c3a4119ba54c0c4f2adc6f020c80e29fdd6830 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/trl-training --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree d13739d6f4873dc983026022a7c3a4119ba54c0c4f2adc6f020c80e29fdd6830 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

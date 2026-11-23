@@ -53,8 +53,8 @@ The skill's own section headings, in order:
 
 - [openai/skills:aspnet-core](openai-skills-aspnet-core.md) - Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET w
 - [affaan-m/ECC:docker-patterns](affaan-m-ecc-docker-patterns.md) - Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security
+- [microsoft/skills:assess-observability-health](microsoft-skills-assess-observability-health.md) - Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized tel
 - [example-skills:web-artifacts-builder](example-skills-web-artifacts-builder.md) - Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web tech
-- [affaan-m/ECC:agent-runtime-gateway-smoke-test](affaan-m-ecc-agent-runtime-gateway-smoke-test.md) - Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then re
 
 ## Invoke / install
 
