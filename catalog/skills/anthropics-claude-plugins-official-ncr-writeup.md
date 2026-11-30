@@ -59,7 +59,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:ncr-writeup`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/ncr-writeup --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 005b119964dcf6c78b9bbb1eb9ab333fb24c5f5430442af72d7acd9d1e56e7fe --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/ncr-writeup --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 005b119964dcf6c78b9bbb1eb9ab333fb24c5f5430442af72d7acd9d1e56e7fe --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

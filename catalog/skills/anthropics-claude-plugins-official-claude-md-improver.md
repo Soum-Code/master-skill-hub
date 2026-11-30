@@ -47,14 +47,14 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [anthropics/claude-plugins-official:claude-security](anthropics-claude-plugins-official-claude-security.md) - Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's 
+- [anthropics/claude-plugins-official:threat-model](anthropics-claude-plugins-official-threat-model.md) - Claude Security plugin: create or update a repository's threat model, or check the findings of a report that t
+- [anthropics/claude-plugins-official:hosted](anthropics-claude-plugins-official-hosted.md) - Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an 
 - [anthropics/claude-code:Plugin Settings](anthropics-claude-code-plugin-settings.md) - This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-conf
-- [anthropics/claude-plugins-official:plugin-settings](anthropics-claude-plugins-official-plugin-settings.md) - This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-conf
-- [affaan-m/ECC:security-scan](affaan-m-ecc-security-scan.md) - Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and 
 
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:claude-md-improver`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-md-management/skills/claude-md-improver --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 17bb2eacc2e8d636b056a8fff8ccc2d0ac22f7e118b95bad89b8f1ef5a8d2362 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-md-management/skills/claude-md-improver --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 17bb2eacc2e8d636b056a8fff8ccc2d0ac22f7e118b95bad89b8f1ef5a8d2362 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

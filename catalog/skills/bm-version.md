@@ -32,8 +32,8 @@
 
 - [bm:update](bm-update.md) - Update GSD to latest version with changelog display
 - [bm:reapply-patches](bm-reapply-patches.md) - Reapply local modifications after a GSD update
+- [anthropics/claude-plugins-official:threat-model](anthropics-claude-plugins-official-threat-model.md) - Claude Security plugin: create or update a repository's threat model, or check the findings of a report that t
 - [anthropic-skills:setup-claude](anthropic-skills-setup-claude.md) - Guided setup — install role-matched plugins, connect your tools, try a skill.
-- [anthropic-skills:setup-cowork](anthropic-skills-setup-cowork.md) - Guided setup — install role-matched plugins, connect your tools, try a skill.
 
 ## Invoke / install
 

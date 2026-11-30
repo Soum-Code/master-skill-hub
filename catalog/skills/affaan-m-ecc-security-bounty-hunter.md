@@ -41,6 +41,10 @@ The skill's own section headings, in order:
 
 - Declares no pre-approved tools; Claude asks as usual.
 
+## Related skills
+
+- [anthropics/claude-plugins-official:threat-model](anthropics-claude-plugins-official-threat-model.md) - Claude Security plugin: create or update a repository's threat model, or check the findings of a report that t
+
 ## Invoke / install
 
 - Invoke: `/affaan-m/ECC:security-bounty-hunter`

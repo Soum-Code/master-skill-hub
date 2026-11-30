@@ -1,20 +1,20 @@
 # Skill catalog
 
-748 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+753 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
 | Pack | Skills | What it covers |
 |---|---|---|
-| [Software Development](packs/software-dev.md) | 130 | Writing, reviewing, debugging, testing and architecting code across languages. |
+| [Software Development](packs/software-dev.md) | 131 | Writing, reviewing, debugging, testing and architecting code across languages. |
 | [Spec-driven Dev Workflow](packs/dev-workflow.md) | 86 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
 | [AI / ML Engineering](packs/ai-ml.md) | 73 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
-| [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 65 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
-| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 59 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
+| [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 66 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
+| [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 60 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
 | [Web, Frontend & UI Design](packs/web-frontend-design.md) | 54 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
-| [Data & Analytics](packs/data-analytics.md) | 28 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
-| [Operations & Business](packs/operations-business.md) | 25 | Process design, capacity planning, vendor management, status reports, change management. |
+| [Data & Analytics](packs/data-analytics.md) | 29 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
+| [Operations & Business](packs/operations-business.md) | 26 | Process design, capacity planning, vendor management, status reports, change management. |
 | [Productivity & Automation](packs/productivity-automation.md) | 25 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Browser & Web Automation](packs/browser-automation.md) | 24 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
 | [Communication & Collaboration](packs/communication-collab.md) | 22 | Slack, email, meetings, standups, internal comms, stakeholder updates, briefings. |
@@ -54,7 +54,7 @@
 ## Pending review
 
 - [400 candidates](candidates.md) vetted and waiting for a human OK
-- [55 quarantined](quarantine.md) repos that failed vetting
+- [66 quarantined](quarantine.md) repos that failed vetting
 
 ## Everything, A to Z
 
@@ -392,14 +392,16 @@
 | [`anthropics/claude-code:claude-opus-4-5-migration`](skills/anthropics-claude-code-claude-opus-4-5-migration.md) | ai-ml | Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or AP |
 | [`anthropics/claude-plugins-official:access`](skills/anthropics-claude-plugins-official-access.md) | communication-collab | Manage Discord channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's a |
 | [`anthropics/claude-plugins-official:agent-development`](skills/anthropics-claude-plugins-official-agent-development.md) | ai-ml | This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", |
+| [`anthropics/claude-plugins-official:attack-surface-analysis`](skills/anthropics-claude-plugins-official-attack-surface-analysis.md) | data-analytics | Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) th |
 | [`anthropics/claude-plugins-official:breakdown-diagnosis`](skills/anthropics-claude-plugins-official-breakdown-diagnosis.md) | ai-ml | When a machine goes down, reads the sensor window before the failure, the asset's maintenance history including the free-text close-out notes technici |
 | [`anthropics/claude-plugins-official:breakdown-to-next-report`](skills/anthropics-claude-plugins-official-breakdown-to-next-report.md) | data-analytics | Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor window, the maintenance history an |
 | [`anthropics/claude-plugins-official:build-mcp-app`](skills/anthropics-claude-plugins-official-build-mcp-app.md) | ai-ml | This skill should be used when the user wants to build an "MCP app", add "interactive UI" or "widgets" to an MCP server, "render components in chat",  |
 | [`anthropics/claude-plugins-official:build-mcp-server`](skills/anthropics-claude-plugins-official-build-mcp-server.md) | ai-ml | This skill should be used when the user asks to "build an MCP server", "create an MCP", "make an MCP integration", "wrap an API for Claude", "expose t |
 | [`anthropics/claude-plugins-official:build-mcpb`](skills/anthropics-claude-plugins-official-build-mcpb.md) | meta-tooling | This skill should be used when the user wants to "package an MCP server", "bundle an MCP", "make an MCPB", "ship a local MCP server", "distribute a lo |
 | [`anthropics/claude-plugins-official:cardputer-buddy`](skills/anthropics-claude-plugins-official-cardputer-buddy.md) | meta-tooling | Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisioned via m5-onboard. Use when the  |
+| [`anthropics/claude-plugins-official:ci-review`](skills/anthropics-claude-plugins-official-ci-review.md) | mlops-devops | The scan that the plugin's GitHub Action runs. |
 | [`anthropics/claude-plugins-official:claude-md-improver`](skills/anthropics-claude-plugins-official-claude-md-improver.md) | meta-tooling | Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.m |
-| [`anthropics/claude-plugins-official:claude-security`](skills/anthropics-claude-plugins-official-claude-security.md) | security | Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit) |
+| [`anthropics/claude-plugins-official:claude-security`](skills/anthropics-claude-plugins-official-claude-security.md) | operations-business | Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit) |
 | [`anthropics/claude-plugins-official:command-development`](skills/anthropics-claude-plugins-official-command-development.md) | meta-tooling | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "define command arguments", "use  |
 | [`anthropics/claude-plugins-official:configure`](skills/anthropics-claude-plugins-official-configure.md) | communication-collab | Set up the Discord channel — save the bot token and review access policy. Use when the user pastes a Discord bot token, asks to configure Discord, ask |
 | [`anthropics/claude-plugins-official:custom-connector`](skills/anthropics-claude-plugins-official-custom-connector.md) | meta-tooling | Gets the plugin talking to a manufacturing system that has no vendor MCP, working down a seven-tier access ladder in order — vendor MCP, community MCP |
@@ -411,7 +413,9 @@
 | [`anthropics/claude-plugins-official:example-skill`](skills/anthropics-claude-plugins-official-example-skill.md) | meta-tooling | This skill should be used when the user asks to "demonstrate skills", "show skill format", "create a skill template", or discusses skill development p |
 | [`anthropics/claude-plugins-official:faq`](skills/anthropics-claude-plugins-official-faq.md) | general | Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions. |
 | [`anthropics/claude-plugins-official:hackathon`](skills/anthropics-claude-plugins-official-hackathon.md) | dev-workflow | Plan a hackathon, either from a team's real backlog or as open-ended creative play with Claude Code. Use when a champion wants to run a hack day or a  |
+| [`anthropics/claude-plugins-official:hosted`](skills/anthropics-claude-plugins-official-hosted.md) | ai-ml | Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, |
 | [`anthropics/claude-plugins-official:inspection-to-capa`](skills/anthropics-claude-plugins-official-inspection-to-capa.md) | security | Runs the quality chain end to end: writes the nonconformance against the requirement it violates, searches history at the moment of writing to say whe |
+| [`anthropics/claude-plugins-official:install-cli`](skills/anthropics-claude-plugins-official-install-cli.md) | meta-tooling | Write the claude-security command to ~/.local/bin, to run a scan by name from your shell. |
 | [`anthropics/claude-plugins-official:m5-onboard`](skills/anthropics-claude-plugins-official-m5-onboard.md) | meta-tooling | End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) — detect on USB, flash UIFlow 2.0  |
 | [`anthropics/claude-plugins-official:math-olympiad`](skills/anthropics-claude-plugins-official-math-olympiad.md) | dev-workflow | Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. Activates w |
 | [`anthropics/claude-plugins-official:maturity`](skills/anthropics-claude-plugins-official-maturity.md) | docs-content | Evaluate an organization's AI maturity on the steps of AI adoption and write a polished, shareable HTML report with evidence for each score. Use when  |
@@ -433,6 +437,7 @@
 | [`anthropics/claude-plugins-official:solo`](skills/anthropics-claude-plugins-official-solo.md) | productivity-automation | Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in stages, record each settled step in a notes file so that  |
 | [`anthropics/claude-plugins-official:supplier-escape-to-alternate-source`](skills/anthropics-claude-plugins-official-supplier-escape-to-alternate-source.md) | security | Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writes the NCR and its containment, e |
 | [`anthropics/claude-plugins-official:supplier-quote-request`](skills/anthropics-claude-plugins-official-supplier-quote-request.md) | operations-business | Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the demand picture, the quality clause |
+| [`anthropics/claude-plugins-official:threat-model`](skills/anthropics-claude-plugins-official-threat-model.md) | security | Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system  |
 | [`anthropics/claude-plugins-official:trade-study-report`](skills/anthropics-claude-plugins-official-trade-study-report.md) | research-learning | Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs |
 | [`anthropics/claude-plugins-official:writing-hookify-rules`](skills/anthropics-claude-plugins-official-writing-hookify-rules.md) | docs-content | This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add a hookify rule", or needs guid |
 | [`anthropics/knowledge-work-plugins:accessibility-review`](skills/anthropics-knowledge-work-plugins-accessibility-review.md) | web-frontend-design | Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing  |
@@ -622,7 +627,7 @@
 | [`huggingface/skills:hf-mem`](skills/huggingface-skills-hf-mem.md) | ai-ml | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downl |
 | [`huggingface/skills:huggingface-community-evals`](skills/huggingface-skills-huggingface-community-evals.md) | ai-ml | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing |
 | [`huggingface/skills:huggingface-datasets`](skills/huggingface-skills-huggingface-datasets.md) | ai-ml | Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download par |
-| [`huggingface/skills:huggingface-gradio`](skills/huggingface-skills-huggingface-gradio.md) | ai-ml | Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots. |
+| [`huggingface/skills:huggingface-gradio`](skills/huggingface-skills-huggingface-gradio.md) | software-dev | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, component |
 | [`huggingface/skills:huggingface-local-models`](skills/huggingface-skills-huggingface-local-models.md) | ai-ml | Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers,  |
 | [`huggingface/skills:huggingface-lora-space-builder`](skills/huggingface-skills-huggingface-lora-space-builder.md) | ai-ml | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space,  |
 | [`huggingface/skills:huggingface-paper-publisher`](skills/huggingface-skills-huggingface-paper-publisher.md) | research-learning | Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and gen |

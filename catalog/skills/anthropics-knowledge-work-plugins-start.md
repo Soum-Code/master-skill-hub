@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:start`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/start --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 5d6d3c8a75ffcf653df39c8b17bc802a6cd2321939b08b19fbfe55d5356c1582 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/start --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 5d6d3c8a75ffcf653df39c8b17bc802a6cd2321939b08b19fbfe55d5356c1582 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

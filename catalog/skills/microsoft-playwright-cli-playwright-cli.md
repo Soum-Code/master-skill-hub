@@ -69,7 +69,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/playwright-cli:playwright-cli`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit c872a33cec77fa03c28fa7c6d1ad99d15d04ce42 --expect-tree 7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit 0083b63cac8b784c3fe163785b481c4734edbe26 --expect-tree 7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -51,7 +51,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:write-query`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/write-query --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 0ddd724589426802f63e224357d7360c2ff231bef7de6ce76baaff22800fa100 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/write-query --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 0ddd724589426802f63e224357d7360c2ff231bef7de6ce76baaff22800fa100 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

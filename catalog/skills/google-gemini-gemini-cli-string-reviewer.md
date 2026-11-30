@@ -52,7 +52,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:string-reviewer`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/string-reviewer --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 26cc912ee4ee9a5974e777b5a2172242f8a4e2c13eb93910eedc7ec611dd02f3 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/string-reviewer --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 26cc912ee4ee9a5974e777b5a2172242f8a4e2c13eb93910eedc7ec611dd02f3 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

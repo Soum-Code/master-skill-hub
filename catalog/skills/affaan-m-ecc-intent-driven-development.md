@@ -57,9 +57,9 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [openai/skills:security-best-practices](openai-skills-security-best-practices.md) - Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only 
-- [anthropics/claude-plugins-official:claude-security](anthropics-claude-plugins-official-claude-security.md) - Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's 
 - [engineering:code-review](engineering-code-review.md) - Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, "review this be
 - [product-management:write-spec](product-management-write-spec.md) - Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user re
+- [openai/skills:define-goal](openai-skills-define-goal.md) - Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goa
 
 ## Invoke / install
 

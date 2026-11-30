@@ -38,7 +38,7 @@
 ## Invoke / install
 
 - Invoke: `/vercel-labs/skills:pr-labeling`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/pr-labeling/skills/pr-labeling --commit 57217cf86ba38148a57af9e90d14a4c049558330 --expect-tree 96b9852c856f0cbc50a62b06d278ff31e68debbbd33d030fc2e40fea85287db1 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/pr-labeling/skills/pr-labeling --commit 281623211e5a315d8c60dc08bf5cd911c1d8fd46 --expect-tree 96b9852c856f0cbc50a62b06d278ff31e68debbbd33d030fc2e40fea85287db1 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

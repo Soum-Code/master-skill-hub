@@ -44,8 +44,8 @@ The skill's own section headings, in order:
 
 - [anthropic-skills:built-in-browser](anthropic-skills-built-in-browser.md) - Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude deskt
 - [anthropic-skills:computer-use](anthropic-skills-computer-use.md) - Read this skill before the first step of any request to do something in an app on the person's own computer (N
+- [anthropics/claude-plugins-official:hosted](anthropics-claude-plugins-official-hosted.md) - Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an 
 - [anthropic-skills:docs](anthropic-skills-docs.md) - docs (editable docs people share and comment on; the default for any document, named as a doc or not: a docume
-- [anthropic-skills:google-workspace](anthropic-skills-google-workspace.md) - Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or ch
 
 ## Invoke / install
 

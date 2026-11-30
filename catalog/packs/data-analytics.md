@@ -2,7 +2,7 @@
 
 SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning.
 
-28 skill(s). Back to the [catalog](../README.md).
+29 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -14,6 +14,7 @@ SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning.
 | [`affaan-m/ECC:quality-nonconformance`](../skills/affaan-m-ecc-quality-nonconformance.md) | Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition, 5-Why/Ishikawa/fault-tree/ | verified |
 | [`affaan-m/ECC:swift-actor-persistence`](../skills/affaan-m-ecc-swift-actor-persistence.md) | Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design. Use when persisting data in Swift and a d | verified |
 | [`anthropic-skills:xlsx`](../skills/anthropic-skills-xlsx.md) | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, | installed |
+| [`anthropics/claude-plugins-official:attack-surface-analysis`](../skills/anthropics-claude-plugins-official-attack-surface-analysis.md) | Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports a | verified |
 | [`anthropics/claude-plugins-official:breakdown-to-next-report`](../skills/anthropics-claude-plugins-official-breakdown-to-next-report.md) | Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor window, the maintenance history and its free-text clos | verified |
 | [`anthropics/claude-plugins-official:daily-production-report`](../skills/anthropics-claude-plugins-official-daily-production-report.md) | Produces the morning production report: output against plan by line, cell and product; OEE with availability, performance and quality shown separately; the downtime log r | verified |
 | [`anthropics/claude-plugins-official:data-consolidate`](../skills/anthropics-claude-plugins-official-data-consolidate.md) | Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), sales orders, production work orders, purchase orders, | verified |

@@ -47,10 +47,10 @@ The skill's own section headings, in order:
 
 ## Related skills
 
+- [anthropics/claude-plugins-official:install-cli](anthropics-claude-plugins-official-install-cli.md) - Write the claude-security command to ~/.local/bin, to run a scan by name from your shell.
 - [affaan-m/ECC:skill-host-compat](affaan-m-ecc-skill-host-compat.md) - Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.
 - [anthropics/claude-plugins-official:claude-md-improver](anthropics-claude-plugins-official-claude-md-improver.md) - Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix
 - [affaan-m/ECC:context-budget](affaan-m-ecc-context-budget.md) - Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bou
-- [anthropics/claude-plugins-official:session-report](anthropics-claude-plugins-official-session-report.md) - Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive p
 
 ## Invoke / install
 

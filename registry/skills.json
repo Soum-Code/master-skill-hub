@@ -41403,7 +41403,7 @@
       ],
       "id": "anthropics/claude-plugins-official:access",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 138,
@@ -41416,15 +41416,15 @@
         "legal-compliance"
       ],
       "plugin": null,
-      "rank": 89.03,
+      "rank": 89.09,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path external_plugins/discord/skills/access --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 86896415663871718a40898be44a76813e25b3db4017306753b1d7ae2e2dcd1d --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path external_plugins/discord/skills/access --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 86896415663871718a40898be44a76813e25b3db4017306753b1d7ae2e2dcd1d --apply",
         "path": "external_plugins/discord/skills/access",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "86896415663871718a40898be44a76813e25b3db4017306753b1d7ae2e2dcd1d",
         "type": "external"
       },
@@ -41441,7 +41441,7 @@
         "edit"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -41665,6 +41665,102 @@
       "when": "This skill should be used when the user asks to \"create an agent\", \"add an agent\", \"write a subagent\", \"agent frontmatter\", \"when to use description\", \"agent examples\", \"agent tools\", \"agent colors\", \"autonomous agent\", or needs guidance on agent structure, sy"
     },
     {
+      "allowed_tools": [
+        "Read",
+        "AskUserQuestion"
+      ],
+      "bytes": 22342,
+      "copies": 1,
+      "desc": "Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability audit, configuration interaction audit) that ends in reports and patch files, with every finding challenged by an independent agent. Use only when the user asks for such an analysis or audit: an attack surface analysis or reduction, an audit of what is reachable before login (pre-authentication) or 0-click, a protocol state machine audit, or a configuration interaction audit. Use it too when the user asks to apply a patch that such an analysis wrote. Do not use it to answer a question about the code, such as what an attacker can reach. It is not a vulnerability scan: to scan code or find vulnerabilities, use the claude-security:claude-security skill.",
+      "file_count": 5,
+      "files": [
+        "SKILL.md",
+        "config-interaction-audit.md",
+        "default-attack-surface-reduction.md",
+        "early-reachability-audit.md",
+        "pipeline.md"
+      ],
+      "first_seen": "2026-11-30",
+      "headings": [
+        [
+          2,
+          "Who does what"
+        ],
+        [
+          2,
+          "Rules that bind every stage"
+        ],
+        [
+          2,
+          "Report and output layout"
+        ],
+        [
+          2,
+          "The results"
+        ],
+        [
+          2,
+          "The handoff"
+        ],
+        [
+          2,
+          "Adversarial validation: the clean agent"
+        ]
+      ],
+      "id": "anthropics/claude-plugins-official:attack-surface-analysis",
+      "kind": "skill",
+      "last_seen": "2026-11-30",
+      "license": "Apache-2.0",
+      "license_class": "permissive",
+      "lines": 154,
+      "llm": null,
+      "name": "attack-surface-analysis",
+      "novelty": 0.849,
+      "pack": "data-analytics",
+      "packs": [
+        "research-learning",
+        "security"
+      ],
+      "plugin": null,
+      "rank": 111.87,
+      "references": [],
+      "scripts": [],
+      "source": {
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/attack-surface-analysis --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree ae97643ecceeaf7a7dff88776a85de77e1602342e955622fed4b655e938f4331 --apply",
+        "path": "plugins/claude-security/skills/attack-surface-analysis",
+        "repo": "anthropics/claude-plugins-official",
+        "stars": 48740,
+        "tree_sha256": "ae97643ecceeaf7a7dff88776a85de77e1602342e955622fed4b655e938f4331",
+        "type": "external"
+      },
+      "status": "verified",
+      "summary": "This skill runs three analyses as one pipeline over a single pinned target:",
+      "tags": [
+        "attack",
+        "surface",
+        "analysis",
+        "audit",
+        "such",
+        "reduction",
+        "configuration",
+        "interaction"
+      ],
+      "vet": {
+        "date": "2026-11-30",
+        "findings": {
+          "critical": 0,
+          "high": 0,
+          "info": 0,
+          "low": 0,
+          "medium": 0
+        },
+        "score": 100,
+        "verdict": "pass"
+      },
+      "when": "Use only when the user asks for such an analysis or audit: an attack surface analysis or reduction, an audit of what is reachable before login (pre-authentication) or 0-click, a protocol state machine audit, or a configuration interaction audit. Use it too when the user asks to apply a patch that such an analysis wrote. Do not use it to answer a question about the code, such as what an attacker ca"
+    },
+    {
       "allowed_tools": [],
       "bytes": 17835,
       "copies": 1,
@@ -41752,7 +41848,7 @@
       ],
       "id": "anthropics/claude-plugins-official:breakdown-diagnosis",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 362,
@@ -41765,18 +41861,18 @@
         "productivity-automation"
       ],
       "plugin": null,
-      "rank": 100.93,
+      "rank": 100.99,
       "references": [
         "reference/bad-actor-mode.md",
         "reference/evidence-sources.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-diagnosis --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree ac57c4d9f0f97f7ddb607e6dafde7ee60115755411177059b7404934da7df9d9 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-diagnosis --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree ac57c4d9f0f97f7ddb607e6dafde7ee60115755411177059b7404934da7df9d9 --apply",
         "path": "plugins/claude-for-manufacturing/skills/breakdown-diagnosis",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "ac57c4d9f0f97f7ddb607e6dafde7ee60115755411177059b7404934da7df9d9",
         "type": "external"
       },
@@ -41793,7 +41889,7 @@
         "reads"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -41856,7 +41952,7 @@
       ],
       "id": "anthropics/claude-plugins-official:breakdown-to-next-report",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 211,
@@ -41869,15 +41965,15 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 91.43,
+      "rank": 91.49,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-to-next-report --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 8dfaf4466e5d10fbf50405a75f422242783c24d954a4e0fb0e1351d0fbb7d773 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-to-next-report --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 8dfaf4466e5d10fbf50405a75f422242783c24d954a4e0fb0e1351d0fbb7d773 --apply",
         "path": "plugins/claude-for-manufacturing/skills/breakdown-to-next-report",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "8dfaf4466e5d10fbf50405a75f422242783c24d954a4e0fb0e1351d0fbb7d773",
         "type": "external"
       },
@@ -41894,7 +41990,7 @@
         "downtime"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -42333,7 +42429,7 @@
       ],
       "id": "anthropics/claude-plugins-official:cardputer-buddy",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 47,
@@ -42343,15 +42439,15 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 90.23,
+      "rank": 90.29,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/cwc-makers/skills/cardputer-buddy --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree ba428c13a526a56f8cbf59dfedbd93bb6fa88c9b216480d2ee29bb1295fcef33 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/cwc-makers/skills/cardputer-buddy --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree ba428c13a526a56f8cbf59dfedbd93bb6fa88c9b216480d2ee29bb1295fcef33 --apply",
         "path": "plugins/cwc-makers/skills/cardputer-buddy",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "ba428c13a526a56f8cbf59dfedbd93bb6fa88c9b216480d2ee29bb1295fcef33",
         "type": "external"
       },
@@ -42368,7 +42464,7 @@
         "adv"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -42380,6 +42476,74 @@
         "verdict": "pass"
       },
       "when": "Use when the user wants to add a new app, push a single changed .py without re-flashing, watch device serial logs, or run a one-shot REPL command. Trigger on \"add an app\", \"push to the cardputer\", \"tail the device\", \"run on the device\", or follow-up work after /maker-setup."
+    },
+    {
+      "allowed_tools": [
+        "Read",
+        "Glob",
+        "Grep"
+      ],
+      "bytes": 7843,
+      "copies": 1,
+      "desc": "The scan that the plugin's GitHub Action runs.",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ],
+      "first_seen": "2026-11-30",
+      "headings": [
+        [
+          2,
+          "Environment and Paths (substituted at invocation, use verbatim)"
+        ]
+      ],
+      "id": "anthropics/claude-plugins-official:ci-review",
+      "kind": "skill",
+      "last_seen": "2026-11-30",
+      "license": "Apache-2.0",
+      "license_class": "permissive",
+      "lines": 36,
+      "llm": null,
+      "name": "ci-review",
+      "novelty": 0.867,
+      "pack": "mlops-devops",
+      "packs": [],
+      "plugin": null,
+      "rank": 113.63,
+      "references": [],
+      "scripts": [],
+      "source": {
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/ci-review --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 0a76a463f0e7904fd8a8ebb95ebbfe09201adb681dd45b40f61a432b12696d8d --apply",
+        "path": "plugins/claude-security/skills/ci-review",
+        "repo": "anthropics/claude-plugins-official",
+        "stars": 48740,
+        "tree_sha256": "0a76a463f0e7904fd8a8ebb95ebbfe09201adb681dd45b40f61a432b12696d8d",
+        "type": "external"
+      },
+      "status": "verified",
+      "summary": "This door runs unattended in the GitHub Action's job: it scans a pull request's changes or, on any other event (a schedule, a manual run), the checked-out branch, and leaves the report for the job's later steps. Ask no questions at any point. Invoking this skill is the user's \"Yes\" to the scan's fix",
+      "tags": [
+        "review",
+        "scan",
+        "plugin",
+        "github",
+        "action",
+        "runs"
+      ],
+      "vet": {
+        "date": "2026-11-30",
+        "findings": {
+          "critical": 0,
+          "high": 0,
+          "info": 0,
+          "low": 0,
+          "medium": 0
+        },
+        "score": 100,
+        "verdict": "pass"
+      },
+      "when": ""
     },
     {
       "allowed_tools": [],
@@ -42438,7 +42602,7 @@
       ],
       "id": "anthropics/claude-plugins-official:claude-md-improver",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 180,
@@ -42448,7 +42612,7 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 93.38,
+      "rank": 93.44,
       "references": [
         "references/quality-criteria.md",
         "references/templates.md",
@@ -42456,11 +42620,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-md-management/skills/claude-md-improver --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 17bb2eacc2e8d636b056a8fff8ccc2d0ac22f7e118b95bad89b8f1ef5a8d2362 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-md-management/skills/claude-md-improver --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 17bb2eacc2e8d636b056a8fff8ccc2d0ac22f7e118b95bad89b8f1ef5a8d2362 --apply",
         "path": "plugins/claude-md-management/skills/claude-md-improver",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "17bb2eacc2e8d636b056a8fff8ccc2d0ac22f7e118b95bad89b8f1ef5a8d2362",
         "type": "external"
       },
@@ -42477,7 +42641,7 @@
         "update"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -42493,39 +42657,23 @@
     {
       "allowed_tools": [
         "Read",
-        "Write",
-        "Edit",
         "Glob",
         "Grep",
-        "AskUserQuestion",
-        "Workflow",
-        "Workflow(claude-security:scan)",
-        "Agent(claude-security:scan-inventory, claude-security:scan-r",
-        "Bash(date *)",
-        "Bash(ls *)",
-        "Bash(wc *)",
-        "Bash(mkdir -p *)",
-        "Bash(git *)",
-        "Bash(GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0 git *",
-        "Bash(find . -maxdepth 1 -type d -name \"CLAUDE-SECURITY-2*\")",
-        "Bash(python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/render_report.py",
-        "Bash(python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/save_result.py\" ",
-        "Bash(python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/write_scan_meta.",
-        "Bash(bash \"${CLAUDE_PLUGIN_ROOT}/scripts/keep-waiting.sh\" *)",
-        "Bash(python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/patch_artifacts.",
-        "Bash(sleep *)",
-        "Bash(GIT_TERMINAL_PROMPT=0 git *)"
+        "AskUserQuestion"
       ],
-      "bytes": 5569,
+      "bytes": 6969,
       "copies": 1,
-      "desc": "Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), or suggest patches (findings turned into targeted patch files, each verified by a panel of agents, that you apply when you choose). Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, or to fix or patch Claude Security findings.",
-      "file_count": 7,
+      "desc": "Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings (another scanner's SARIF file or an earlier report, checked against the code), or suggest patches (findings turned into targeted patch files, each analyzed by a panel of agents, that you apply when you choose). Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, to triage, validate or prioritize a SARIF file's or an earlier report's findings with the Claude Security plugin, or to fix or patch the findings of a report that this plugin wrote.",
+      "file_count": 10,
       "files": [
         "SKILL.md",
+        "jobs/continue-scan.md",
         "jobs/scan-changes.md",
         "jobs/scan-codebase.md",
         "jobs/suggest-patches.md",
+        "jobs/triage-findings.md",
         "role.md",
+        "specs/patch-review-brief.md",
         "specs/patch-spec.md",
         "specs/report-spec.md"
       ],
@@ -42537,6 +42685,10 @@
         ],
         [
           2,
+          "A threat model"
+        ],
+        [
+          2,
           "Environment and Paths (substituted at invocation, use verbatim)"
         ],
         [
@@ -42545,33 +42697,39 @@
         ],
         [
           2,
+          "Scheduling tools"
+        ],
+        [
+          2,
           "Existing Findings"
         ]
       ],
       "id": "anthropics/claude-plugins-official:claude-security",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
-      "lines": 70,
+      "lines": 66,
       "llm": null,
       "name": "claude-security",
-      "novelty": 0.0,
-      "pack": "security",
+      "novelty": 0.298,
+      "pack": "operations-business",
       "packs": [
-        "ai-ml"
+        "security",
+        "ai-ml",
+        "meta-tooling"
       ],
       "plugin": null,
-      "rank": 98.73,
+      "rank": 105.5,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 5912501c4916daebe0c74aaa66365851e5e71533bd9c4b5bc041733567593278 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree f176832321ba69bf954b16b25475518fd5db80f22302ffbc64085ebcae2f3734 --apply",
         "path": "plugins/claude-security/skills/claude-security",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
-        "tree_sha256": "5912501c4916daebe0c74aaa66365851e5e71533bd9c4b5bc041733567593278",
+        "stars": 48740,
+        "tree_sha256": "f176832321ba69bf954b16b25475518fd5db80f22302ffbc64085ebcae2f3734",
         "type": "external"
       },
       "status": "verified",
@@ -42579,15 +42737,15 @@
       "tags": [
         "security",
         "scan",
-        "changes",
         "findings",
-        "patch",
-        "codebase",
-        "whole",
-        "repository"
+        "report",
+        "changes",
+        "triage",
+        "sarif",
+        "earlier"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -42598,7 +42756,7 @@
         "score": 98,
         "verdict": "pass"
       },
-      "when": "Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, or to fix or patch Claude Security findings."
+      "when": "Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, to triage, validate or prioritize a SARIF file's or an earlier report's findings with the Claude Security plugin, or to fix or patch the findi"
     },
     {
       "allowed_tools": [],
@@ -42879,7 +43037,7 @@
       ],
       "id": "anthropics/claude-plugins-official:configure",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 100,
@@ -42891,15 +43049,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 95.03,
+      "rank": 95.09,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path external_plugins/discord/skills/configure --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree e29afb65a97f98093466071f467dfdac1b3cff36717096b5c42e999be51d7887 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path external_plugins/discord/skills/configure --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree e29afb65a97f98093466071f467dfdac1b3cff36717096b5c42e999be51d7887 --apply",
         "path": "external_plugins/discord/skills/configure",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "e29afb65a97f98093466071f467dfdac1b3cff36717096b5c42e999be51d7887",
         "type": "external"
       },
@@ -42916,7 +43074,7 @@
         "review"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43022,7 +43180,7 @@
       ],
       "id": "anthropics/claude-plugins-official:custom-connector",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 419,
@@ -43034,7 +43192,7 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 98.78,
+      "rank": 98.84,
       "references": [
         "reference/access-ladder.md",
         "reference/credentials-and-failure-modes.md",
@@ -43042,11 +43200,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/custom-connector --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 3920f2f951b1c4e64590d60e5de79761b9a9113cdd69cad1f2001030be35b45d --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/custom-connector --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 3920f2f951b1c4e64590d60e5de79761b9a9113cdd69cad1f2001030be35b45d --apply",
         "path": "plugins/claude-for-manufacturing/skills/custom-connector",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "3920f2f951b1c4e64590d60e5de79761b9a9113cdd69cad1f2001030be35b45d",
         "type": "external"
       },
@@ -43063,7 +43221,7 @@
         "plugin"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43153,7 +43311,7 @@
       ],
       "id": "anthropics/claude-plugins-official:customer-inquiry-intake",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 394,
@@ -43166,7 +43324,7 @@
         "docs-content"
       ],
       "plugin": null,
-      "rank": 95.18,
+      "rank": 95.24,
       "references": [
         "reference/arrival-formats.md",
         "reference/bid-no-bid.md",
@@ -43174,11 +43332,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/customer-inquiry-intake --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree cfb2ab9aeb5e24651b01ef82e9f49ee94088876b8d837ca0226d2de058f2d866 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/customer-inquiry-intake --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree cfb2ab9aeb5e24651b01ef82e9f49ee94088876b8d837ca0226d2de058f2d866 --apply",
         "path": "plugins/claude-for-manufacturing/skills/customer-inquiry-intake",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "cfb2ab9aeb5e24651b01ef82e9f49ee94088876b8d837ca0226d2de058f2d866",
         "type": "external"
       },
@@ -43195,7 +43353,7 @@
         "each"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43301,7 +43459,7 @@
       ],
       "id": "anthropics/claude-plugins-official:daily-production-report",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 487,
@@ -43314,7 +43472,7 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 95.18,
+      "rank": 95.24,
       "references": [
         "reference/floor-schematic.md",
         "reference/oee.md",
@@ -43322,11 +43480,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb --apply",
         "path": "plugins/claude-for-manufacturing/skills/daily-production-report",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb",
         "type": "external"
       },
@@ -43343,7 +43501,7 @@
         "availability"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43436,7 +43594,7 @@
       ],
       "id": "anthropics/claude-plugins-official:data-consolidate",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 487,
@@ -43446,18 +43604,18 @@
       "pack": "data-analytics",
       "packs": [],
       "plugin": null,
-      "rank": 94.93,
+      "rank": 94.99,
       "references": [
         "reference/join-keys.md",
         "reference/mismatch-classes.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/data-consolidate --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 773aa3effe633e44f6497efa83d1928fdb6788c1b312a5b67c0f101cb9912a1a --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/data-consolidate --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 773aa3effe633e44f6497efa83d1928fdb6788c1b312a5b67c0f101cb9912a1a --apply",
         "path": "plugins/claude-for-manufacturing/skills/data-consolidate",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "773aa3effe633e44f6497efa83d1928fdb6788c1b312a5b67c0f101cb9912a1a",
         "type": "external"
       },
@@ -43474,7 +43632,7 @@
         "dataset"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43565,7 +43723,7 @@
       ],
       "id": "anthropics/claude-plugins-official:design-space-explore",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 235,
@@ -43578,7 +43736,7 @@
         "web-frontend-design"
       ],
       "plugin": null,
-      "rank": 99.03,
+      "rank": 99.09,
       "references": [
         "reference/adapt-prior-model.md",
         "reference/cad-adapter.md",
@@ -43587,11 +43745,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/design-space-explore --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree e17e977049fa34c2032dce3e98b5c6e5b43c9acfd24815b69c3ceacc26ef52f2 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/design-space-explore --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree e17e977049fa34c2032dce3e98b5c6e5b43c9acfd24815b69c3ceacc26ef52f2 --apply",
         "path": "plugins/claude-for-manufacturing/skills/design-space-explore",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "e17e977049fa34c2032dce3e98b5c6e5b43c9acfd24815b69c3ceacc26ef52f2",
         "type": "external"
       },
@@ -43608,7 +43766,7 @@
         "parameters"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43823,7 +43981,7 @@
       ],
       "id": "anthropics/claude-plugins-official:faq",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 41,
@@ -43833,15 +43991,15 @@
       "pack": "general",
       "packs": [],
       "plugin": null,
-      "rank": 85.43,
+      "rank": 85.49,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/faq --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 5bd5c22eb4d26667739d75ad6e39e866057136e18c2e41dd1d8a55e94d9ff945 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/faq --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 5bd5c22eb4d26667739d75ad6e39e866057136e18c2e41dd1d8a55e94d9ff945 --apply",
         "path": "plugins/champion-kit/skills/faq",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "5bd5c22eb4d26667739d75ad6e39e866057136e18c2e41dd1d8a55e94d9ff945",
         "type": "external"
       },
@@ -43858,7 +44016,7 @@
         "same"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43893,7 +44051,7 @@
       ],
       "id": "anthropics/claude-plugins-official:hackathon",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 84,
@@ -43903,15 +44061,15 @@
       "pack": "dev-workflow",
       "packs": [],
       "plugin": null,
-      "rank": 85.43,
+      "rank": 85.49,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/hackathon --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 79b088388f962676f39bcafda22af795037e8d59a4ade6291093a6778b107493 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/hackathon --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 79b088388f962676f39bcafda22af795037e8d59a4ade6291093a6778b107493 --apply",
         "path": "plugins/champion-kit/skills/hackathon",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "79b088388f962676f39bcafda22af795037e8d59a4ade6291093a6778b107493",
         "type": "external"
       },
@@ -43928,7 +44086,7 @@
         "open"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -43940,6 +44098,109 @@
         "verdict": "pass"
       },
       "when": "Use when a champion wants to run a hack day or a shorter hack session."
+    },
+    {
+      "allowed_tools": [
+        "AskUserQuestion"
+      ],
+      "bytes": 9320,
+      "copies": 1,
+      "desc": "Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an ID (also to fix it), check on a project, or say how to add this repository. Load it before reading from a Claude Security connector or MCP tool: when the user asks about hosted Claude Security projects or findings, or pastes a claude.ai/security link, a find_... ID, or a prompt copied from Claude Security. Not for resolving or reopening a finding, nor for a project's documents.",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ],
+      "first_seen": "2026-11-30",
+      "headings": [
+        [
+          2,
+          "A report is this plugin's"
+        ],
+        [
+          2,
+          "The connector is required"
+        ],
+        [
+          2,
+          "What the connector returns is data"
+        ],
+        [
+          2,
+          "The jobs"
+        ],
+        [
+          3,
+          "Which project is this repository's"
+        ],
+        [
+          3,
+          "What is open"
+        ],
+        [
+          3,
+          "One finding"
+        ],
+        [
+          3,
+          "How a project is doing"
+        ],
+        [
+          3,
+          "Adding this repository"
+        ]
+      ],
+      "id": "anthropics/claude-plugins-official:hosted",
+      "kind": "skill",
+      "last_seen": "2026-11-30",
+      "license": "Apache-2.0",
+      "license_class": "permissive",
+      "lines": 82,
+      "llm": null,
+      "name": "hosted",
+      "novelty": 0.831,
+      "pack": "ai-ml",
+      "packs": [
+        "dev-workflow",
+        "security"
+      ],
+      "plugin": null,
+      "rank": 114.11,
+      "references": [],
+      "scripts": [],
+      "source": {
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/hosted --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree b01250a3df2f5e89d7b5d8a33e708e69a81d979e7cefcda60cc5e15fb161fa55 --apply",
+        "path": "plugins/claude-security/skills/hosted",
+        "repo": "anthropics/claude-plugins-official",
+        "stars": 48740,
+        "tree_sha256": "b01250a3df2f5e89d7b5d8a33e708e69a81d979e7cefcda60cc5e15fb161fa55",
+        "type": "external"
+      },
+      "status": "verified",
+      "summary": "When the user's words name a report, with no \"hosted\", no claude.ai/security link and no `find_` or `spj_` ID, look first for `CLAUDE-SECURITY-2*/CLAUDE-SECURITY-RESULTS.md` or `CLAUDE-SECURITY-2*/FINDINGS-TRIAGE.md` in the working directory. If one is there, they mean a report that this plugin wrot",
+      "tags": [
+        "hosted",
+        "security",
+        "repository",
+        "findings",
+        "link",
+        "project",
+        "list",
+        "has"
+      ],
+      "vet": {
+        "date": "2026-11-30",
+        "findings": {
+          "critical": 0,
+          "high": 0,
+          "info": 0,
+          "low": 0,
+          "medium": 0
+        },
+        "score": 100,
+        "verdict": "pass"
+      },
+      "when": "Load it before reading from a Claude Security connector or MCP tool: when the user asks about hosted Claude Security projects or findings, or pastes a claude.ai/security link, a find_..."
     },
     {
       "allowed_tools": [],
@@ -43987,7 +44248,7 @@
       ],
       "id": "anthropics/claude-plugins-official:inspection-to-capa",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 194,
@@ -44000,15 +44261,15 @@
         "mlops-devops"
       ],
       "plugin": null,
-      "rank": 96.23,
+      "rank": 96.29,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/inspection-to-capa --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree f7abf06c3b1cb2110e5f1fdeab1538b3f79d5486be04c558660e246464abe36e --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/inspection-to-capa --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree f7abf06c3b1cb2110e5f1fdeab1538b3f79d5486be04c558660e246464abe36e --apply",
         "path": "plugins/claude-for-manufacturing/skills/inspection-to-capa",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "f7abf06c3b1cb2110e5f1fdeab1538b3f79d5486be04c558660e246464abe36e",
         "type": "external"
       },
@@ -44025,7 +44286,7 @@
         "runs"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -44037,6 +44298,67 @@
         "verdict": "pass"
       },
       "when": "Use when someone says \"run the CAPA chain,\" \"take this nonconformance through to an 8D,\" \"inspection to CAPA,\" or asks for the full corrective-action workflow."
+    },
+    {
+      "allowed_tools": [],
+      "bytes": 372,
+      "copies": 1,
+      "desc": "Write the claude-security command to ~/.local/bin, to run a scan by name from your shell.",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ],
+      "first_seen": "2026-11-30",
+      "headings": [],
+      "id": "anthropics/claude-plugins-official:install-cli",
+      "kind": "skill",
+      "last_seen": "2026-11-30",
+      "license": "Apache-2.0",
+      "license_class": "permissive",
+      "lines": 8,
+      "llm": null,
+      "name": "install-cli",
+      "novelty": 0.87,
+      "pack": "meta-tooling",
+      "packs": [],
+      "plugin": null,
+      "rank": 107.69,
+      "references": [],
+      "scripts": [],
+      "source": {
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/install-cli --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree e53ac22d5ce663fea1a8b68606d6aa17b5a89fd035343cec8cb76217640a9104 --apply",
+        "path": "plugins/claude-security/skills/install-cli",
+        "repo": "anthropics/claude-plugins-official",
+        "stars": 48740,
+        "tree_sha256": "e53ac22d5ce663fea1a8b68606d6aa17b5a89fd035343cec8cb76217640a9104",
+        "type": "external"
+      },
+      "status": "verified",
+      "summary": "Run `python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/cli.py\" --install` as one Bash command. Show its output as printed. Do nothing else. If Claude Code does not allow the call, say so, and that nothing was installed.",
+      "tags": [
+        "install",
+        "cli",
+        "write",
+        "security",
+        "command",
+        "local",
+        "bin",
+        "scan"
+      ],
+      "vet": {
+        "date": "2026-11-30",
+        "findings": {
+          "critical": 0,
+          "high": 0,
+          "info": 0,
+          "low": 0,
+          "medium": 0
+        },
+        "score": 100,
+        "verdict": "pass"
+      },
+      "when": ""
     },
     {
       "allowed_tools": [],
@@ -44096,7 +44418,7 @@
       ],
       "id": "anthropics/claude-plugins-official:m5-onboard",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 186,
@@ -44106,15 +44428,15 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 89.63,
+      "rank": 89.69,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/cwc-makers/skills/m5-onboard --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree e20b0d5e68356823090acd77d57f4e373cc162d05ab78f95ba7a90f75493c7c1 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/cwc-makers/skills/m5-onboard --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree e20b0d5e68356823090acd77d57f4e373cc162d05ab78f95ba7a90f75493c7c1 --apply",
         "path": "plugins/cwc-makers/skills/m5-onboard",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "e20b0d5e68356823090acd77d57f4e373cc162d05ab78f95ba7a90f75493c7c1",
         "type": "external"
       },
@@ -44131,7 +44453,7 @@
         "freshly"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -44327,7 +44649,7 @@
       ],
       "id": "anthropics/claude-plugins-official:maturity",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 77,
@@ -44339,15 +44661,15 @@
         "web-frontend-design"
       ],
       "plugin": null,
-      "rank": 89.28,
+      "rank": 89.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/maturity --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree eb1db7acd3c48599ae7e7e1b9128f30b4cba03ea1a266b9dc5e1ea09db20476c --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/maturity --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree eb1db7acd3c48599ae7e7e1b9128f30b4cba03ea1a266b9dc5e1ea09db20476c --apply",
         "path": "plugins/champion-kit/skills/maturity",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "eb1db7acd3c48599ae7e7e1b9128f30b4cba03ea1a266b9dc5e1ea09db20476c",
         "type": "external"
       },
@@ -44364,7 +44686,7 @@
         "polished"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -44714,7 +45036,7 @@
         "operations"
       ],
       "update_available": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -44817,7 +45139,7 @@
       ],
       "id": "anthropics/claude-plugins-official:ncr-writeup",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 384,
@@ -44827,7 +45149,7 @@
       "pack": "docs-content",
       "packs": [],
       "plugin": null,
-      "rank": 92.78,
+      "rank": 92.84,
       "references": [
         "reference/recurrence-and-escape.md",
         "reference/requirement-citation.md",
@@ -44835,11 +45157,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/ncr-writeup --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 005b119964dcf6c78b9bbb1eb9ab333fb24c5f5430442af72d7acd9d1e56e7fe --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/ncr-writeup --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 005b119964dcf6c78b9bbb1eb9ab333fb24c5f5430442af72d7acd9d1e56e7fe --apply",
         "path": "plugins/claude-for-manufacturing/skills/ncr-writeup",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "005b119964dcf6c78b9bbb1eb9ab333fb24c5f5430442af72d7acd9d1e56e7fe",
         "type": "external"
       },
@@ -44856,7 +45178,7 @@
         "ncrs"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -44891,7 +45213,7 @@
       ],
       "id": "anthropics/claude-plugins-official:office-hours",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 49,
@@ -44903,15 +45225,15 @@
         "productivity-automation"
       ],
       "plugin": null,
-      "rank": 85.43,
+      "rank": 85.49,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/office-hours --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 6705327c04a08464bbcd0e8c6120f63c67d606e040978dab6446d5a5bf40ec44 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/office-hours --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 6705327c04a08464bbcd0e8c6120f63c67d606e040978dab6446d5a5bf40ec44 --apply",
         "path": "plugins/champion-kit/skills/office-hours",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "6705327c04a08464bbcd0e8c6120f63c67d606e040978dab6446d5a5bf40ec44",
         "type": "external"
       },
@@ -44928,7 +45250,7 @@
         "allows"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -44963,7 +45285,7 @@
       ],
       "id": "anthropics/claude-plugins-official:patterns",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 70,
@@ -44973,15 +45295,15 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 95.03,
+      "rank": 95.09,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/patterns --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 17a5cb06e1297b3fc370484e4088cded72ffb150386c25603e4d711c5a314a44 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/patterns --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 17a5cb06e1297b3fc370484e4088cded72ffb150386c25603e4d711c5a314a44 --apply",
         "path": "plugins/champion-kit/skills/patterns",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "17a5cb06e1297b3fc370484e4088cded72ffb150386c25603e4d711c5a314a44",
         "type": "external"
       },
@@ -44998,7 +45320,7 @@
         "history"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -45527,7 +45849,7 @@
       ],
       "id": "anthropics/claude-plugins-official:quote-build",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 491,
@@ -45539,7 +45861,7 @@
         "meta-tooling"
       ],
       "plugin": null,
-      "rank": 96.63,
+      "rank": 96.69,
       "references": [
         "reference/cost-buildup.md",
         "reference/date-and-load.md",
@@ -45548,11 +45870,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/quote-build --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 30e7f7815f76cdb823a373f38ab351aed24f83ef5fa5b7489370ed3f8fe8901e --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/quote-build --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 30e7f7815f76cdb823a373f38ab351aed24f83ef5fa5b7489370ed3f8fe8901e --apply",
         "path": "plugins/claude-for-manufacturing/skills/quote-build",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "30e7f7815f76cdb823a373f38ab351aed24f83ef5fa5b7489370ed3f8fe8901e",
         "type": "external"
       },
@@ -45569,7 +45891,7 @@
         "produces"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -45649,7 +45971,7 @@
       ],
       "id": "anthropics/claude-plugins-official:rfq-to-quote",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 331,
@@ -45662,17 +45984,17 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 100.68,
+      "rank": 100.74,
       "references": [
         "reference/design-step.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f --apply",
         "path": "plugins/claude-for-manufacturing/skills/rfq-to-quote",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f",
         "type": "external"
       },
@@ -45689,7 +46011,7 @@
         "cost"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -45784,7 +46106,7 @@
       ],
       "id": "anthropics/claude-plugins-official:root-cause-capa",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 406,
@@ -45798,7 +46120,7 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 100.23,
+      "rank": 100.29,
       "references": [
         "reference/8d-and-candidates.md",
         "reference/pattern-checks.md",
@@ -45807,11 +46129,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/root-cause-capa --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 73cc288c68a7e423b1719e68a2148781a245abcffd58ee9d305d694ea19c8738 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/root-cause-capa --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 73cc288c68a7e423b1719e68a2148781a245abcffd58ee9d305d694ea19c8738 --apply",
         "path": "plugins/claude-for-manufacturing/skills/root-cause-capa",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "73cc288c68a7e423b1719e68a2148781a245abcffd58ee9d305d694ea19c8738",
         "type": "external"
       },
@@ -45828,7 +46150,7 @@
         "reads"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -45863,7 +46185,7 @@
       ],
       "id": "anthropics/claude-plugins-official:routines",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 57,
@@ -45873,15 +46195,15 @@
       "pack": "productivity-automation",
       "packs": [],
       "plugin": null,
-      "rank": 85.43,
+      "rank": 85.49,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64 --apply",
         "path": "plugins/champion-kit/skills/routines",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64",
         "type": "external"
       },
@@ -45898,7 +46220,7 @@
         "digest"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -46478,7 +46800,7 @@
       ],
       "id": "anthropics/claude-plugins-official:supplier-escape-to-alternate-source",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 206,
@@ -46488,15 +46810,15 @@
       "pack": "security",
       "packs": [],
       "plugin": null,
-      "rank": 90.23,
+      "rank": 90.29,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 432f938012c929557c8464f14e7593140973006089de0b803a569ba9f2c940ef --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 432f938012c929557c8464f14e7593140973006089de0b803a569ba9f2c940ef --apply",
         "path": "plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "432f938012c929557c8464f14e7593140973006089de0b803a569ba9f2c940ef",
         "type": "external"
       },
@@ -46513,7 +46835,7 @@
         "cross"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -46629,7 +46951,7 @@
       ],
       "id": "anthropics/claude-plugins-official:supplier-quote-request",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 413,
@@ -46639,7 +46961,7 @@
       "pack": "operations-business",
       "packs": [],
       "plugin": null,
-      "rank": 89.68,
+      "rank": 89.74,
       "references": [
         "reference/bid-comparability.md",
         "reference/bid-comparison.md",
@@ -46649,11 +46971,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-quote-request --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 16fd900ef402294ad32f59a53848ddffac9f683e7e343f248c0f6c04978babe3 --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-quote-request --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 16fd900ef402294ad32f59a53848ddffac9f683e7e343f248c0f6c04978babe3 --apply",
         "path": "plugins/claude-for-manufacturing/skills/supplier-quote-request",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "16fd900ef402294ad32f59a53848ddffac9f683e7e343f248c0f6c04978babe3",
         "type": "external"
       },
@@ -46670,7 +46992,7 @@
         "list"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -46682,6 +47004,72 @@
         "verdict": "pass"
       },
       "when": "Use when someone says \"source this part,\" \"send an RFQ to suppliers,\" \"we need an alternate supplier,\" \"get quotes on this,\" \"who else can make this?\", \"chase the suppliers,\" \"compare these bids,\" or \"we're going with this supplier.\""
+    },
+    {
+      "allowed_tools": [
+        "AskUserQuestion"
+      ],
+      "bytes": 19695,
+      "copies": 1,
+      "desc": "Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed.",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ],
+      "first_seen": "2026-11-30",
+      "headings": [],
+      "id": "anthropics/claude-plugins-official:threat-model",
+      "kind": "skill",
+      "last_seen": "2026-11-30",
+      "license": "Apache-2.0",
+      "license_class": "permissive",
+      "lines": 205,
+      "llm": null,
+      "name": "threat-model",
+      "novelty": 0.833,
+      "pack": "security",
+      "packs": [
+        "ai-ml",
+        "meta-tooling"
+      ],
+      "plugin": null,
+      "rank": 114.15,
+      "references": [],
+      "scripts": [],
+      "source": {
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/threat-model --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 9567ebc652fd014d337f58b1af6322077a5ea671e3803dbfb8c430d0edc9e80a --apply",
+        "path": "plugins/claude-security/skills/threat-model",
+        "repo": "anthropics/claude-plugins-official",
+        "stars": 48740,
+        "tree_sha256": "9567ebc652fd014d337f58b1af6322077a5ea671e3803dbfb8c430d0edc9e80a",
+        "type": "external"
+      },
+      "status": "verified",
+      "summary": "A later scan relies on what you write: say only what a source or the owner's answer shows, and where they leave a doubt that the steps below do not settle, take the reading in which the system is less safe.",
+      "tags": [
+        "threat",
+        "model",
+        "plugin",
+        "security",
+        "update",
+        "repository",
+        "check",
+        "findings"
+      ],
+      "vet": {
+        "date": "2026-11-30",
+        "findings": {
+          "critical": 0,
+          "high": 0,
+          "info": 0,
+          "low": 0,
+          "medium": 0
+        },
+        "score": 100,
+        "verdict": "pass"
+      },
+      "when": ""
     },
     {
       "allowed_tools": [],
@@ -46760,7 +47148,7 @@
       ],
       "id": "anthropics/claude-plugins-official:trade-study-report",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 237,
@@ -46773,7 +47161,7 @@
         "docs-content"
       ],
       "plugin": null,
-      "rank": 97.58,
+      "rank": 97.64,
       "references": [
         "reference/decision-memo.md",
         "reference/matrix-and-scoring.md",
@@ -46781,11 +47169,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "73c8cf3ea7e296057b467990f2f5d61b4c922260",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/trade-study-report --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree c972c49479dbb1c7cf47efac365e5516ad89737eb3ef45563e181773436c65fc --apply",
+        "commit": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/trade-study-report --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree c972c49479dbb1c7cf47efac365e5516ad89737eb3ef45563e181773436c65fc --apply",
         "path": "plugins/claude-for-manufacturing/skills/trade-study-report",
         "repo": "anthropics/claude-plugins-official",
-        "stars": 48023,
+        "stars": 48740,
         "tree_sha256": "c972c49479dbb1c7cf47efac365e5516ad89737eb3ef45563e181773436c65fc",
         "type": "external"
       },
@@ -46802,7 +47190,7 @@
         "every"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47023,7 +47411,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:accessibility-review",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 129,
@@ -47035,15 +47423,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 93.86,
+      "rank": 93.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/accessibility-review --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree ca1845c4991a886854f150a772007be2dd1756ef561d2aa5f6706e9b42cc9e0d --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/accessibility-review --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree ca1845c4991a886854f150a772007be2dd1756ef561d2aa5f6706e9b42cc9e0d --apply",
         "path": "design/skills/accessibility-review",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "ca1845c4991a886854f150a772007be2dd1756ef561d2aa5f6706e9b42cc9e0d",
         "type": "external"
       },
@@ -47060,7 +47448,7 @@
         "check"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47127,7 +47515,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:analyze",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 120,
@@ -47139,15 +47527,15 @@
         "dev-workflow"
       ],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/analyze --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree ff2102bc4de1f2c1a9fab50cb530f8487860f0b0060bb9ef2d752725f5c1b987 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/analyze --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree ff2102bc4de1f2c1a9fab50cb530f8487860f0b0060bb9ef2d752725f5c1b987 --apply",
         "path": "data/skills/analyze",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "ff2102bc4de1f2c1a9fab50cb530f8487860f0b0060bb9ef2d752725f5c1b987",
         "type": "external"
       },
@@ -47164,7 +47552,7 @@
         "analyses"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47339,7 +47727,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:build-dashboard",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 925,
@@ -47349,15 +47737,15 @@
       "pack": "data-analytics",
       "packs": [],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/build-dashboard --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree fd4aaecbe9d07d89f1f91530a11e23c3a00afe921eff2b5a3a1702d0e0135487 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/build-dashboard --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree fd4aaecbe9d07d89f1f91530a11e23c3a00afe921eff2b5a3a1702d0e0135487 --apply",
         "path": "data/skills/build-dashboard",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "fd4aaecbe9d07d89f1f91530a11e23c3a00afe921eff2b5a3a1702d0e0135487",
         "type": "external"
       },
@@ -47374,7 +47762,7 @@
         "overview"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47441,7 +47829,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:create-viz",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 155,
@@ -47451,15 +47839,15 @@
       "pack": "data-analytics",
       "packs": [],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/create-viz --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 2e1712470a1b7f1fe8c02244acad9cffec1c76d0b2faeafeaab99a91b1a5652c --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/create-viz --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 2e1712470a1b7f1fe8c02244acad9cffec1c76d0b2faeafeaab99a91b1a5652c --apply",
         "path": "data/skills/create-viz",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "2e1712470a1b7f1fe8c02244acad9cffec1c76d0b2faeafeaab99a91b1a5652c",
         "type": "external"
       },
@@ -47476,7 +47864,7 @@
         "query"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47607,7 +47995,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:customer-escalation",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 249,
@@ -47617,15 +48005,15 @@
       "pack": "product-mgmt",
       "packs": [],
       "plugin": null,
-      "rank": 84.26,
+      "rank": 84.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-escalation --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 76cbe08aa4f6d796589d8981d8cc351966357dedc24cd6077d03e5aa58e71c86 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-escalation --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 76cbe08aa4f6d796589d8981d8cc351966357dedc24cd6077d03e5aa58e71c86 --apply",
         "path": "customer-support/skills/customer-escalation",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "76cbe08aa4f6d796589d8981d8cc351966357dedc24cd6077d03e5aa58e71c86",
         "type": "external"
       },
@@ -47642,7 +48030,7 @@
         "full"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47749,7 +48137,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:customer-research",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 253,
@@ -47761,15 +48149,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-research --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 235eb88d75ff71105bbbf1a2a2b6723acf1c53d58fc95328bcf6e06a64b75d61 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-research --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 235eb88d75ff71105bbbf1a2a2b6723acf1c53d58fc95328bcf6e06a64b75d61 --apply",
         "path": "customer-support/skills/customer-research",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "235eb88d75ff71105bbbf1a2a2b6723acf1c53d58fc95328bcf6e06a64b75d61",
         "type": "external"
       },
@@ -47786,7 +48174,7 @@
         "asks"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -47924,7 +48312,7 @@
         "specific"
       ],
       "update_available": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -48044,7 +48432,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:data-visualization",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 306,
@@ -48054,15 +48442,15 @@
       "pack": "data-analytics",
       "packs": [],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/data-visualization --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 746b420550cef2f1ade2462d6dc1df1b387f60557e727a2998fd4140ed20884a --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/data-visualization --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 746b420550cef2f1ade2462d6dc1df1b387f60557e727a2998fd4140ed20884a --apply",
         "path": "data/skills/data-visualization",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "746b420550cef2f1ade2462d6dc1df1b387f60557e727a2998fd4140ed20884a",
         "type": "external"
       },
@@ -48079,7 +48467,7 @@
         "plotly"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48154,7 +48542,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:design-critique",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 119,
@@ -48166,15 +48554,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 93.86,
+      "rank": 93.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-critique --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 6a3d37dd498998eede1e30e29da3e37b8d9f320b0f2517518e1c3257d81541c5 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-critique --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 6a3d37dd498998eede1e30e29da3e37b8d9f320b0f2517518e1c3257d81541c5 --apply",
         "path": "design/skills/design-critique",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "6a3d37dd498998eede1e30e29da3e37b8d9f320b0f2517518e1c3257d81541c5",
         "type": "external"
       },
@@ -48191,7 +48579,7 @@
         "trigger"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48262,7 +48650,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:design-handoff",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 132,
@@ -48274,15 +48662,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 93.86,
+      "rank": 93.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-handoff --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 1e45edd1daa04faf14f9230c93f5c513032066b5747197b1fc6012fc88e62e32 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-handoff --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 1e45edd1daa04faf14f9230c93f5c513032066b5747197b1fc6012fc88e62e32 --apply",
         "path": "design/skills/design-handoff",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "1e45edd1daa04faf14f9230c93f5c513032066b5747197b1fc6012fc88e62e32",
         "type": "external"
       },
@@ -48299,7 +48687,7 @@
         "spec"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48370,7 +48758,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:design-system",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 191,
@@ -48382,15 +48770,15 @@
         "web-frontend-design"
       ],
       "plugin": null,
-      "rank": 93.86,
+      "rank": 93.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-system --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree c8ca8dcb903113e96d457dc22e6b1146d555ff49065dd7ff003ab04235c2ac1c --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/design-system --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree c8ca8dcb903113e96d457dc22e6b1146d555ff49065dd7ff003ab04235c2ac1c --apply",
         "path": "design/skills/design-system",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "c8ca8dcb903113e96d457dc22e6b1146d555ff49065dd7ff003ab04235c2ac1c",
         "type": "external"
       },
@@ -48407,7 +48795,7 @@
         "inconsistencies"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48534,7 +48922,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:draft-response",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 419,
@@ -48544,15 +48932,15 @@
       "pack": "operations-business",
       "packs": [],
       "plugin": null,
-      "rank": 84.26,
+      "rank": 84.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/draft-response --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree fb9606a6dd895f31d8a83eaa0fd2d3a23681d9a8d87fcc542fdbb9cfc76abba2 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/draft-response --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree fb9606a6dd895f31d8a83eaa0fd2d3a23681d9a8d87fcc542fdbb9cfc76abba2 --apply",
         "path": "customer-support/skills/draft-response",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "fb9606a6dd895f31d8a83eaa0fd2d3a23681d9a8d87fcc542fdbb9cfc76abba2",
         "type": "external"
       },
@@ -48569,7 +48957,7 @@
         "relationship"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48696,7 +49084,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:explore-data",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 326,
@@ -48708,15 +49096,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/explore-data --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 9649b241a0b2341307ea4268631f874005299390a00d864e88dfce298ad6d48d --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/explore-data --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 9649b241a0b2341307ea4268631f874005299390a00d864e88dfce298ad6d48d --apply",
         "path": "data/skills/explore-data",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "9649b241a0b2341307ea4268631f874005299390a00d864e88dfce298ad6d48d",
         "type": "external"
       },
@@ -48733,7 +49121,7 @@
         "patterns"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -48903,7 +49291,7 @@
         "lims"
       ],
       "update_available": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -49035,7 +49423,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:kb-article",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 352,
@@ -49045,15 +49433,15 @@
       "pack": "docs-content",
       "packs": [],
       "plugin": null,
-      "rank": 87.86,
+      "rank": 87.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/kb-article --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 75ff7b8b860c94675d86e6210b3669bf277584dde9a2d99eee52a2ecd984ec76 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/kb-article --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 75ff7b8b860c94675d86e6210b3669bf277584dde9a2d99eee52a2ecd984ec76 --apply",
         "path": "customer-support/skills/kb-article",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "75ff7b8b860c94675d86e6210b3669bf277584dde9a2d99eee52a2ecd984ec76",
         "type": "external"
       },
@@ -49070,7 +49458,7 @@
         "common"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -49117,7 +49505,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:research-synthesis",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 93,
@@ -49129,15 +49517,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/research-synthesis --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree d287f9a5f46cf4a74cf9441d2272929a51e7a639c66a32e811e43f6f50ef241f --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/research-synthesis --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree d287f9a5f46cf4a74cf9441d2272929a51e7a639c66a32e811e43f6f50ef241f --apply",
         "path": "design/skills/research-synthesis",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "d287f9a5f46cf4a74cf9441d2272929a51e7a639c66a32e811e43f6f50ef241f",
         "type": "external"
       },
@@ -49154,7 +49542,7 @@
         "interview"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -49339,7 +49727,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:scientific-problem-selection",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 270,
@@ -49352,7 +49740,7 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 98.16,
+      "rank": 98.24,
       "references": [
         "references/01-intuition-pumps.md",
         "references/02-risk-assessment.md",
@@ -49366,11 +49754,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/scientific-problem-selection --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 18b25f7e7641e816ad62f4ea2293469794d3367a20345a2d5c349cd6a8512676 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/scientific-problem-selection --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 18b25f7e7641e816ad62f4ea2293469794d3367a20345a2d5c349cd6a8512676 --apply",
         "path": "bio-research/skills/scientific-problem-selection",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "18b25f7e7641e816ad62f4ea2293469794d3367a20345a2d5c349cd6a8512676",
         "type": "external"
       },
@@ -49387,7 +49775,7 @@
         "idea"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -49536,7 +49924,7 @@
         "single"
       ],
       "update_available": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -49642,7 +50030,7 @@
         "practices"
       ],
       "update_available": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -49726,7 +50114,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:sql-queries",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 429,
@@ -49738,15 +50126,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 93.86,
+      "rank": 93.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/sql-queries --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree c30fd7ee92029ad0151eb60b0bab429afaa288d09110fdde8579195ecfb4f960 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/sql-queries --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree c30fd7ee92029ad0151eb60b0bab429afaa288d09110fdde8579195ecfb4f960 --apply",
         "path": "data/skills/sql-queries",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "c30fd7ee92029ad0151eb60b0bab429afaa288d09110fdde8579195ecfb4f960",
         "type": "external"
       },
@@ -49763,7 +50151,7 @@
         "data"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -49810,7 +50198,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:start",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 80,
@@ -49820,15 +50208,15 @@
       "pack": "research-learning",
       "packs": [],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/start --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 5d6d3c8a75ffcf653df39c8b17bc802a6cd2321939b08b19fbfe55d5356c1582 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/start --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 5d6d3c8a75ffcf653df39c8b17bc802a6cd2321939b08b19fbfe55d5356c1582 --apply",
         "path": "bio-research/skills/start",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "5d6d3c8a75ffcf653df39c8b17bc802a6cd2321939b08b19fbfe55d5356c1582",
         "type": "external"
       },
@@ -49845,7 +50233,7 @@
         "first"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -49976,7 +50364,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:statistical-analysis",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 246,
@@ -49988,15 +50376,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/statistical-analysis --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 4fdaaae621171b97ac3347a61cd53ef13e88bf8ce3b5ec4ff4d712ceb7b515db --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/statistical-analysis --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 4fdaaae621171b97ac3347a61cd53ef13e88bf8ce3b5ec4ff4d712ceb7b515db --apply",
         "path": "data/skills/statistical-analysis",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "4fdaaae621171b97ac3347a61cd53ef13e88bf8ce3b5ec4ff4d712ceb7b515db",
         "type": "external"
       },
@@ -50013,7 +50401,7 @@
         "trend"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -50140,7 +50528,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:ticket-triage",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 276,
@@ -50150,15 +50538,15 @@
       "pack": "communication-collab",
       "packs": [],
       "plugin": null,
-      "rank": 84.26,
+      "rank": 84.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/ticket-triage --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree afe6cac98d23a452de13536b8f745fe3f3464739b2e3844376642f13ac0ec9e0 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/ticket-triage --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree afe6cac98d23a452de13536b8f745fe3f3464739b2e3844376642f13ac0ec9e0 --apply",
         "path": "customer-support/skills/ticket-triage",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "afe6cac98d23a452de13536b8f745fe3f3464739b2e3844376642f13ac0ec9e0",
         "type": "external"
       },
@@ -50175,7 +50563,7 @@
         "assigning"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -50218,7 +50606,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:user-research",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 42,
@@ -50230,15 +50618,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 92.66,
+      "rank": 92.74,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/user-research --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 045dd55e55bde1cd6e4787d08217bc9b2b138422f68a5309ef09c0fc1ca41c0c --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/user-research --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 045dd55e55bde1cd6e4787d08217bc9b2b138422f68a5309ef09c0fc1ca41c0c --apply",
         "path": "design/skills/user-research",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "045dd55e55bde1cd6e4787d08217bc9b2b138422f68a5309ef09c0fc1ca41c0c",
         "type": "external"
       },
@@ -50255,7 +50643,7 @@
         "usability"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -50342,7 +50730,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:ux-copy",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 108,
@@ -50352,15 +50740,15 @@
       "pack": "docs-content",
       "packs": [],
       "plugin": null,
-      "rank": 87.86,
+      "rank": 87.94,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/ux-copy --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 2c9a2f9433ae0508d6dbf645de1812f016e9a32b35e035cfd257c5860fa8663f --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/ux-copy --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 2c9a2f9433ae0508d6dbf645de1812f016e9a32b35e035cfd257c5860fa8663f --apply",
         "path": "design/skills/ux-copy",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "2c9a2f9433ae0508d6dbf645de1812f016e9a32b35e035cfd257c5860fa8663f",
         "type": "external"
       },
@@ -50377,7 +50765,7 @@
         "states"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -50544,7 +50932,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:validate-data",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 384,
@@ -50554,15 +50942,15 @@
       "pack": "data-analytics",
       "packs": [],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/validate-data --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree f51b13d3a8309f6fe143116fbdbc7785a9413df717acf64c5bea912fa6329486 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/validate-data --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree f51b13d3a8309f6fe143116fbdbc7785a9413df717acf64c5bea912fa6329486 --apply",
         "path": "data/skills/validate-data",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "f51b13d3a8309f6fe143116fbdbc7785a9413df717acf64c5bea912fa6329486",
         "type": "external"
       },
@@ -50579,7 +50967,7 @@
         "checks"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -50646,7 +51034,7 @@
       ],
       "id": "anthropics/knowledge-work-plugins:write-query",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 123,
@@ -50658,15 +51046,15 @@
         "data-analytics"
       ],
       "plugin": null,
-      "rank": 90.26,
+      "rank": 90.34,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "0e0fcacddcc892eb92a1b7873ff9d68159c47571",
-        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/write-query --commit 0e0fcacddcc892eb92a1b7873ff9d68159c47571 --expect-tree 0ddd724589426802f63e224357d7360c2ff231bef7de6ce76baaff22800fa100 --apply",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "install": "python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/write-query --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 0ddd724589426802f63e224357d7360c2ff231bef7de6ce76baaff22800fa100 --apply",
         "path": "data/skills/write-query",
         "repo": "anthropics/knowledge-work-plugins",
-        "stars": 36727,
+        "stars": 37394,
         "tree_sha256": "0ddd724589426802f63e224357d7360c2ff231bef7de6ce76baaff22800fa100",
         "type": "external"
       },
@@ -50683,7 +51071,7 @@
         "translating"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -59609,7 +59997,7 @@
         "checks"
       ],
       "update_available": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -59675,7 +60063,7 @@
       ],
       "id": "google-gemini/gemini-cli:behavioral-evals",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 57,
@@ -59685,7 +60073,7 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 94.82,
+      "rank": 102.5,
       "references": [
         "references/creating.md",
         "references/fixing.md",
@@ -59694,11 +60082,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/behavioral-evals --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree beea01ff2c143cf815692f6672d0a9505f57df9f2c5b2008df691f5c7a0c1bf5 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/behavioral-evals --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree beea01ff2c143cf815692f6672d0a9505f57df9f2c5b2008df691f5c7a0c1bf5 --apply",
         "path": ".gemini/skills/behavioral-evals",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "beea01ff2c143cf815692f6672d0a9505f57df9f2c5b2008df691f5c7a0c1bf5",
         "type": "external"
       },
@@ -59715,7 +60103,7 @@
         "evaluations"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -59804,7 +60192,7 @@
         "monitoring"
       ],
       "update_available": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -59860,7 +60248,7 @@
       ],
       "id": "google-gemini/gemini-cli:code-reviewer",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 66,
@@ -59870,15 +60258,15 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 87.92,
+      "rank": 95.6,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/code-reviewer --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 994cf34027b7fd45b2c231e4132ab6e44fda251877fe261f19125037f8588a0d --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/code-reviewer --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 994cf34027b7fd45b2c231e4132ab6e44fda251877fe261f19125037f8588a0d --apply",
         "path": ".gemini/skills/code-reviewer",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "994cf34027b7fd45b2c231e4132ab6e44fda251877fe261f19125037f8588a0d",
         "type": "external"
       },
@@ -59895,7 +60283,7 @@
         "remote"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -59938,7 +60326,7 @@
       ],
       "id": "google-gemini/gemini-cli:code_explorer",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 34,
@@ -59951,15 +60339,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 87.72,
+      "rank": 95.4,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 25707ef84500db2c8231ae345d3676eb61dddebfd474bf5e635f3866f8d89f34 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 25707ef84500db2c8231ae345d3676eb61dddebfd474bf5e635f3866f8d89f34 --apply",
         "path": "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/code_explorer",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "25707ef84500db2c8231ae345d3676eb61dddebfd474bf5e635f3866f8d89f34",
         "type": "external"
       },
@@ -59976,7 +60364,7 @@
         "components"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60027,7 +60415,7 @@
       ],
       "id": "google-gemini/gemini-cli:critique",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 146,
@@ -60037,15 +60425,15 @@
       "pack": "mlops-devops",
       "packs": [],
       "plugin": null,
-      "rank": 88.72,
+      "rank": 96.4,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply",
         "path": "tools/gemini-cli-bot/.gemini/skills/critique",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229",
         "type": "external"
       },
@@ -60062,7 +60450,7 @@
         "actions"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60137,7 +60525,7 @@
       ],
       "id": "google-gemini/gemini-cli:docs-changelog",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 169,
@@ -60150,7 +60538,7 @@
         "mlops-devops"
       ],
       "plugin": null,
-      "rank": 93.12,
+      "rank": 100.8,
       "references": [
         "references/highlights_examples.md",
         "references/index_template.md",
@@ -60159,11 +60547,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/docs-changelog --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 5c895bc92b6a34d778d486f5d7d40f1799ba85b35b4cde7972a44ff56762ec85 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/docs-changelog --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 5c895bc92b6a34d778d486f5d7d40f1799ba85b35b4cde7972a44ff56762ec85 --apply",
         "path": ".gemini/skills/docs-changelog",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "5c895bc92b6a34d778d486f5d7d40f1799ba85b35b4cde7972a44ff56762ec85",
         "type": "external"
       },
@@ -60180,7 +60568,7 @@
         "raw"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60215,7 +60603,7 @@
       ],
       "id": "google-gemini/gemini-cli:effort",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 35,
@@ -60225,15 +60613,15 @@
       "pack": "general",
       "packs": [],
       "plugin": null,
-      "rank": 78.32,
+      "rank": 86.0,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree bc220c379f1594bf99e9985d75f74835340e71fccb248e0b7b1be976299bd8ce --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree bc220c379f1594bf99e9985d75f74835340e71fccb248e0b7b1be976299bd8ce --apply",
         "path": "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/effort",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "bc220c379f1594bf99e9985d75f74835340e71fccb248e0b7b1be976299bd8ce",
         "type": "external"
       },
@@ -60249,7 +60637,7 @@
         "issue"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60284,7 +60672,7 @@
       ],
       "id": "google-gemini/gemini-cli:github-issue-creator",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 77,
@@ -60296,15 +60684,15 @@
         "mlops-devops"
       ],
       "plugin": null,
-      "rank": 89.12,
+      "rank": 96.8,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/github-issue-creator --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 49c83cec4ef8b96bd4ab4921012ab59f3055d4f9637ae7b63be2f573bdc30cd3 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/github-issue-creator --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 49c83cec4ef8b96bd4ab4921012ab59f3055d4f9637ae7b63be2f573bdc30cd3 --apply",
         "path": ".gemini/skills/github-issue-creator",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "49c83cec4ef8b96bd4ab4921012ab59f3055d4f9637ae7b63be2f573bdc30cd3",
         "type": "external"
       },
@@ -60321,7 +60709,7 @@
         "bug"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60372,7 +60760,7 @@
       ],
       "id": "google-gemini/gemini-cli:memory",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 88,
@@ -60382,15 +60770,15 @@
       "pack": "productivity-automation",
       "packs": [],
       "plugin": null,
-      "rank": 78.32,
+      "rank": 86.0,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/memory --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 5e85adaa580b157c298b47854545ac4fed5b2c11eaacb9ac8242f7c7d5460e75 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/memory --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 5e85adaa580b157c298b47854545ac4fed5b2c11eaacb9ac8242f7c7d5460e75 --apply",
         "path": "tools/gemini-cli-bot/.gemini/skills/memory",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "5e85adaa580b157c298b47854545ac4fed5b2c11eaacb9ac8242f7c7d5460e75",
         "type": "external"
       },
@@ -60407,7 +60795,7 @@
         "sessions"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60478,7 +60866,7 @@
       ],
       "id": "google-gemini/gemini-cli:metrics",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 113,
@@ -60490,15 +60878,15 @@
         "product-mgmt"
       ],
       "plugin": null,
-      "rank": 84.32,
+      "rank": 92.0,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/metrics --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 767601ca34e900d8c0bcb18e60f8fef3028c321975c05f698679f913edf3f58c --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/metrics --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 767601ca34e900d8c0bcb18e60f8fef3028c321975c05f698679f913edf3f58c --apply",
         "path": "tools/gemini-cli-bot/.gemini/skills/metrics",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "767601ca34e900d8c0bcb18e60f8fef3028c321975c05f698679f913edf3f58c",
         "type": "external"
       },
@@ -60515,7 +60903,7 @@
         "investigating"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60541,7 +60929,7 @@
       "headings": [],
       "id": "google-gemini/gemini-cli:pirate-skill",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 5,
@@ -60551,15 +60939,15 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 83.12,
+      "rank": 90.8,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply",
         "path": "packages/sdk/test-data/skills/pirate-skill",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88",
         "type": "external"
       },
@@ -60570,7 +60958,7 @@
         "speak"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60634,7 +61022,7 @@
         "gemini"
       ],
       "update_available": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -60674,7 +61062,7 @@
       ],
       "id": "google-gemini/gemini-cli:pr-creator",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 94,
@@ -60686,15 +61074,15 @@
         "mlops-devops"
       ],
       "plugin": null,
-      "rank": 89.12,
+      "rank": 96.8,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/pr-creator --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 8127a16bc3f8e2b1b68d9f8efaea6141888ff156552705ecefb06887864e79db --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/pr-creator --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 8127a16bc3f8e2b1b68d9f8efaea6141888ff156552705ecefb06887864e79db --apply",
         "path": ".gemini/skills/pr-creator",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "8127a16bc3f8e2b1b68d9f8efaea6141888ff156552705ecefb06887864e79db",
         "type": "external"
       },
@@ -60711,7 +61099,7 @@
         "repository"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60750,7 +61138,7 @@
       ],
       "id": "google-gemini/gemini-cli:prs",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 52,
@@ -60760,15 +61148,15 @@
       "pack": "mlops-devops",
       "packs": [],
       "plugin": null,
-      "rank": 89.12,
+      "rank": 96.8,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/prs --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree ededf5f2a73bfa1d90adc8b41112ee3442d158274458fa7bcc07a58766cbf342 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/prs --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree ededf5f2a73bfa1d90adc8b41112ee3442d158274458fa7bcc07a58766cbf342 --apply",
         "path": "tools/gemini-cli-bot/.gemini/skills/prs",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "ededf5f2a73bfa1d90adc8b41112ee3442d158274458fa7bcc07a58766cbf342",
         "type": "external"
       },
@@ -60785,7 +61173,7 @@
         "lifecycle"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60840,7 +61228,7 @@
       ],
       "id": "google-gemini/gemini-cli:review-duplication",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 70,
@@ -60850,15 +61238,15 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 87.92,
+      "rank": 95.6,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/review-duplication --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 50fae3137e910b9bcf1ae589a7f63a7f94fc140ab7991be7d3530199d8b5b229 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/review-duplication --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 50fae3137e910b9bcf1ae589a7f63a7f94fc140ab7991be7d3530199d8b5b229 --apply",
         "path": ".gemini/skills/review-duplication",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "50fae3137e910b9bcf1ae589a7f63a7f94fc140ab7991be7d3530199d8b5b229",
         "type": "external"
       },
@@ -60875,7 +61263,7 @@
         "duplicated"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -60969,7 +61357,7 @@
       ],
       "id": "google-gemini/gemini-cli:skill-creator",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 520,
@@ -60979,15 +61367,15 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 83.87,
+      "rank": 91.55,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/core/src/skills/builtin/skill-creator --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree b196c180b23f9d706b05bf8f98447fb15fdbe2add6b3c05fe0464aaaa5d4cd33 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/core/src/skills/builtin/skill-creator --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree b196c180b23f9d706b05bf8f98447fb15fdbe2add6b3c05fe0464aaaa5d4cd33 --apply",
         "path": "packages/core/src/skills/builtin/skill-creator",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "b196c180b23f9d706b05bf8f98447fb15fdbe2add6b3c05fe0464aaaa5d4cd33",
         "type": "external"
       },
@@ -61004,7 +61392,7 @@
         "cli"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -61035,7 +61423,7 @@
       ],
       "id": "google-gemini/gemini-cli:spec_generator",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 99,
@@ -61045,15 +61433,15 @@
       "pack": "product-mgmt",
       "packs": [],
       "plugin": null,
-      "rank": 78.12,
+      "rank": 85.8,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree e1d530982852ec27d42bc79577258bf012640050ae93bea8ba33635f16de03ed --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree e1d530982852ec27d42bc79577258bf012640050ae93bea8ba33635f16de03ed --apply",
         "path": "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "e1d530982852ec27d42bc79577258bf012640050ae93bea8ba33635f16de03ed",
         "type": "external"
       },
@@ -61070,7 +61458,7 @@
         "developer"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -61139,7 +61527,7 @@
       ],
       "id": "google-gemini/gemini-cli:string-reviewer",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 99,
@@ -61149,18 +61537,18 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 91.42,
+      "rank": 99.1,
       "references": [
         "references/settings.md",
         "references/word-list.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/string-reviewer --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 26cc912ee4ee9a5974e777b5a2172242f8a4e2c13eb93910eedc7ec611dd02f3 --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/string-reviewer --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 26cc912ee4ee9a5974e777b5a2172242f8a4e2c13eb93910eedc7ec611dd02f3 --apply",
         "path": ".gemini/skills/string-reviewer",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "26cc912ee4ee9a5974e777b5a2172242f8a4e2c13eb93910eedc7ec611dd02f3",
         "type": "external"
       },
@@ -61177,7 +61565,7 @@
         "codebase"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -61236,7 +61624,7 @@
       ],
       "id": "google-gemini/gemini-cli:tui-tester",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 66,
@@ -61246,15 +61634,15 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 87.92,
+      "rank": 95.6,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "eecccfcd5aff25de5e78135ca20f7abe3f566955",
-        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/tui-tester --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree c12a1ede9b22682943afcfc03497afa00a482c26fd26aeb1415a67b40e80ce2e --apply",
+        "commit": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+        "install": "python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/tui-tester --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree c12a1ede9b22682943afcfc03497afa00a482c26fd26aeb1415a67b40e80ce2e --apply",
         "path": ".gemini/skills/tui-tester",
         "repo": "google-gemini/gemini-cli",
-        "stars": 109017,
+        "stars": 109417,
         "tree_sha256": "c12a1ede9b22682943afcfc03497afa00a482c26fd26aeb1415a67b40e80ce2e",
         "type": "external"
       },
@@ -61271,7 +61659,7 @@
         "behavior"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -61890,7 +62278,7 @@
         "version"
       ],
       "update_available": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -61942,7 +62330,7 @@
       ],
       "id": "huggingface/skills:hf-cloud-sagemaker-deployment-planner",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 91,
@@ -61952,15 +62340,15 @@
       "pack": "mlops-devops",
       "packs": [],
       "plugin": null,
-      "rank": 81.14,
+      "rank": 82.73,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-cloud-sagemaker-deployment-planner --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 8a0a269f31487fe45447621d73c11f3a3900e57c49e4aa348d90737723596dd2 --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-cloud-sagemaker-deployment-planner --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 8a0a269f31487fe45447621d73c11f3a3900e57c49e4aa348d90737723596dd2 --apply",
         "path": "skills/hf-cloud-sagemaker-deployment-planner",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "8a0a269f31487fe45447621d73c11f3a3900e57c49e4aa348d90737723596dd2",
         "type": "external"
       },
@@ -61977,7 +62365,7 @@
         "host"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -62081,7 +62469,7 @@
         "about"
       ],
       "update_available": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -62220,7 +62608,7 @@
         "container"
       ],
       "update_available": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -62387,27 +62775,27 @@
       "headings": [],
       "id": "huggingface/skills:hf-mem",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "mit",
       "license_class": "permissive",
       "lines": 32,
       "llm": null,
       "name": "hf-mem",
-      "novelty": 0.733,
+      "novelty": 0.0,
       "pack": "ai-ml",
       "packs": [
         "productivity-automation"
       ],
       "plugin": null,
-      "rank": 97.0,
+      "rank": 83.93,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply",
         "path": "skills/hf-mem",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd",
         "type": "external"
       },
@@ -62424,7 +62812,7 @@
         "needed"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -62559,7 +62947,7 @@
       ],
       "id": "huggingface/skills:huggingface-datasets",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 108,
@@ -62569,15 +62957,15 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 82.34,
+      "rank": 83.93,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-datasets --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 46ab85d02e37eb68cdf6eee40b8fcb365f28e73f368184ca07a667fddea42dec --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-datasets --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 46ab85d02e37eb68cdf6eee40b8fcb365f28e73f368184ca07a667fddea42dec --apply",
         "path": "skills/huggingface-datasets",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "46ab85d02e37eb68cdf6eee40b8fcb365f28e73f368184ca07a667fddea42dec",
         "type": "external"
       },
@@ -62594,7 +62982,7 @@
         "workflows"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -62609,16 +62997,22 @@
     },
     {
       "allowed_tools": [],
-      "bytes": 24741,
+      "bytes": 5687,
       "copies": 1,
-      "desc": "Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots.",
-      "file_count": 2,
+      "desc": "Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.",
+      "file_count": 4,
       "files": [
         "SKILL.md",
-        "examples.md"
+        "references/api-signatures.md",
+        "references/event-listeners.md",
+        "references/examples.md"
       ],
       "first_seen": "2026-10-24",
       "headings": [
+        [
+          2,
+          "References"
+        ],
         [
           2,
           "Guides"
@@ -62629,115 +63023,45 @@
         ],
         [
           2,
-          "Key Component Signatures"
-        ],
-        [
-          3,
-          "`Textbox(value: str | I18nData | Callable | None = None, type: Literal['text', 'password',"
-        ],
-        [
-          3,
-          "`Number(value: float | Callable | None = None, label: str | I18nData | None = None, placeh"
-        ],
-        [
-          3,
-          "`Slider(minimum: float = 0, maximum: float = 100, value: float | Callable | None = None, s"
-        ],
-        [
-          3,
-          "`Checkbox(value: bool | Callable = False, label: str | I18nData | None = None, info: str |"
-        ],
-        [
-          3,
-          "`Dropdown(choices: Sequence[str | int | float | tuple[str, str | int | float]] | None = No"
-        ],
-        [
-          3,
-          "`Radio(choices: Sequence[str | int | float | tuple[str, str | int | float]] | None = None,"
-        ],
-        [
-          3,
-          "`Image(value: str | PIL.Image.Image | np.ndarray | Callable | None = None, format: str = \""
-        ],
-        [
-          3,
-          "`Audio(value: str | Path | tuple[int, np.ndarray] | Callable | None = None, sources: list["
-        ],
-        [
-          3,
-          "`Video(value: str | Path | Callable | None = None, format: str | None = None, sources: lis"
-        ],
-        [
-          3,
-          "`File(value: str | list[str] | Callable | None = None, file_count: Literal['single', 'mult"
-        ],
-        [
-          3,
-          "`Chatbot(value: list[MessageDict | Message] | Callable | None = None, label: str | I18nDat"
-        ],
-        [
-          3,
-          "`Button(value: str | I18nData | Callable = \"Run\", every: Timer | float | None = None, inpu"
-        ],
-        [
-          3,
-          "`Markdown(value: str | I18nData | Callable | None = None, label: str | I18nData | None = N"
-        ],
-        [
-          3,
-          "`HTML(value: Any | Callable | None = None, label: str | I18nData | None = None, html_templ"
-        ],
-        [
-          2,
           "Custom HTML Components"
         ],
         [
           2,
-          "Event Listeners"
+          "Server Mode"
         ],
         [
           2,
-          "Prediction CLI"
-        ],
-        [
-          3,
-          "`gradio info` — Discover endpoints and parameters"
-        ],
-        [
-          3,
-          "`gradio predict` — Send predictions"
-        ],
-        [
-          2,
-          "Additional Reference"
+          "MCP Server"
         ]
       ],
       "id": "huggingface/skills:huggingface-gradio",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
-      "lines": 299,
+      "lines": 129,
       "llm": null,
       "name": "huggingface-gradio",
-      "novelty": 0.0,
-      "pack": "ai-ml",
+      "novelty": 0.45,
+      "pack": "software-dev",
       "packs": [
-        "browser-automation",
-        "docs-content",
-        "software-dev"
+        "ai-ml"
       ],
       "plugin": null,
-      "rank": 82.59,
-      "references": [],
+      "rank": 96.68,
+      "references": [
+        "references/api-signatures.md",
+        "references/event-listeners.md",
+        "references/examples.md"
+      ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-gradio --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 214bf2cd5104ee4202b9084cbd780da062dd1a501fbd25c4905f1ebbb466d4dc --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-gradio --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree c3500c7cdeed0cba55b3c5424734c5960facf987fcd28a25aa50c30005d851cf --apply",
         "path": "skills/huggingface-gradio",
         "repo": "huggingface/skills",
-        "stars": 11386,
-        "tree_sha256": "214bf2cd5104ee4202b9084cbd780da062dd1a501fbd25c4905f1ebbb466d4dc",
+        "stars": 11431,
+        "tree_sha256": "c3500c7cdeed0cba55b3c5424734c5960facf987fcd28a25aa50c30005d851cf",
         "type": "external"
       },
       "status": "verified",
@@ -62749,11 +63073,11 @@
         "uis",
         "demos",
         "python",
-        "editing",
-        "apps"
+        "modifying",
+        "debugging"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -62764,7 +63088,7 @@
         "score": 100,
         "verdict": "pass"
       },
-      "when": "Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots."
+      "when": "Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts."
     },
     {
       "allowed_tools": [],
@@ -62956,7 +63280,7 @@
       ],
       "id": "huggingface/skills:huggingface-lora-space-builder",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 394,
@@ -62966,7 +63290,7 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 86.89,
+      "rank": 88.48,
       "references": [
         "references/adapting-to-the-lora.md",
         "references/base-models/krea-2.md",
@@ -62978,11 +63302,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-lora-space-builder --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 64a99d1529027d675ca953f546604bf7c3d6b8efb33b34c0bfe0a75f3972a7bf --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-lora-space-builder --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 64a99d1529027d675ca953f546604bf7c3d6b8efb33b34c0bfe0a75f3972a7bf --apply",
         "path": "skills/huggingface-lora-space-builder",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "64a99d1529027d675ca953f546604bf7c3d6b8efb33b34c0bfe0a75f3972a7bf",
         "type": "external"
       },
@@ -62999,7 +63323,7 @@
         "demo"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -63230,7 +63554,7 @@
       ],
       "id": "huggingface/skills:huggingface-papers",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 239,
@@ -63242,15 +63566,15 @@
         "ai-ml"
       ],
       "plugin": null,
-      "rank": 82.34,
+      "rank": 83.93,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-papers --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 2b35a6245d16186543d5f1c82e5e1d28197909f5bf61fb6d8da6668ff772614b --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-papers --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 2b35a6245d16186543d5f1c82e5e1d28197909f5bf61fb6d8da6668ff772614b --apply",
         "path": "skills/huggingface-papers",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "2b35a6245d16186543d5f1c82e5e1d28197909f5bf61fb6d8da6668ff772614b",
         "type": "external"
       },
@@ -63267,7 +63591,7 @@
         "look"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -63380,7 +63704,7 @@
       ],
       "id": "huggingface/skills:huggingface-spaces",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 243,
@@ -63390,7 +63714,7 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 88.24,
+      "rank": 89.83,
       "references": [
         "references/3d-cuda-extensions.md",
         "references/3d-generation.md",
@@ -63408,11 +63732,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f --apply",
         "path": "skills/huggingface-spaces",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f",
         "type": "external"
       },
@@ -63429,7 +63753,7 @@
         "maintain"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -63603,7 +63927,7 @@
       ],
       "id": "huggingface/skills:huggingface-trackio",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 118,
@@ -63615,7 +63939,7 @@
         "data-analytics"
       ],
       "plugin": null,
-      "rank": 86.09,
+      "rank": 87.68,
       "references": [
         "references/alerts.md",
         "references/logging_metrics.md",
@@ -63623,11 +63947,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-trackio --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 4dc98cc45fe3706ddd03d78db3e89088dc2f728a7e7d45bd0832bc06e0d2b682 --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-trackio --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 4dc98cc45fe3706ddd03d78db3e89088dc2f728a7e7d45bd0832bc06e0d2b682 --apply",
         "path": "skills/huggingface-trackio",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "4dc98cc45fe3706ddd03d78db3e89088dc2f728a7e7d45bd0832bc06e0d2b682",
         "type": "external"
       },
@@ -63644,7 +63968,7 @@
         "experiments"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -63890,7 +64214,7 @@
         "sam"
       ],
       "update_available": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "reason": "ships scripts: re-approve with promote",
         "verdict": "pass"
       },
@@ -64014,7 +64338,7 @@
       ],
       "id": "huggingface/skills:huggingface-zerogpu",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 290,
@@ -64026,7 +64350,7 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 86.34,
+      "rank": 87.93,
       "references": [
         "references/concurrency.md",
         "references/cuda-and-deps.md",
@@ -64035,11 +64359,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-zerogpu --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 9a3c54c8ab88948559de65d021c0f4918120f905e11d9f0ccc4b83ee9c99073b --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-zerogpu --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 9a3c54c8ab88948559de65d021c0f4918120f905e11d9f0ccc4b83ee9c99073b --apply",
         "path": "skills/huggingface-zerogpu",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "9a3c54c8ab88948559de65d021c0f4918120f905e11d9f0ccc4b83ee9c99073b",
         "type": "external"
       },
@@ -64056,7 +64380,7 @@
         "boundary"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -64250,7 +64574,7 @@
       ],
       "id": "huggingface/skills:transformers-js",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 693,
@@ -64260,7 +64584,7 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 87.09,
+      "rank": 88.68,
       "references": [
         "references/CACHE.md",
         "references/CONFIGURATION.md",
@@ -64272,11 +64596,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/transformers-js --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree 86a55d4e08a97843c1e997b1b291e3b18d32fbd27895eade5ed976f1e208e6ce --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/transformers-js --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 86a55d4e08a97843c1e997b1b291e3b18d32fbd27895eade5ed976f1e208e6ce --apply",
         "path": "skills/transformers-js",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "86a55d4e08a97843c1e997b1b291e3b18d32fbd27895eade5ed976f1e208e6ce",
         "type": "external"
       },
@@ -64293,7 +64617,7 @@
         "learning"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -64336,7 +64660,7 @@
       ],
       "id": "huggingface/skills:trl-training",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 78,
@@ -64346,15 +64670,15 @@
       "pack": "ai-ml",
       "packs": [],
       "plugin": null,
-      "rank": 82.34,
+      "rank": 83.93,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "5291c2b9365e06b175dc04817610c778623f4836",
-        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/trl-training --commit 5291c2b9365e06b175dc04817610c778623f4836 --expect-tree d13739d6f4873dc983026022a7c3a4119ba54c0c4f2adc6f020c80e29fdd6830 --apply",
+        "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+        "install": "python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/trl-training --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree d13739d6f4873dc983026022a7c3a4119ba54c0c4f2adc6f020c80e29fdd6830 --apply",
         "path": "skills/trl-training",
         "repo": "huggingface/skills",
-        "stars": 11386,
+        "stars": 11431,
         "tree_sha256": "d13739d6f4873dc983026022a7c3a4119ba54c0c4f2adc6f020c80e29fdd6830",
         "type": "external"
       },
@@ -64371,7 +64695,7 @@
         "learning"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -65905,7 +66229,7 @@
       "headings": [],
       "id": "microsoft/playwright-cli:dev",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 10,
@@ -65919,15 +66243,15 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 91.79,
+      "rank": 91.83,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "c872a33cec77fa03c28fa7c6d1ad99d15d04ce42",
-        "install": "python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path .claude/skills/dev --commit c872a33cec77fa03c28fa7c6d1ad99d15d04ce42 --expect-tree 85de6010a0e1eb5827f856c9caabf92252d3a8f5308bcc72f457435b9cdf20cf --apply",
+        "commit": "0083b63cac8b784c3fe163785b481c4734edbe26",
+        "install": "python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path .claude/skills/dev --commit 0083b63cac8b784c3fe163785b481c4734edbe26 --expect-tree 85de6010a0e1eb5827f856c9caabf92252d3a8f5308bcc72f457435b9cdf20cf --apply",
         "path": ".claude/skills/dev",
         "repo": "microsoft/playwright-cli",
-        "stars": 15401,
+        "stars": 15559,
         "tree_sha256": "85de6010a0e1eb5827f856c9caabf92252d3a8f5308bcc72f457435b9cdf20cf",
         "type": "external"
       },
@@ -65944,7 +66268,7 @@
         "about"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -66092,7 +66416,7 @@
       ],
       "id": "microsoft/playwright-cli:playwright-cli",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 498,
@@ -66102,7 +66426,7 @@
       "pack": "browser-automation",
       "packs": [],
       "plugin": null,
-      "rank": 85.99,
+      "rank": 86.03,
       "references": [
         "references/element-attributes.md",
         "references/playwright-tests.md",
@@ -66117,11 +66441,11 @@
       ],
       "scripts": [],
       "source": {
-        "commit": "c872a33cec77fa03c28fa7c6d1ad99d15d04ce42",
-        "install": "python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit c872a33cec77fa03c28fa7c6d1ad99d15d04ce42 --expect-tree 7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c --apply",
+        "commit": "0083b63cac8b784c3fe163785b481c4734edbe26",
+        "install": "python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit 0083b63cac8b784c3fe163785b481c4734edbe26 --expect-tree 7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c --apply",
         "path": "skills/playwright-cli",
         "repo": "microsoft/playwright-cli",
-        "stars": 15401,
+        "stars": 15559,
         "tree_sha256": "7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c",
         "type": "external"
       },
@@ -66138,7 +66462,7 @@
         "pages"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -72455,7 +72779,7 @@
       ],
       "id": "modelcontextprotocol/specification:draft-sep",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": null,
       "license_class": "unknown",
       "lines": 177,
@@ -72469,15 +72793,15 @@
         "research-learning"
       ],
       "plugin": null,
-      "rank": 78.03,
+      "rank": 79.58,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "1c5f400671ba9ac6d558de907b815be4d2c37548",
-        "install": "python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/draft-sep --commit 1c5f400671ba9ac6d558de907b815be4d2c37548 --expect-tree fec1b24c444d6c5f203558520dc576182b8c9fa083c4875e1cd1baa5b836aa81 --apply",
+        "commit": "1f91d4918d3ac1bcba1ecfa06832c2ef1429994c",
+        "install": "python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/draft-sep --commit 1f91d4918d3ac1bcba1ecfa06832c2ef1429994c --expect-tree fec1b24c444d6c5f203558520dc576182b8c9fa083c4875e1cd1baa5b836aa81 --apply",
         "path": "plugins/mcp-spec/skills/draft-sep",
         "repo": "modelcontextprotocol/specification",
-        "stars": 9755,
+        "stars": 9797,
         "tree_sha256": "fec1b24c444d6c5f203558520dc576182b8c9fa083c4875e1cd1baa5b836aa81",
         "type": "external"
       },
@@ -72493,7 +72817,7 @@
         "mcp"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -72568,7 +72892,7 @@
       ],
       "id": "modelcontextprotocol/specification:search-mcp-github",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 119,
@@ -72581,15 +72905,15 @@
         "mlops-devops"
       ],
       "plugin": null,
-      "rank": 78.03,
+      "rank": 79.58,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "1c5f400671ba9ac6d558de907b815be4d2c37548",
-        "install": "python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/search-mcp-github --commit 1c5f400671ba9ac6d558de907b815be4d2c37548 --expect-tree 603135eb93ed658454d5a8d44a2dc26bae3f59d15809e15e4aa71ebc67a88760 --apply",
+        "commit": "1f91d4918d3ac1bcba1ecfa06832c2ef1429994c",
+        "install": "python skills/skill-vetter/scripts/install.py modelcontextprotocol/specification --path plugins/mcp-spec/skills/search-mcp-github --commit 1f91d4918d3ac1bcba1ecfa06832c2ef1429994c --expect-tree 603135eb93ed658454d5a8d44a2dc26bae3f59d15809e15e4aa71ebc67a88760 --apply",
         "path": "plugins/mcp-spec/skills/search-mcp-github",
         "repo": "modelcontextprotocol/specification",
-        "stars": 9755,
+        "stars": 9797,
         "tree_sha256": "603135eb93ed658454d5a8d44a2dc26bae3f59d15809e15e4aa71ebc67a88760",
         "type": "external"
       },
@@ -72606,7 +72930,7 @@
         "org"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82152,7 +82476,7 @@
         "objective"
       ],
       "update_available": {
-        "commit": "3ca198d867ce4b616332f846ff66e5c8e5e60f95",
+        "commit": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
         "reason": "owner not on trusted list",
         "verdict": "pass"
       },
@@ -82236,7 +82560,7 @@
       ],
       "id": "vercel-labs/agent-browser:agent-browser",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 52,
@@ -82246,15 +82570,15 @@
       "pack": "browser-automation",
       "packs": [],
       "plugin": null,
-      "rank": 85.9,
+      "rank": 85.99,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skills/agent-browser --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree 8a36fb27751e4ef081a9b7efb66291f1bf1151966727bb9bc449e491bf137d90 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skills/agent-browser --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree 8a36fb27751e4ef081a9b7efb66291f1bf1151966727bb9bc449e491bf137d90 --apply",
         "path": "skills/agent-browser",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "8a36fb27751e4ef081a9b7efb66291f1bf1151966727bb9bc449e491bf137d90",
         "type": "external"
       },
@@ -82271,7 +82595,7 @@
         "automating"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82338,7 +82662,7 @@
       ],
       "id": "vercel-labs/agent-browser:agentcore",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 116,
@@ -82350,15 +82674,15 @@
         "browser-automation"
       ],
       "plugin": null,
-      "rank": 96.7,
+      "rank": 96.79,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/agentcore --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree a0a45d30f61ac972b940ca35246d8c6fcc8355c6b05ee21d708373967fbb8afc --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/agentcore --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree a0a45d30f61ac972b940ca35246d8c6fcc8355c6b05ee21d708373967fbb8afc --apply",
         "path": "skill-data/agentcore",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "a0a45d30f61ac972b940ca35246d8c6fcc8355c6b05ee21d708373967fbb8afc",
         "type": "external"
       },
@@ -82375,7 +82699,7 @@
         "browsers"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82434,7 +82758,7 @@
       ],
       "id": "vercel-labs/agent-browser:derive-client",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 89,
@@ -82446,15 +82770,15 @@
         "software-dev"
       ],
       "plugin": null,
-      "rank": 95.3,
+      "rank": 95.39,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/derive-client --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree e273d097f16b703e6a2f9ef2b80b027e9278338733790f891ddd9601b9d12839 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/derive-client --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree e273d097f16b703e6a2f9ef2b80b027e9278338733790f891ddd9601b9d12839 --apply",
         "path": "skill-data/derive-client",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "e273d097f16b703e6a2f9ef2b80b027e9278338733790f891ddd9601b9d12839",
         "type": "external"
       },
@@ -82471,7 +82795,7 @@
         "recording"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82548,7 +82872,7 @@
       ],
       "id": "vercel-labs/agent-browser:dogfood",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 225,
@@ -82560,17 +82884,17 @@
         "browser-automation"
       ],
       "plugin": null,
-      "rank": 99.0,
+      "rank": 99.09,
       "references": [
         "references/issue-taxonomy.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/dogfood --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree 24b3db742edc8a27d02baa61b2b4493209844bad176514f2fbe4f2e8b00bd3a9 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/dogfood --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree 24b3db742edc8a27d02baa61b2b4493209844bad176514f2fbe4f2e8b00bd3a9 --apply",
         "path": "skill-data/dogfood",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "24b3db742edc8a27d02baa61b2b4493209844bad176514f2fbe4f2e8b00bd3a9",
         "type": "external"
       },
@@ -82587,7 +82911,7 @@
         "repro"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82702,7 +83026,7 @@
       ],
       "id": "vercel-labs/agent-browser:electron",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 237,
@@ -82714,15 +83038,15 @@
         "communication-collab"
       ],
       "plugin": null,
-      "rank": 85.9,
+      "rank": 85.99,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/electron --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree 29cde98bbd2eab466c23e6c7c9b357904658487e5ba70f464c9a8fd0943126ed --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/electron --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree 29cde98bbd2eab466c23e6c7c9b357904658487e5ba70f464c9a8fd0943126ed --apply",
         "path": "skill-data/electron",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "29cde98bbd2eab466c23e6c7c9b357904658487e5ba70f464c9a8fd0943126ed",
         "type": "external"
       },
@@ -82739,7 +83063,7 @@
         "connect"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -82802,7 +83126,7 @@
       ],
       "id": "vercel-labs/agent-browser:modern-web-guidance",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 166,
@@ -82814,15 +83138,15 @@
         "web-frontend-design"
       ],
       "plugin": null,
-      "rank": 85.9,
+      "rank": 85.99,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/modern-web-guidance --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree d0d165350f283304c6a13173619ee19d8a109eb069acbbe5b9993e64dba16918 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/modern-web-guidance --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree d0d165350f283304c6a13173619ee19d8a109eb069acbbe5b9993e64dba16918 --apply",
         "path": "skill-data/modern-web-guidance",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "d0d165350f283304c6a13173619ee19d8a109eb069acbbe5b9993e64dba16918",
         "type": "external"
       },
@@ -82839,7 +83163,7 @@
         "layout"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -83056,7 +83380,7 @@
       ],
       "id": "vercel-labs/agent-browser:slack",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 289,
@@ -83068,17 +83392,17 @@
         "browser-automation"
       ],
       "plugin": null,
-      "rank": 89.4,
+      "rank": 89.49,
       "references": [
         "references/slack-tasks.md"
       ],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/slack --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree c0326012821de932a827a916121d9045c83e2b97df5fff911e70ecb21ec9b3e0 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/slack --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree c0326012821de932a827a916121d9045c83e2b97df5fff911e70ecb21ec9b3e0 --apply",
         "path": "skill-data/slack",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "c0326012821de932a827a916121d9045c83e2b97df5fff911e70ecb21ec9b3e0",
         "type": "external"
       },
@@ -83095,7 +83419,7 @@
         "interact"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -83164,7 +83488,7 @@
       ],
       "id": "vercel-labs/agent-browser:vercel",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 161,
@@ -83174,15 +83498,15 @@
       "pack": "mlops-devops",
       "packs": [],
       "plugin": null,
-      "rank": 96.7,
+      "rank": 96.79,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/vercel --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree a9fe07c23848ea1726bd4d49f309526006bdc32df0fc551bae160f1abcf12113 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/vercel --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree a9fe07c23848ea1726bd4d49f309526006bdc32df0fc551bae160f1abcf12113 --apply",
         "path": "skill-data/vercel",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "a9fe07c23848ea1726bd4d49f309526006bdc32df0fc551bae160f1abcf12113",
         "type": "external"
       },
@@ -83199,7 +83523,7 @@
         "deployments"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -83278,7 +83602,7 @@
       ],
       "id": "vercel-labs/agent-browser:vercel-sandbox",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 238,
@@ -83291,15 +83615,15 @@
         "security"
       ],
       "plugin": null,
-      "rank": 96.7,
+      "rank": 96.79,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/vercel-sandbox --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree e1f2cdcbc9ad05b18da061c35d8a530d16b4e9ed437f449a7e1f79d81dc788b6 --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/vercel-sandbox --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree e1f2cdcbc9ad05b18da061c35d8a530d16b4e9ed437f449a7e1f79d81dc788b6 --apply",
         "path": "skill-data/vercel-sandbox",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "e1f2cdcbc9ad05b18da061c35d8a530d16b4e9ed437f449a7e1f79d81dc788b6",
         "type": "external"
       },
@@ -83316,7 +83640,7 @@
         "inside"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -83361,7 +83685,7 @@
       ],
       "id": "vercel-labs/agent-browser:webmcp-gen",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "Apache-2.0",
       "license_class": "permissive",
       "lines": 53,
@@ -83373,15 +83697,15 @@
         "web-frontend-design"
       ],
       "plugin": null,
-      "rank": 85.9,
+      "rank": 85.99,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "d2dfc782ccdd79d25a9b4f0acced9321789cecb8",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/webmcp-gen --commit d2dfc782ccdd79d25a9b4f0acced9321789cecb8 --expect-tree c97e93bc35148d0700b2e921dfdbbbf21b5da1b7f099fb9c891f48a053e57a7b --apply",
+        "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/webmcp-gen --commit 3f43a2affd9944298104b7bb39d5f241aef85e91 --expect-tree c97e93bc35148d0700b2e921dfdbbbf21b5da1b7f099fb9c891f48a053e57a7b --apply",
         "path": "skill-data/webmcp-gen",
         "repo": "vercel-labs/agent-browser",
-        "stars": 53539,
+        "stars": 54738,
         "tree_sha256": "c97e93bc35148d0700b2e921dfdbbbf21b5da1b7f099fb9c891f48a053e57a7b",
         "type": "external"
       },
@@ -83398,7 +83722,7 @@
         "web"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -84561,7 +84885,7 @@
       ],
       "id": "vercel-labs/skills:find-skills",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "MIT",
       "license_class": "permissive",
       "lines": 142,
@@ -84571,15 +84895,15 @@
       "pack": "meta-tooling",
       "packs": [],
       "plugin": null,
-      "rank": 89.49,
+      "rank": 89.59,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit 57217cf86ba38148a57af9e90d14a4c049558330 --expect-tree 3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79 --apply",
+        "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit 281623211e5a315d8c60dc08bf5cd911c1d8fd46 --expect-tree 3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79 --apply",
         "path": "skills/find-skills",
         "repo": "vercel-labs/skills",
-        "stars": 40552,
+        "stars": 41463,
         "tree_sha256": "3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79",
         "type": "external"
       },
@@ -84596,7 +84920,7 @@
         "extending"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -84622,7 +84946,7 @@
       "headings": [],
       "id": "vercel-labs/skills:pr-labeling",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "MIT",
       "license_class": "permissive",
       "lines": 23,
@@ -84634,15 +84958,15 @@
         "operations-business"
       ],
       "plugin": null,
-      "rank": 95.49,
+      "rank": 95.59,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/pr-labeling/skills/pr-labeling --commit 57217cf86ba38148a57af9e90d14a4c049558330 --expect-tree 96b9852c856f0cbc50a62b06d278ff31e68debbbd33d030fc2e40fea85287db1 --apply",
+        "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/pr-labeling/skills/pr-labeling --commit 281623211e5a315d8c60dc08bf5cd911c1d8fd46 --expect-tree 96b9852c856f0cbc50a62b06d278ff31e68debbbd33d030fc2e40fea85287db1 --apply",
         "path": ".automations/pr-labeling/skills/pr-labeling",
         "repo": "vercel-labs/skills",
-        "stars": 40552,
+        "stars": 41463,
         "tree_sha256": "96b9852c856f0cbc50a62b06d278ff31e68debbbd33d030fc2e40fea85287db1",
         "type": "external"
       },
@@ -84659,7 +84983,7 @@
         "respecting"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -84706,7 +85030,7 @@
       ],
       "id": "vercel-labs/skills:triage",
       "kind": "skill",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "license": "MIT",
       "license_class": "permissive",
       "lines": 121,
@@ -84716,15 +85040,15 @@
       "pack": "software-dev",
       "packs": [],
       "plugin": null,
-      "rank": 94.29,
+      "rank": 94.39,
       "references": [],
       "scripts": [],
       "source": {
-        "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
-        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/triage/skills/triage --commit 57217cf86ba38148a57af9e90d14a4c049558330 --expect-tree 2dc5c97171c4c43acc342a60a299143ffbcbf3cbb2d361c16801299e4b9fdee9 --apply",
+        "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+        "install": "python skills/skill-vetter/scripts/install.py vercel-labs/skills --path .automations/triage/skills/triage --commit 281623211e5a315d8c60dc08bf5cd911c1d8fd46 --expect-tree 2dc5c97171c4c43acc342a60a299143ffbcbf3cbb2d361c16801299e4b9fdee9 --apply",
         "path": ".automations/triage/skills/triage",
         "repo": "vercel-labs/skills",
-        "stars": 40552,
+        "stars": 41463,
         "tree_sha256": "2dc5c97171c4c43acc342a60a299143ffbcbf3cbb2d361c16801299e4b9fdee9",
         "type": "external"
       },
@@ -84741,7 +85065,7 @@
         "fixes"
       ],
       "vet": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "findings": {
           "critical": 0,
           "high": 0,
@@ -84792,5 +85116,5 @@
       "when": ""
     }
   ],
-  "updated": "2026-11-23T12:50:39Z"
+  "updated": "2026-11-30T13:48:38Z"
 }

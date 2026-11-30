@@ -24,6 +24,10 @@
 
 - Declares no pre-approved tools; Claude asks as usual.
 
+## Related skills
+
+- [anthropics/claude-plugins-official:hosted](anthropics-claude-plugins-official-hosted.md) - Hosted Claude Security: list what it has open for this repository, show one of its findings from a link or an 
+
 ## Invoke / install
 
 - Invoke: `/fewer-permission-prompts`

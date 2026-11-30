@@ -2,7 +2,7 @@
 
 Writing, reviewing, debugging, testing and architecting code across languages.
 
-130 skill(s). Back to the [catalog](../README.md).
+131 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -117,6 +117,7 @@ Writing, reviewing, debugging, testing and architecting code across languages.
 | [`google-gemini/gemini-cli:tui-tester`](../skills/google-gemini-gemini-cli-tui-tester.md) | Expert guidance for testing Gemini CLI behavior and visual output using terminal automation. | verified |
 | [`google-gemini/gemini-skills:gemini-api-dev`](../skills/google-gemini-gemini-skills-gemini-api-dev.md) | Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech gene | verified |
 | [`google-gemini/gemini-skills:gemini-live-api-dev`](../skills/google-gemini-gemini-skills-gemini-live-api-dev.md) | Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) to Gemini 3.8 Live. C | verified |
+| [`huggingface/skills:huggingface-gradio`](../skills/huggingface-skills-huggingface-gradio.md) | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners,  | verified |
 | [`init`](../skills/init.md) | Initialize a project with a CLAUDE.md that documents the codebase for future sessions. | installed |
 | [`karpathy-guidelines`](../skills/karpathy-guidelines.md) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface ass | installed |
 | [`microsoft/skills:frontend-design-review`](../skills/microsoft-skills-frontend-design-review.md) | Review and create distinctive, production-grade frontend interfaces with high design quality and design system compliance. Evaluates using three pillars: frictionless ins | verified |

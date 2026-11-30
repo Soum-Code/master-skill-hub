@@ -111,6 +111,7 @@
 - `google-gemini/gemini-cli:tui-tester` - Expert guidance for testing Gemini CLI behavior and visual output using terminal automation.
 - `google-gemini/gemini-skills:gemini-api-dev` - Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice 
 - `google-gemini/gemini-skills:gemini-live-api-dev` - Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) to Gemini 3.8 Live. Covers WebSocket-base
+- `huggingface/skills:huggingface-gradio` - Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.
 - `init` - Initialize a project with a CLAUDE.md that documents the codebase for future sessions.
 - `karpathy-guidelines` - Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define
 - `microsoft/skills:frontend-design-review` - Review and create distinctive, production-grade frontend interfaces with high design quality and design system compliance. Evaluates using three pillars: frictionless insight-to-action, qual

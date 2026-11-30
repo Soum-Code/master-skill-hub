@@ -1,20 +1,20 @@
 # claude-security
 
-> Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), or suggest patches (findings turned into targeted patch files, each verified by a panel of agents, that you apply when you choose). Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, or to fix or patch Claude Security findings.
+> Claude Security: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or one commit), triage existing findings (another scanner's SARIF file or an earlier report, checked against the code), or suggest patches (findings turned into targeted patch files, each analyzed by a panel of agents, that you apply when you choose). Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, to triage, validate or prioritize a SARIF file's or an earlier report's findings with the Claude Security plugin, or to fix or patch the findings of a report that this plugin wrote.
 
 | | |
 |---|---|
 | **ID** | `anthropics/claude-plugins-official:claude-security` |
-| **Pack** | Security & Privacy (also: AI / ML Engineering) |
+| **Pack** | Operations & Business (also: Security & Privacy, AI / ML Engineering, Claude / Skills / Plugin Tooling) |
 | **Kind** | skill |
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
 | **License** | Apache-2.0 |
-| **Size** | 70 lines in SKILL.md, 7 file(s) |
+| **Size** | 66 lines in SKILL.md, 10 file(s) |
 
 ## When to use it
 
-- Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, or to fix or patch Claude Security findings.
+- Use when the user asks to scan, audit or check code with Claude Security, to scan their changes with Claude Security, to triage, validate or prioritize a SARIF file's or an earlier report's findings with the Claude Security plugin, or to fix or patch the findi.
 
 ## What it says up front
 
@@ -25,29 +25,31 @@
 The skill's own section headings, in order:
 
 - The front-desk menu
+- A threat model
 - Environment and Paths (substituted at invocation, use verbatim)
 - What to say about safety, if asked
+- Scheduling tools
 - Existing Findings
 
 ## What it bundles
 
-- 6 other file(s)
+- 9 other file(s)
 
 ## Permissions and risk notes
 
-- Pre-approved tools: `Read`, `Write`, `Edit`, `Glob`, `Grep`, `AskUserQuestion`, `Workflow`, `Workflow(claude-security:scan)`, `Agent(claude-security:scan-inventory, claude-security:scan-r`, `Bash(date *)`, `Bash(ls *)`, `Bash(wc *)`, `Bash(mkdir -p *)`, `Bash(git *)`, `Bash(GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0 git *`, `Bash(find . -maxdepth 1 -type d -name "CLAUDE-SECURITY-2*")`, `Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/render_report.py`, `Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/save_result.py" `, `Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/write_scan_meta.`, `Bash(bash "${CLAUDE_PLUGIN_ROOT}/scripts/keep-waiting.sh" *)`, `Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/patch_artifacts.`, `Bash(sleep *)`, `Bash(GIT_TERMINAL_PROMPT=0 git *)`
+- Pre-approved tools: `Read`, `Glob`, `Grep`, `AskUserQuestion`
 
 ## Related skills
 
 - [anthropics/claude-plugins-official:claude-md-improver](anthropics-claude-plugins-official-claude-md-improver.md) - Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix
-- [affaan-m/ECC:security-scan](affaan-m-ecc-security-scan.md) - Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and 
-- [openai/skills:yeet](openai-skills-yeet.md) - Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow usin
-- [affaan-m/ECC:context-budget](affaan-m-ecc-context-budget.md) - Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bou
+- [anthropics/claude-plugins-official:threat-model](anthropics-claude-plugins-official-threat-model.md) - Claude Security plugin: create or update a repository's threat model, or check the findings of a report that t
+- [anthropics/claude-plugins-official:attack-surface-analysis](anthropics-claude-plugins-official-attack-surface-analysis.md) - Attack surface analysis: a long audit in three stages (default attack surface reduction, early reachability au
+- [affaan-m/ECC:issue-review](affaan-m-ecc-issue-review.md) - Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report 
 
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:claude-security`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 5912501c4916daebe0c74aaa66365851e5e71533bd9c4b5bc041733567593278 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree f176832321ba69bf954b16b25475518fd5db80f22302ffbc64085ebcae2f3734 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

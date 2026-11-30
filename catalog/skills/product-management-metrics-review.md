@@ -66,6 +66,7 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [anthropics/knowledge-work-plugins:analyze](anthropics-knowledge-work-plugins-analyze.md) - Answer data questions -- from quick lookups to full analyses. Use when looking up a single metric, investigati
+- [anthropics/claude-plugins-official:ci-review](anthropics-claude-plugins-official-ci-review.md) - The scan that the plugin's GitHub Action runs.
 
 ## Invoke / install
 

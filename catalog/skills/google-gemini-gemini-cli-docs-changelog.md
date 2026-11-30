@@ -53,7 +53,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:docs-changelog`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/docs-changelog --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree 5c895bc92b6a34d778d486f5d7d40f1799ba85b35b4cde7972a44ff56762ec85 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/docs-changelog --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree 5c895bc92b6a34d778d486f5d7d40f1799ba85b35b4cde7972a44ff56762ec85 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

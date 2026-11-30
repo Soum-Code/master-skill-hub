@@ -2,7 +2,7 @@
 
 CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management.
 
-59 skill(s). Back to the [catalog](../README.md).
+60 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -19,6 +19,7 @@ CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release m
 | [`affaan-m/ECC:recsys-pipeline-architect`](../skills/affaan-m-ecc-recsys-pipeline-architect.md) | Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's open-so | verified |
 | [`affaan-m/ECC:terminal-ops`](../skills/affaan-m-ecc-terminal-ops.md) | Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of w | verified |
 | [`affaan-m/ECC:uncloud`](../skills/affaan-m-ecc-uncloud.md) | Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling, inspe | verified |
+| [`anthropics/claude-plugins-official:ci-review`](../skills/anthropics-claude-plugins-official-ci-review.md) | The scan that the plugin's GitHub Action runs. | verified |
 | [`bm:pr-branch`](../skills/bm-pr-branch.md) | Create a clean PR branch by filtering out .planning/ commits — ready for code review | installed |
 | [`bm:ship`](../skills/bm-ship.md) | Create PR, run review, and prepare for merge after verification passes | installed |
 | [`engineering:deploy-checklist`](../skills/engineering-deploy-checklist.md) | Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migrations or feature flags, verifying CI status and approvals b | installed |

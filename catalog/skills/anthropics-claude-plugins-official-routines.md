@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:routines`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

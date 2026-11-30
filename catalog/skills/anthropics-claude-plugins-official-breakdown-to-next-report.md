@@ -52,7 +52,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:breakdown-to-next-report`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-to-next-report --commit 73c8cf3ea7e296057b467990f2f5d61b4c922260 --expect-tree 8dfaf4466e5d10fbf50405a75f422242783c24d954a4e0fb0e1351d0fbb7d773 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-to-next-report --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 8dfaf4466e5d10fbf50405a75f422242783c24d954a4e0fb0e1351d0fbb7d773 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

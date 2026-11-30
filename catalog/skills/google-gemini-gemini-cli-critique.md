@@ -41,15 +41,15 @@ The skill's own section headings, in order:
 
 ## Related skills
 
+- [anthropics/claude-plugins-official:ci-review](anthropics-claude-plugins-official-ci-review.md) - The scan that the plugin's GitHub Action runs.
 - [google-gemini/gemini-cli:metrics](google-gemini-gemini-cli-metrics.md) - Expertise in analyzing time-series repository health metrics, investigating root causes, and proposing proacti
 - [google-gemini/gemini-cli:github-issue-creator](google-gemini-gemini-cli-github-issue-creator.md) - Use this skill when asked to create a GitHub issue. It handles different issue types (bug, feature, etc.) usin
 - [google-gemini/gemini-cli:ci](google-gemini-gemini-cli-ci.md) - A specialized skill for Gemini CLI that provides high-performance, fail-fast monitoring of GitHub Actions work
-- [bm:audit-fix](bm-audit-fix.md) - Autonomous audit-to-fix pipeline — find issues, classify, fix, test, commit
 
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:critique`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit eecccfcd5aff25de5e78135ca20f7abe3f566955 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._
