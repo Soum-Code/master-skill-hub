@@ -49,7 +49,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:critique`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit 60f8082b14ffa7f10b608270232f3f57b5abbec8 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path tools/gemini-cli-bot/.gemini/skills/critique --commit 8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6 --expect-tree e4b84ffb18337ba81025b38d05d87acf8a318902e297b021394b460a1b4e2229 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

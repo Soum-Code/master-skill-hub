@@ -7,7 +7,7 @@ One skill that picks the right skill. It knows 200+ skills grouped by industry a
 Works in **Claude Code** (global, all projects) and **claude.ai** (upload a zip).
 
 <!-- STATS:START -->
-**753 skills** in 20 packs - 400 candidates awaiting approval - 66 quarantined. Registry updated 2026-11-30.
+**755 skills** in 20 packs - 400 candidates awaiting approval - 68 quarantined. Registry updated 2026-12-07.
 
 | Pack | Skills |
 |---|---|
@@ -20,14 +20,14 @@ Works in **Claude Code** (global, all projects) and **claude.ai** (upload a zip)
 | [Documents, Writing & Content](catalog/packs/docs-content.md) | 36 |
 | [Data & Analytics](catalog/packs/data-analytics.md) | 29 |
 | [Operations & Business](catalog/packs/operations-business.md) | 26 |
+| [Browser & Web Automation](catalog/packs/browser-automation.md) | 25 |
 | [Productivity & Automation](catalog/packs/productivity-automation.md) | 25 |
-| [Browser & Web Automation](catalog/packs/browser-automation.md) | 24 |
 | [Communication & Collaboration](catalog/packs/communication-collab.md) | 22 |
 | [Product Management](catalog/packs/product-mgmt.md) | 21 |
 | [Security & Privacy](catalog/packs/security.md) | 20 |
 | [Careers, Jobs & Hiring](catalog/packs/careers-jobs.md) | 17 |
 | [Legal & Compliance](catalog/packs/legal-compliance.md) | 17 |
-| [Creative & Media](catalog/packs/creative-media.md) | 15 |
+| [Creative & Media](catalog/packs/creative-media.md) | 16 |
 | [Finance & Accounting](catalog/packs/finance-accounting.md) | 14 |
 | [Research & Learning](catalog/packs/research-learning.md) | 13 |
 | [general](catalog/packs/general.md) | 4 |

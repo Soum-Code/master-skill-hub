@@ -49,7 +49,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:claude-security`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree f176832321ba69bf954b16b25475518fd5db80f22302ffbc64085ebcae2f3734 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/claude-security --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree f176832321ba69bf954b16b25475518fd5db80f22302ffbc64085ebcae2f3734 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

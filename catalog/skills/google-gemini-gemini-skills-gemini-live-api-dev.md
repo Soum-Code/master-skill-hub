@@ -1,6 +1,6 @@
 # gemini-live-api-dev
 
-> Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) to Gemini 3.8 Live. Covers WebSocket-based audio/video/text streaming, voice activity detection (VAD), background reasoning (extended thinking), asynchronous function calling, session management, ephemeral tokens, live transcription, and live translation. SDKs covered - google-genai (Python), @google/genai (JavaScript/TypeScript).
+> Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.8) to Gemini 4 Live and Gemini 4 Live Translate. Covers WebSocket-based audio/video/text streaming, Proactive Video, mid-session context updates, 2,000+ preset voices, voice activity detection (VAD), background reasoning, asynchronous function calling, session management, ephemeral tokens, live transcription, and live translation. SDKs covered - google-genai (Python), @google/genai (JavaScript/TypeScript).
 
 | | |
 |---|---|
@@ -10,11 +10,11 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) |
 | **License** | Apache-2.0 |
-| **Size** | 409 lines in SKILL.md, 2 file(s) |
+| **Size** | 481 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
-- Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) to Gemini 3.8 Live.
+- Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.8) to Gemini 4 Live and Gemini 4 Live Translate.
 
 ## What it says up front
 
@@ -37,9 +37,15 @@ The skill's own section headings, in order:
   - Sending Audio
   - Sending Video
   - Receiving Audio and Text
-- Background Reasoning (Extended Thinking)
-- Live Translation (Gemini Live Translate)
+- Background Reasoning
+- Gemini 4 Live Capabilities
+  - Voices (`gemini-4-live`)
+  - Proactive Video
+  - Mid-Session Instruction & Tool Updates
+  - Implicit Session Prefix Caching
+- Live Translation (Gemini 4 Live Translate)
   - Model
+  - Voices & Instructions
   - Configuration (`TranslationConfig`)
 - Live Streaming Transcription (Gemini Live Transcribe)
   - Model
@@ -48,12 +54,6 @@ The skill's own section headings, in order:
   - JavaScript
   - Raw WebSockets
 - Limitations
-- Upgrading & Migration
-- Best Practices
-- Documentation Lookup
-  - When MCP is Installed (Preferred)
-  - When MCP is NOT Installed (Fallback Only)
-  - Key Documentation Pages
 
 ## What it bundles
 
@@ -65,15 +65,15 @@ The skill's own section headings, in order:
 
 ## Related skills
 
+- [google-gemini/gemini-skills:genie-4-live-world](google-gemini-gemini-skills-genie-4-live-world.md) - Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/g
 - [google-gemini/gemini-skills:gemini-api-dev](google-gemini-gemini-skills-gemini-api-dev.md) - Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal un
 - [microsoft/skills:azure-ai-voicelive-dotnet](microsoft-skills-azure-ai-voicelive-dotnet.md) - Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communica
 - [microsoft/skills:podcast-generation](microsoft-skills-podcast-generation.md) - Generate AI-powered podcast-style audio narratives using Azure OpenAI's GPT Realtime Mini model via WebSocket.
-- [microsoft/skills:copilot-sdk](microsoft-skills-copilot-sdk.md) - Build applications powered by GitHub Copilot using the Copilot SDK. Use when creating programmatic integration
 
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-skills:gemini-live-api-dev`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-live-api-dev --commit c4d0c62c1240e08a90546186bf320600ab6a039a --expect-tree 4b96b28f0fa7bb3593953c5d84a04860520f71a5a949c377ed45982d05beb04e --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-live-api-dev --commit 4f9ba8fd7796074d3818b8f4bd16891687e89c09 --expect-tree 9e40c2b7d04ab6e8ce7ef020838f2e1d895c7d0c202a52e350eb21939c9b820d --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-trackio`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-trackio --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree 4dc98cc45fe3706ddd03d78db3e89088dc2f728a7e7d45bd0832bc06e0d2b682 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-trackio --commit 8ab9f63527603e0422cbc81aa275a1c11dcffa64 --expect-tree 4dc98cc45fe3706ddd03d78db3e89088dc2f728a7e7d45bd0832bc06e0d2b682 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

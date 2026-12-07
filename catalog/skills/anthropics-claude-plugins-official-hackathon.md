@@ -43,7 +43,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:hackathon`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/hackathon --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree 79b088388f962676f39bcafda22af795037e8d59a4ade6291093a6778b107493 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/hackathon --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree 79b088388f962676f39bcafda22af795037e8d59a4ade6291093a6778b107493 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

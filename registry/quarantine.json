@@ -53,14 +53,14 @@
       ]
     },
     {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "first_seen": "2026-10-24",
       "id": "addyosmani/agent-skills:source-driven-development",
       "repo": "addyosmani/agent-skills",
       "top_findings": [
         {
           "file": "SKILL.md",
-          "line": 110,
+          "line": 111,
           "rule": "inj-override",
           "severity": "high"
         }
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+      "commit": "93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6",
       "first_seen": "2026-10-24",
       "id": "anthropics/knowledge-work-plugins:nextflow-development",
       "repo": "anthropics/knowledge-work-plugins",
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "first_seen": "2026-10-24",
       "id": "anthropics/skills:claude-api",
       "repo": "anthropics/skills",
@@ -248,14 +248,14 @@
         },
         {
           "file": "shared/model-migration.md",
-          "line": 863,
+          "line": 882,
           "rule": "inj-override",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "84894eb260100ac59109505ddec0a890c13a3acd",
+      "commit": "e823f6c269890d1547ef386694e387e6db9a413f",
       "first_seen": "2026-11-02",
       "id": "career-ops-hq/career-ops:career-ops",
       "repo": "career-ops-hq/career-ops",
@@ -275,7 +275,7 @@
       ]
     },
     {
-      "commit": "01a55d74b35ef0bb23a1cbc531346893ee67ac1a",
+      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:data-scientist",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "commit": "01a55d74b35ef0bb23a1cbc531346893ee67ac1a",
+      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:frontend",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "commit": "01a55d74b35ef0bb23a1cbc531346893ee67ac1a",
+      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:programming",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -353,7 +353,7 @@
       ]
     },
     {
-      "commit": "01a55d74b35ef0bb23a1cbc531346893ee67ac1a",
+      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:ultimate-browsing",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -367,7 +367,7 @@
       ]
     },
     {
-      "commit": "01a55d74b35ef0bb23a1cbc531346893ee67ac1a",
+      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
       "first_seen": "2026-11-30",
       "id": "code-yeongyu/oh-my-openagent:ultrawork",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -381,7 +381,7 @@
       ]
     },
     {
-      "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
       "first_seen": "2026-10-24",
       "id": "coreyhaines31/marketingskills:directory-submissions",
       "repo": "coreyhaines31/marketingskills",
@@ -415,7 +415,7 @@
       ]
     },
     {
-      "commit": "0a0dadb81dcd0b27802f9695a9a80b2864066062",
+      "commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:claude-code-guide",
       "repo": "davila7/claude-code-templates",
@@ -429,7 +429,7 @@
       ]
     },
     {
-      "commit": "0a0dadb81dcd0b27802f9695a9a80b2864066062",
+      "commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:owasp-security",
       "repo": "davila7/claude-code-templates",
@@ -461,7 +461,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bb-local-toolkit",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -499,7 +499,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bug-bounty",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:cloud-iam-deep",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -575,7 +575,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-brute-force",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -589,7 +589,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cicd",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -603,7 +603,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cloud-misconfig",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -623,7 +623,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-file-upload",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -661,7 +661,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-graphql",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -675,7 +675,7 @@
       ]
     },
     {
-      "commit": "08e7a233aef636d778555076f339270dd8f86928",
+      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-k8s",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -707,7 +707,7 @@
       ]
     },
     {
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
       "first_seen": "2026-11-16",
       "id": "emilkowalski/skills:ask-sonner",
       "repo": "emilkowalski/skills",
@@ -745,28 +745,28 @@
       ]
     },
     {
-      "commit": "6f7488a70f23bc71745bde704eda98033cc33bfa",
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:benchmark-models",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "SKILL.md.tmpl",
-          "line": 94,
+          "line": 97,
           "rule": "cred-paths",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "6f7488a70f23bc71745bde704eda98033cc33bfa",
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:browse",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "src/cli.ts",
-          "line": 1299,
+          "line": 1350,
           "rule": "inj-override",
           "severity": "high"
         },
@@ -797,97 +797,111 @@
       ]
     },
     {
-      "commit": "6f7488a70f23bc71745bde704eda98033cc33bfa",
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:careful",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "SKILL.md.tmpl",
-          "line": 67,
+          "line": 71,
           "rule": "destructive",
           "severity": "high"
         },
         {
           "file": "SKILL.md.tmpl",
-          "line": 69,
+          "line": 73,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "bin/check-careful.sh",
-          "line": 36,
+          "line": 51,
           "rule": "destructive",
           "severity": "high"
         },
         {
           "file": "bin/check-careful.sh",
-          "line": 37,
+          "line": 52,
           "rule": "destructive",
           "severity": "high"
         },
         {
           "file": "bin/check-careful.sh",
-          "line": 38,
+          "line": 53,
           "rule": "destructive",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "6f7488a70f23bc71745bde704eda98033cc33bfa",
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "first_seen": "2026-12-07",
+      "id": "garrytan/gstack:digital-twin",
+      "repo": "garrytan/gstack",
+      "top_findings": [
+        {
+          "file": "references/tool-recipes.md",
+          "line": 10,
+          "rule": "raw-ip-url",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": ".github/docker/Dockerfile.ci",
-          "line": 102,
+          "line": 115,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
-          "file": ".github/scripts/dia-gui-readiness.c",
-          "line": 76,
-          "rule": "cred-paths",
-          "severity": "high"
-        },
-        {
-          "file": ".github/scripts/qualify-dia-macos.ts",
-          "line": 1014,
-          "rule": "cred-paths",
-          "severity": "high"
-        },
-        {
           "file": "CHANGELOG.md",
-          "line": 11994,
+          "line": 18893,
           "rule": "exfil-sink",
           "severity": "high"
         },
         {
           "file": "benchmark-models/SKILL.md.tmpl",
-          "line": 94,
+          "line": 97,
           "rule": "cred-paths",
+          "severity": "high"
+        },
+        {
+          "file": "bin/gstack-gbrain-install",
+          "line": 18,
+          "rule": "exec-remote",
+          "severity": "high"
+        },
+        {
+          "file": "bin/gstack-gbrain-install",
+          "line": 82,
+          "rule": "exec-remote",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "6f7488a70f23bc71745bde704eda98033cc33bfa",
+      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack-upgrade",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "SKILL.md.tmpl",
-          "line": 178,
+          "line": 185,
           "rule": "exec-remote",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "3dea0cddce46aed4e36621ce09832b3ea4c4c8e5",
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
       "first_seen": "2026-11-02",
       "id": "heygen-com/hyperframes:frost-sequence-camera-orbit",
       "repo": "heygen-com/hyperframes",
@@ -901,7 +915,7 @@
       ]
     },
     {
-      "commit": "3dea0cddce46aed4e36621ce09832b3ea4c4c8e5",
+      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
       "first_seen": "2026-11-23",
       "id": "heygen-com/hyperframes:media-use",
       "repo": "heygen-com/hyperframes",
@@ -914,7 +928,7 @@
         },
         {
           "file": "scripts/lib/received-env.mjs",
-          "line": 295,
+          "line": 294,
           "rule": "cred-paths",
           "severity": "high"
         }
@@ -935,7 +949,7 @@
       ]
     },
     {
-      "commit": "2107c767942af0e3b15c387f6ef3509179c5e91d",
+      "commit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
       "first_seen": "2026-11-23",
       "id": "mvanhorn/last30days-skill:last30days",
       "repo": "mvanhorn/last30days-skill",
@@ -955,7 +969,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-11-23",
       "id": "nanocoai/nanoclaw:add-codex",
       "repo": "nanocoai/nanoclaw",
@@ -993,7 +1007,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-cursor",
       "repo": "nanocoai/nanoclaw",
@@ -1013,7 +1027,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-dashboard",
       "repo": "nanocoai/nanoclaw",
@@ -1027,7 +1041,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-iron-proxy",
       "repo": "nanocoai/nanoclaw",
@@ -1047,7 +1061,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-onecli",
       "repo": "nanocoai/nanoclaw",
@@ -1073,7 +1087,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-teams",
       "repo": "nanocoai/nanoclaw",
@@ -1087,7 +1101,7 @@
       ]
     },
     {
-      "commit": "6b57f87f8871d8a908d8d5b90b7c5abe176b0b8e",
+      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-telegram",
       "repo": "nanocoai/nanoclaw",
@@ -1107,7 +1121,7 @@
       ]
     },
     {
-      "commit": "556ccc524a803e5d914883d888ee7e15c46b42ce",
+      "commit": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
       "first_seen": "2026-10-24",
       "id": "nexu-io/open-design:docs-page",
       "repo": "nexu-io/open-design",
@@ -1144,6 +1158,26 @@
           "file": "scripts/take_screenshot.py",
           "line": 27,
           "rule": "exec-obfuscated",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "commit": "e823f6c269890d1547ef386694e387e6db9a413f",
+      "first_seen": "2026-12-07",
+      "id": "santifer/career-ops:career-ops",
+      "repo": "santifer/career-ops",
+      "top_findings": [
+        {
+          "file": "",
+          "line": 0,
+          "rule": "no-skill-md",
+          "severity": "high"
+        },
+        {
+          "file": "SKILL.md",
+          "line": 0,
+          "rule": "symlink",
           "severity": "high"
         }
       ]
@@ -1227,7 +1261,7 @@
       ]
     },
     {
-      "commit": "9dc56ec0f7bfa736d80e78f53e0d31d7692c2808",
+      "commit": "4f100670bac7eaaa43d11912a860df53db0e66a4",
       "first_seen": "2026-10-24",
       "id": "sickn33/agentic-awesome-skills:agent-evaluation",
       "repo": "sickn33/agentic-awesome-skills",
@@ -1301,7 +1335,7 @@
       ]
     },
     {
-      "commit": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
       "first_seen": "2026-11-23",
       "id": "thedotmack/claude-mem:agent-cost-report",
       "repo": "thedotmack/claude-mem",
@@ -1315,7 +1349,7 @@
       ]
     },
     {
-      "commit": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:do",
       "repo": "thedotmack/claude-mem",
@@ -1335,7 +1369,7 @@
       ]
     },
     {
-      "commit": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:mode-creator",
       "repo": "thedotmack/claude-mem",
@@ -1349,7 +1383,7 @@
       ]
     },
     {
-      "commit": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:openclaw",
       "repo": "thedotmack/claude-mem",
@@ -1387,26 +1421,26 @@
       ]
     },
     {
-      "commit": "a9db4e011bed14673170531e3ab6da488016e58e",
+      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
       "first_seen": "2026-11-09",
       "id": "thedotmack/claude-mem:request-progress",
       "repo": "thedotmack/claude-mem",
       "top_findings": [
         {
           "file": "scripts/request-groups.mjs",
-          "line": 1984,
+          "line": 2002,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 1992,
+          "line": 2010,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 2106,
+          "line": 2124,
           "rule": "exfil-sink",
           "severity": "high"
         }
@@ -1447,5 +1481,5 @@
       ]
     }
   ],
-  "updated": "2026-11-30T13:48:38Z"
+  "updated": "2026-12-07T13:37:25Z"
 }

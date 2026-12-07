@@ -74,7 +74,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:scientific-problem-selection`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/scientific-problem-selection --commit 5e504ae11498f2b8daa30d86b7dab97b2ecd8092 --expect-tree 18b25f7e7641e816ad62f4ea2293469794d3367a20345a2d5c349cd6a8512676 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path bio-research/skills/scientific-problem-selection --commit 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6 --expect-tree 18b25f7e7641e816ad62f4ea2293469794d3367a20345a2d5c349cd6a8512676 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

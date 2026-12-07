@@ -1,6 +1,6 @@
 # Skill catalog
 
-753 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+755 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
@@ -15,14 +15,14 @@
 | [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | [Data & Analytics](packs/data-analytics.md) | 29 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
 | [Operations & Business](packs/operations-business.md) | 26 | Process design, capacity planning, vendor management, status reports, change management. |
+| [Browser & Web Automation](packs/browser-automation.md) | 25 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
 | [Productivity & Automation](packs/productivity-automation.md) | 25 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
-| [Browser & Web Automation](packs/browser-automation.md) | 24 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
 | [Communication & Collaboration](packs/communication-collab.md) | 22 | Slack, email, meetings, standups, internal comms, stakeholder updates, briefings. |
 | [Product Management](packs/product-mgmt.md) | 21 | PRDs, roadmaps, specs, sprint planning, stakeholder updates, user research synthesis. |
 | [Security & Privacy](packs/security.md) | 20 | Security review, vulnerability analysis, secrets hygiene, threat modelling, safe skill vetting. |
 | [Careers, Jobs & Hiring](packs/careers-jobs.md) | 17 | Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, networking. |
 | [Legal & Compliance](packs/legal-compliance.md) | 17 | Contract review, NDAs, compliance checks, risk assessment, e-signature, privacy/DPA. |
-| [Creative & Media](packs/creative-media.md) | 15 | Generative art, GIFs, imagery, themes, branding, video/audio helpers. |
+| [Creative & Media](packs/creative-media.md) | 16 | Generative art, GIFs, imagery, themes, branding, video/audio helpers. |
 | [Finance & Accounting](packs/finance-accounting.md) | 14 | Journal entries, reconciliations, close, financial statements, audit support, SOX, variance analysis. |
 | [Research & Learning](packs/research-learning.md) | 13 | Deep research, literature review, brainstorming, explaining, study and teaching aids. |
 | [general](packs/general.md) | 4 |  |
@@ -54,7 +54,7 @@
 ## Pending review
 
 - [400 candidates](candidates.md) vetted and waiting for a human OK
-- [66 quarantined](quarantine.md) repos that failed vetting
+- [68 quarantined](quarantine.md) repos that failed vetting
 
 ## Everything, A to Z
 
@@ -617,8 +617,9 @@
 | [`google-gemini/gemini-cli:string-reviewer`](skills/google-gemini-gemini-cli-string-reviewer.md) | software-dev | Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity, usefulnes |
 | [`google-gemini/gemini-cli:tui-tester`](skills/google-gemini-gemini-cli-tui-tester.md) | software-dev | Expert guidance for testing Gemini CLI behavior and visual output using terminal automation. |
 | [`google-gemini/gemini-skills:gemini-api-dev`](skills/google-gemini-gemini-skills-gemini-api-dev.md) | software-dev | Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video gen |
-| [`google-gemini/gemini-skills:gemini-live-api-dev`](skills/google-gemini-gemini-skills-gemini-live-api-dev.md) | software-dev | Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) t |
+| [`google-gemini/gemini-skills:gemini-live-api-dev`](skills/google-gemini-gemini-skills-gemini-live-api-dev.md) | software-dev | Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3. |
 | [`google-gemini/gemini-skills:gemini-omni-flash-api`](skills/google-gemini-gemini-skills-gemini-omni-flash-api.md) | creative-media | Use this skill for generative video editing, text-to-video, image- and video-referenced video generation, first-frame-to-video, first-and-last-frame t |
+| [`google-gemini/gemini-skills:genie-4-live-world`](skills/google-gemini-gemini-skills-genie-4-live-world.md) | creative-media | Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) over the Live Interactions API ( |
 | [`huggingface/skills:hf-cloud-python-env-setup`](skills/huggingface-skills-hf-cloud-python-env-setup.md) | meta-tooling | Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code w |
 | [`huggingface/skills:hf-cloud-sagemaker-deployment-planner`](skills/huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) | mlops-devops | Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model |
 | [`huggingface/skills:hf-cloud-sagemaker-iam-preflight`](skills/huggingface-skills-hf-cloud-sagemaker-iam-preflight.md) | mlops-devops | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, tra |
@@ -796,6 +797,7 @@
 | [`vercel-labs/agent-browser:dogfood`](skills/vercel-labs-agent-browser-dogfood.md) | software-dev | Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to "dogfood", "QA", "exploratory test",  |
 | [`vercel-labs/agent-browser:electron`](skills/vercel-labs-agent-browser-electron.md) | browser-automation | Automate Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify, etc.) using agent-browser via Chrome DevTools Protocol. Use when the  |
 | [`vercel-labs/agent-browser:modern-web-guidance`](skills/vercel-labs-agent-browser-modern-web-guidance.md) | browser-automation | Apply Chrome's Modern Web Guidance to frontend code, then verify the built page in a real browser with agent-browser. Use when asked to build or moder |
+| [`vercel-labs/agent-browser:poppy`](skills/vercel-labs-agent-browser-poppy.md) | browser-automation | Join a browser that agent-browser controls to a Personal Agent Protocol Session with the experimental `agent-browser poppy join` command. Use when a s |
 | [`vercel-labs/agent-browser:protected-vercel-deployments`](skills/vercel-labs-agent-browser-protected-vercel-deployments.md) | mlops-devops | Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection with agent-browser. Use when a preview or product |
 | [`vercel-labs/agent-browser:slack`](skills/vercel-labs-agent-browser-slack.md) | communication-collab | Interact with Slack workspaces using browser automation. Use when the user needs to check unread channels, navigate Slack, send messages, extract data |
 | [`vercel-labs/agent-browser:vercel`](skills/vercel-labs-agent-browser-vercel.md) | mlops-devops | Access and test Vercel deployments with agent-browser, behind Deployment Protection or at a different feature flag variant. Use when a preview or prod |

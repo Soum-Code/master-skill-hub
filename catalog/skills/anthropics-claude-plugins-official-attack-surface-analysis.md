@@ -51,7 +51,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:attack-surface-analysis`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/attack-surface-analysis --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree ae97643ecceeaf7a7dff88776a85de77e1602342e955622fed4b655e938f4331 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/attack-surface-analysis --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree ae97643ecceeaf7a7dff88776a85de77e1602342e955622fed4b655e938f4331 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

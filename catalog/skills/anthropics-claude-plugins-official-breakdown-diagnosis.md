@@ -61,7 +61,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:breakdown-diagnosis`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-diagnosis --commit 0fbfda5a91f4adc311daca25acc99132f40f0b6e --expect-tree ac57c4d9f0f97f7ddb607e6dafde7ee60115755411177059b7404934da7df9d9 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/breakdown-diagnosis --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree ac57c4d9f0f97f7ddb607e6dafde7ee60115755411177059b7404934da7df9d9 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

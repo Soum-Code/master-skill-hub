@@ -42,7 +42,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-gradio`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-gradio --commit aafb3adfb80951cc90836cc6fd17bb345aa49eef --expect-tree c3500c7cdeed0cba55b3c5424734c5960facf987fcd28a25aa50c30005d851cf --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-gradio --commit 8ab9f63527603e0422cbc81aa275a1c11dcffa64 --expect-tree c3500c7cdeed0cba55b3c5424734c5960facf987fcd28a25aa50c30005d851cf --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._
