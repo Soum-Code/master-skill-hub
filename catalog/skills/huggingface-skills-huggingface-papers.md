@@ -45,12 +45,12 @@ The skill's own section headings, in order:
 - [huggingface/skills:huggingface-paper-publisher](huggingface-skills-huggingface-paper-publisher.md) - Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to model
 - [huggingface/skills:hf-mcp](huggingface-skills-hf-mcp.md) - Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch do
 - [huggingface/skills:huggingface-datasets](huggingface-skills-huggingface-datasets.md) - Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, 
-- [openai/skills:netlify-deploy](openai-skills-netlify-deploy.md) - Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, 
+- [huggingface/skills:hf-space-static](huggingface-skills-hf-space-static.md) - Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only w
 
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-papers`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-papers --commit 8ab9f63527603e0422cbc81aa275a1c11dcffa64 --expect-tree 2b35a6245d16186543d5f1c82e5e1d28197909f5bf61fb6d8da6668ff772614b --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-papers --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 2b35a6245d16186543d5f1c82e5e1d28197909f5bf61fb6d8da6668ff772614b --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

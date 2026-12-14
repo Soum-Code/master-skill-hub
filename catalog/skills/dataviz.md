@@ -27,6 +27,7 @@
 ## Related skills
 
 - [anthropics/knowledge-work-plugins:data-visualization](anthropics-knowledge-work-plugins-data-visualization.md) - Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choo
+- [huggingface/skills:hf-space-artifact](huggingface-skills-hf-space-artifact.md) - Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports
 - [anthropics/knowledge-work-plugins:create-viz](anthropics-knowledge-work-plugins-create-viz.md) - Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a ch
 
 ## Invoke / install

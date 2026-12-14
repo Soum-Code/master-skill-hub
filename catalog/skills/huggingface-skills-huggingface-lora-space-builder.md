@@ -50,9 +50,9 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [huggingface/skills:huggingface-spaces](huggingface-skills-huggingface-spaces.md) - Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and d
+- [huggingface/skills:hf-space-artifact](huggingface-skills-hf-space-artifact.md) - Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports
 - [huggingface/skills:huggingface-tool-builder](huggingface-skills-huggingface-tool-builder.md) - Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging F
 - [huggingface/skills:hf-cloud-sagemaker-deployment-planner](huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) - Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants t
-- [huggingface/skills:huggingface-zerogpu](huggingface-skills-huggingface-zerogpu.md) - AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing cod
 
 ## Invoke / install
 

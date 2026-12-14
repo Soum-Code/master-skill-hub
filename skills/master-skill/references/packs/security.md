@@ -16,6 +16,7 @@
 - `anthropics/claude-plugins-official:supplier-escape-to-alternate-source` - Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writes the NCR and its containment, establishes root cause against the suppli
 - `anthropics/claude-plugins-official:threat-model` - Claude Security plugin: create or update a repository's threat model, or check the findings of a report that this plugin wrote against how the system is deployed.
 - `bm:secure-phase` - Retroactively verify threat mitigations for a completed phase
+- `huggingface/skills:hf-sandbox` - Provision and drive stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face infrastructure with hf_sandbox, hf_sandbox_exec and hf_sandbox_fs: iterative development, running
 - `openai/skills:security-ownership-map` - Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. 
 - `openai/skills:security-threat-model` - Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only wh
 - `reverse-engineer-anything` - Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-artifact or requested runtime evidence to explain features, compare versi

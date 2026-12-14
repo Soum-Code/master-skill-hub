@@ -109,8 +109,8 @@
 - `google-gemini/gemini-cli:review-duplication` - Use this skill during code reviews to proactively investigate the codebase for duplicated functionality, reinvented wheels, or failure to reuse existing project best practices and shared uti
 - `google-gemini/gemini-cli:string-reviewer` - Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity, usefulness, brevity and style.
 - `google-gemini/gemini-cli:tui-tester` - Expert guidance for testing Gemini CLI behavior and visual output using terminal automation.
-- `google-gemini/gemini-skills:gemini-api-dev` - Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice 
-- `google-gemini/gemini-skills:gemini-live-api-dev` - Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.8) to Gemini 4 Live and Gemini 4 Live Tr
+- `google-gemini/gemini-skills:gemini-api-dev` - Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, audio transcription (speech-to-
+- `google-gemini/gemini-skills:gemini-live-api-dev` - Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.5/3.8) to Gemini 4 Live, Gemini 4 Live T
 - `huggingface/skills:huggingface-gradio` - Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.
 - `init` - Initialize a project with a CLAUDE.md that documents the codebase for future sessions.
 - `karpathy-guidelines` - Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define

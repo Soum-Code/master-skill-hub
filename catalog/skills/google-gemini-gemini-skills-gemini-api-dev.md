@@ -1,6 +1,6 @@
 # gemini-api-dev
 
-> Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.
+> Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.
 
 | | |
 |---|---|
@@ -10,11 +10,11 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) |
 | **License** | Apache-2.0 |
-| **Size** | 514 lines in SKILL.md, 2 file(s) |
+| **Size** | 638 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
-- Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice design, voice replication, streaming responses, background research ta.
+- Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, strea.
 
 ## What it says up front
 
@@ -48,12 +48,12 @@ The skill's own section headings, in order:
 - Decisions API
   - Python
   - JavaScript/TypeScript
-- Documentation Pages
-- Data Model
-  - Step Types
-  - Content types (inside `content` array on `model_output` and `user_input` steps)
-  - Streaming Event Types
-  - Delta Types
+- Image Generation & Editing (Nano Banana 3)
+  - Python
+  - JavaScript/TypeScript
+- Audio Transcription (Gemini Transcribe 1)
+  - Python
+  - JavaScript/TypeScript
 
 ## What it bundles
 
@@ -73,7 +73,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-skills:gemini-api-dev`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-api-dev --commit 4f9ba8fd7796074d3818b8f4bd16891687e89c09 --expect-tree 062648a46f3f1c0c037df457742575b334e3857ba378aa56e1f6bbd6c8d474cc --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/gemini-api-dev --commit e9035ea4a51f2711b0e8c78570338f49668f666e --expect-tree 61d3d5fa7fe85b525cc56498099ff19a659d210131bc36ea8995258b09591001 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

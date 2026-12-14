@@ -69,6 +69,7 @@ The skill's own section headings, in order:
 
 - [huggingface/skills:huggingface-community-evals](huggingface-skills-huggingface-community-evals.md) - Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend 
 - [huggingface/skills:transformers-js](huggingface-skills-transformers-js.md) - Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Support
+- [huggingface/skills:hf-jobs](huggingface-skills-hf-jobs.md) - Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with the hf_jobs to
 
 ## Invoke / install
 

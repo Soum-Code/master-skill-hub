@@ -55,7 +55,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/skills:find-skills`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b --expect-tree 3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit 5a6667828c196eb777dd1dc55189464b6f08a333 --expect-tree 3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

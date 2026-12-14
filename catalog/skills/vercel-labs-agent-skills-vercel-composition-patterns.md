@@ -53,7 +53,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:vercel-composition-patterns`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/composition-patterns --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree c124390cc3441844903ada94cb5820b23d922f2d0ad34e01e029e410197c8a32 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/composition-patterns --commit 18e8440f8e9eebe072fe1617bf19af957e942a97 --expect-tree 492ec765b3cf270e33f59de9ab477c9f520841290322846ad286363e200b88e9 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

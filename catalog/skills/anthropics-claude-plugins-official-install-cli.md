@@ -37,7 +37,7 @@
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:install-cli`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/install-cli --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree e53ac22d5ce663fea1a8b68606d6aa17b5a89fd035343cec8cb76217640a9104 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-security/skills/install-cli --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree e53ac22d5ce663fea1a8b68606d6aa17b5a89fd035343cec8cb76217640a9104 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

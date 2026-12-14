@@ -66,13 +66,14 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [anthropics/knowledge-work-plugins:create-viz](anthropics-knowledge-work-plugins-create-viz.md) - Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a ch
+- [huggingface/skills:hf-space-artifact](huggingface-skills-hf-space-artifact.md) - Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports
 - [affaan-m/ECC:dashboard-builder](affaan-m-ecc-dashboard-builder.md) - Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Us
 - [anthropics/claude-plugins-official:playground](anthropics-claude-plugins-official-playground.md) - Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something
 
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:build-dashboard`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/build-dashboard --commit 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6 --expect-tree fd4aaecbe9d07d89f1f91530a11e23c3a00afe921eff2b5a3a1702d0e0135487 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/build-dashboard --commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25 --expect-tree fd4aaecbe9d07d89f1f91530a11e23c3a00afe921eff2b5a3a1702d0e0135487 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

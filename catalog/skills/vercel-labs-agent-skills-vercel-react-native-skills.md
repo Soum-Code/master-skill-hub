@@ -57,7 +57,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:vercel-react-native-skills`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-native-skills --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree 9355da0ed6e5382bce5b7f148b212825c83399d01fcde37b6387b05b72e1fb6e --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-native-skills --commit 18e8440f8e9eebe072fe1617bf19af957e942a97 --expect-tree 01c680417f4c76272d14c4a04aef6eb4963630c09749b8c4ab88c3e5480600b5 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

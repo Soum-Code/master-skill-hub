@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) |
 | **License** | Apache-2.0 |
-| **Size** | 498 lines in SKILL.md, 11 file(s) |
+| **Size** | 530 lines in SKILL.md, 11 file(s) |
 
 ## When to use it
 
@@ -69,7 +69,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/playwright-cli:playwright-cli`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2 --expect-tree 7ce652639eac5979a2adb784a5321c63ce0884697912bbb6208519361f97728c --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/playwright-cli --path skills/playwright-cli --commit 08f3db174ac08d6145de6de675a1837315724b27 --expect-tree 751f3108d0f77ec14b3be1a0eab85796fb6849b5cd3d8262abeeb122e03aae21 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

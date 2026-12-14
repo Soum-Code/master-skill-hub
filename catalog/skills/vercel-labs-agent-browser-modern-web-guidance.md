@@ -51,7 +51,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-browser:modern-web-guidance`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/modern-web-guidance --commit f5457eab66a1f086deb6a0052bad0df7003a9b96 --expect-tree d0d165350f283304c6a13173619ee19d8a109eb069acbbe5b9993e64dba16918 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/modern-web-guidance --commit d0f06133e8e30f699c6ac7d435e4dd04c899beea --expect-tree d0d165350f283304c6a13173619ee19d8a109eb069acbbe5b9993e64dba16918 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

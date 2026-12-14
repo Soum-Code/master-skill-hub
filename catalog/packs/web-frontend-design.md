@@ -2,7 +2,7 @@
 
 UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish.
 
-54 skill(s). Back to the [catalog](../README.md).
+56 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -38,6 +38,8 @@ UI/UX, design systems, typography, layout, accessibility, landing pages, visual 
 | [`example-skills:theme-factory`](../skills/example-skills-theme-factory.md) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that y | installed |
 | [`example-skills:web-artifacts-builder`](../skills/example-skills-web-artifacts-builder.md) | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex a | installed |
 | [`frontend-design:frontend-design`](../skills/frontend-design-frontend-design.md) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that | installed |
+| [`huggingface/skills:hf-space-artifact`](../skills/huggingface-skills-hf-space-artifact.md) | Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/JS, Transformers.js)  | verified |
+| [`huggingface/skills:hf-space-static`](../skills/huggingface-skills-hf-space-static.md) | Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or update a static page o | verified |
 | [`impeccable:impeccable`](../skills/impeccable-impeccable.md) | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a | installed |
 | [`openai/skills:figma`](../skills/openai-skills-figma.md) | Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task in | verified |
 | [`openai/skills:figma-code-connect-components`](../skills/openai-skills-figma-code-connect-components.md) | Connects Figma design components to code components using Code Connect mapping tools. Use when user says "code connect", "connect this component to code", "map this compo | verified |

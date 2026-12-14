@@ -47,7 +47,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-datasets`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-datasets --commit 8ab9f63527603e0422cbc81aa275a1c11dcffa64 --expect-tree 46ab85d02e37eb68cdf6eee40b8fcb365f28e73f368184ca07a667fddea42dec --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-datasets --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 46ab85d02e37eb68cdf6eee40b8fcb365f28e73f368184ca07a667fddea42dec --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

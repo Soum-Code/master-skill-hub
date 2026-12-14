@@ -41,9 +41,9 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [affaan-m/ECC:cost-tracking](affaan-m-ecc-cost-tracking.md) - Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. U
+- [huggingface/skills:hf-share-trace](huggingface-skills-hf-share-trace.md) - Share or publish agent session traces to Hugging Face Hub (natively renders Claude Code, Codex, Pi, OpenClaw, 
 - [affaan-m/ECC:dmux-workflows](affaan-m-ecc-dmux-workflows.md) - Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows 
 - [anthropics/claude-plugins-official:session-report](anthropics-claude-plugins-official-session-report.md) - Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive p
-- [anthropic-skills:vibe-coding](anthropic-skills-vibe-coding.md) - Guides Claude when a person wants to build an app, tool, or prototype by describing it in plain language and l
 
 ## Invoke / install
 

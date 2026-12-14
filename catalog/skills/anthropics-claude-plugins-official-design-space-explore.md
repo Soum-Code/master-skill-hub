@@ -55,7 +55,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:design-space-explore`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/design-space-explore --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree e17e977049fa34c2032dce3e98b5c6e5b43c9acfd24815b69c3ceacc26ef52f2 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/design-space-explore --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree e17e977049fa34c2032dce3e98b5c6e5b43c9acfd24815b69c3ceacc26ef52f2 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

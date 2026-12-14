@@ -32,11 +32,12 @@
 
 - [huggingface/skills:huggingface-community-evals](huggingface-skills-huggingface-community-evals.md) - Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend 
 - [huggingface/skills:huggingface-spaces](huggingface-skills-huggingface-spaces.md) - Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and d
+- [huggingface/skills:hf-jobs](huggingface-skills-hf-jobs.md) - Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with the hf_jobs to
 
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-mem`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit 8ab9f63527603e0422cbc81aa275a1c11dcffa64 --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

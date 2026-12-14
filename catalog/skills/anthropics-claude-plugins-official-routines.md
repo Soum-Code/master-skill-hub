@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
 | **License** | Apache-2.0 |
-| **Size** | 57 lines in SKILL.md, 1 file(s) |
+| **Size** | 59 lines in SKILL.md, 1 file(s) |
 
 ## When to use it
 
@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:routines`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 669039194fe272fe458c3c112cb6441b6dcc25a2 --expect-tree 0298f1b1a5cbd268dfbeaf6410c01f573ed7909a7b4abad89ca7feae103b6c64 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/champion-kit/skills/routines --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree 3344bd55669e6c99eab9cd2456751f48c03a16cdb41c6d3fe712a0317b1bc78d --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

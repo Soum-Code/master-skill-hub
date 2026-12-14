@@ -47,7 +47,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-advisor-cost-optimization`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor-cost-optimization --commit 47eb3888eb42aef074fcb617931bf6e5934e45d9 --expect-tree ed086e8aeb0d8c6e5382d3bed89b296c9a2ceda43f53e68d0cdf42e4e1d398c0 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-advisor/skills/azure-advisor-cost-optimization --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree ed086e8aeb0d8c6e5382d3bed89b296c9a2ceda43f53e68d0cdf42e4e1d398c0 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

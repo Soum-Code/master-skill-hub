@@ -60,7 +60,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-kusto-irql`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql --commit 47eb3888eb42aef074fcb617931bf6e5934e45d9 --expect-tree d612576c7a4b37cf230958ba94ed6e2e9ec41844ae444d0c88c214c34324cee8 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree d612576c7a4b37cf230958ba94ed6e2e9ec41844ae444d0c88c214c34324cee8 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

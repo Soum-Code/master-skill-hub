@@ -2,7 +2,7 @@
 
 Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, networking.
 
-17 skill(s). Back to the [catalog](../README.md).
+18 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -18,6 +18,7 @@ Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, n
 | [`affaan-m/ECC:social-graph-ranker`](../skills/affaan-m-ecc-social-graph-ranker.md) | Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable graph-ranking | verified |
 | [`anthropics/claude-plugins-official:quote-build`](../skills/anthropics-claude-plugins-official-quote-build.md) | Produces the make-to-order quote from the intake form, comparable prior jobs and cost history, with every number traced to where it came from — material at the price actu | verified |
 | [`anthropics/claude-plugins-official:root-cause-capa`](../skills/anthropics-claude-plugins-official-root-cause-capa.md) | Reads sensor history, inspection measurements, maintenance records and prior tickets onto one verified timeline, runs the pattern checks in code rather than by eye — SPC  | verified |
+| [`huggingface/skills:hf-jobs`](../skills/huggingface-skills-hf-jobs.md) | Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with the hf_jobs tool: dataset processing and analysis, evaluation, fine-tuning | verified |
 | [`linkedin-humanizer`](../skills/linkedin-humanizer.md) | Remove the AI tells human readers and LinkedIn's AI-slop filter react to in a post or comment: 2026 vocabulary by paragraph density, reveal bridges, staccato fragments, s | installed |
 | [`linkedin-profile-optimizer`](../skills/linkedin-profile-optimizer.md) | Audit and rewrite a LinkedIn profile end-to-end for 2026: headline, About 7-step, Featured, banner, photo, Experience metrics, Skills, custom URL, recommendations. Trigge | installed |
 | [`microsoft/skills:aks-network-capture`](../skills/microsoft-skills-aks-network-capture.md) | Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: "capture packets on an AKS node", "take a pcap", "run tcpdu | verified |

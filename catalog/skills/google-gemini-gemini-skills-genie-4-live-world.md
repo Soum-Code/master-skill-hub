@@ -61,7 +61,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-skills:genie-4-live-world`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/genie-4-live-world --commit 4f9ba8fd7796074d3818b8f4bd16891687e89c09 --expect-tree 74ed75d1058637b5ea4b35059fde4c3500806d4be4b90af193e0f9bfaad255d9 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-skills --path skills/genie-4-live-world --commit e9035ea4a51f2711b0e8c78570338f49668f666e --expect-tree 74ed75d1058637b5ea4b35059fde4c3500806d4be4b90af193e0f9bfaad255d9 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

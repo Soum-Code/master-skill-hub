@@ -1,6 +1,6 @@
 # Skill catalog
 
-755 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+760 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
@@ -11,16 +11,16 @@
 | [AI / ML Engineering](packs/ai-ml.md) | 73 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
 | [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 66 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
 | [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 60 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
-| [Web, Frontend & UI Design](packs/web-frontend-design.md) | 54 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
+| [Web, Frontend & UI Design](packs/web-frontend-design.md) | 56 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | [Data & Analytics](packs/data-analytics.md) | 29 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
 | [Operations & Business](packs/operations-business.md) | 26 | Process design, capacity planning, vendor management, status reports, change management. |
+| [Productivity & Automation](packs/productivity-automation.md) | 26 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Browser & Web Automation](packs/browser-automation.md) | 25 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
-| [Productivity & Automation](packs/productivity-automation.md) | 25 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Communication & Collaboration](packs/communication-collab.md) | 22 | Slack, email, meetings, standups, internal comms, stakeholder updates, briefings. |
 | [Product Management](packs/product-mgmt.md) | 21 | PRDs, roadmaps, specs, sprint planning, stakeholder updates, user research synthesis. |
-| [Security & Privacy](packs/security.md) | 20 | Security review, vulnerability analysis, secrets hygiene, threat modelling, safe skill vetting. |
-| [Careers, Jobs & Hiring](packs/careers-jobs.md) | 17 | Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, networking. |
+| [Security & Privacy](packs/security.md) | 21 | Security review, vulnerability analysis, secrets hygiene, threat modelling, safe skill vetting. |
+| [Careers, Jobs & Hiring](packs/careers-jobs.md) | 18 | Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, networking. |
 | [Legal & Compliance](packs/legal-compliance.md) | 17 | Contract review, NDAs, compliance checks, risk assessment, e-signature, privacy/DPA. |
 | [Creative & Media](packs/creative-media.md) | 16 | Generative art, GIFs, imagery, themes, branding, video/audio helpers. |
 | [Finance & Accounting](packs/finance-accounting.md) | 14 | Journal entries, reconciliations, close, financial statements, audit support, SOX, variance analysis. |
@@ -624,8 +624,13 @@
 | [`huggingface/skills:hf-cloud-sagemaker-deployment-planner`](skills/huggingface-skills-hf-cloud-sagemaker-deployment-planner.md) | mlops-devops | Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model |
 | [`huggingface/skills:hf-cloud-sagemaker-iam-preflight`](skills/huggingface-skills-hf-cloud-sagemaker-iam-preflight.md) | mlops-devops | Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, tra |
 | [`huggingface/skills:hf-cloud-serving-image-selection`](skills/huggingface-skills-hf-cloud-serving-image-selection.md) | ai-ml | Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a |
+| [`huggingface/skills:hf-jobs`](skills/huggingface-skills-hf-jobs.md) | careers-jobs | Run batch Python (uv scripts) or Docker workloads on Hugging Face Jobs cloud CPUs and GPUs with the hf_jobs tool: dataset processing and analysis, eva |
 | [`huggingface/skills:hf-mcp`](skills/huggingface-skills-hf-mcp.md) | ai-ml | Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use G |
 | [`huggingface/skills:hf-mem`](skills/huggingface-skills-hf-mem.md) | ai-ml | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downl |
+| [`huggingface/skills:hf-sandbox`](skills/huggingface-skills-hf-sandbox.md) | security | Provision and drive stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face infrastructure with hf_sandbox, hf_sandbox_exec and hf_sa |
+| [`huggingface/skills:hf-share-trace`](skills/huggingface-skills-hf-share-trace.md) | productivity-automation | Share or publish agent session traces to Hugging Face Hub (natively renders Claude Code, Codex, Pi, OpenClaw, Factory Droid, Hermes, Harbor ATIF, Open |
+| [`huggingface/skills:hf-space-artifact`](skills/huggingface-skills-hf-space-artifact.md) | web-frontend-design | Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/J |
+| [`huggingface/skills:hf-space-static`](skills/huggingface-skills-hf-space-static.md) | web-frontend-design | Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or up |
 | [`huggingface/skills:huggingface-community-evals`](skills/huggingface-skills-huggingface-community-evals.md) | ai-ml | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing |
 | [`huggingface/skills:huggingface-datasets`](skills/huggingface-skills-huggingface-datasets.md) | ai-ml | Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download par |
 | [`huggingface/skills:huggingface-gradio`](skills/huggingface-skills-huggingface-gradio.md) | software-dev | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, component |

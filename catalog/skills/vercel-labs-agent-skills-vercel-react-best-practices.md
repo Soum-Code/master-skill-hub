@@ -56,7 +56,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:vercel-react-best-practices`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-best-practices --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree 502eb06700e2c3cb1bd7f710860528f72281320bd5171a2087b05a090b573dc1 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-best-practices --commit 18e8440f8e9eebe072fe1617bf19af957e942a97 --expect-tree ac0e37f7ace99f38022213ed0467ecfafff5ec1623eb154ecfa9695fcf3873c7 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -42,7 +42,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:writing-guidelines`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/writing-guidelines --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree 00dcab8d50a031076557176694377fe8fe49922c83afc85f792ce1fa2931e214 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/writing-guidelines --commit 18e8440f8e9eebe072fe1617bf19af957e942a97 --expect-tree 00dcab8d50a031076557176694377fe8fe49922c83afc85f792ce1fa2931e214 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

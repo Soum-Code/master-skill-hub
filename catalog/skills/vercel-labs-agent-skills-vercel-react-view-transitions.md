@@ -74,7 +74,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-skills:vercel-react-view-transitions`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-view-transitions --commit 5a37a6329fbad3666c3207392a6a7c0110e92efb --expect-tree 0706daa0bac7d5e9cb2a8b1622f5ebe3e7f3fa34cd749ff67c7c25ce00acb36c --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-skills --path skills/react-view-transitions --commit 18e8440f8e9eebe072fe1617bf19af957e942a97 --expect-tree 0b3b52f8ac3bc810f06eb2e52a45afa5d3adc150e462c0f1069880983679b9dd --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

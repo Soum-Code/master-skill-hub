@@ -55,7 +55,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:ux-copy`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/ux-copy --commit 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6 --expect-tree 2c9a2f9433ae0508d6dbf645de1812f016e9a32b35e035cfd257c5860fa8663f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path design/skills/ux-copy --commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25 --expect-tree 2c9a2f9433ae0508d6dbf645de1812f016e9a32b35e035cfd257c5860fa8663f --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

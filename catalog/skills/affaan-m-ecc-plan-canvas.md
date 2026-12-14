@@ -40,6 +40,10 @@ The skill's own section headings, in order:
 
 - Declares no pre-approved tools; Claude asks as usual.
 
+## Related skills
+
+- [huggingface/skills:hf-space-static](huggingface-skills-hf-space-static.md) - Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only w
+
 ## Invoke / install
 
 - Invoke: `/affaan-m/ECC:plan-canvas`

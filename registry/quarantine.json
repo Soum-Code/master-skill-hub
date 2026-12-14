@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
+      "commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
       "first_seen": "2026-10-24",
       "id": "Egonex-AI/Understand-Anything:understand-domain",
       "repo": "Egonex-AI/Understand-Anything",
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "commit": "93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6",
+      "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
       "first_seen": "2026-10-24",
       "id": "anthropics/knowledge-work-plugins:nextflow-development",
       "repo": "anthropics/knowledge-work-plugins",
@@ -255,7 +255,7 @@
       ]
     },
     {
-      "commit": "e823f6c269890d1547ef386694e387e6db9a413f",
+      "commit": "51f070815866c31d53b59750bc60e1df2cb54af3",
       "first_seen": "2026-11-02",
       "id": "career-ops-hq/career-ops:career-ops",
       "repo": "career-ops-hq/career-ops",
@@ -275,7 +275,7 @@
       ]
     },
     {
-      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
+      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:data-scientist",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
+      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:frontend",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
+      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:programming",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -353,7 +353,7 @@
       ]
     },
     {
-      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
+      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:ultimate-browsing",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -367,7 +367,7 @@
       ]
     },
     {
-      "commit": "fcfa35fc46a5a9d3f4876f41e9af958fb0cba807",
+      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
       "first_seen": "2026-11-30",
       "id": "code-yeongyu/oh-my-openagent:ultrawork",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -381,7 +381,7 @@
       ]
     },
     {
-      "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+      "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
       "first_seen": "2026-10-24",
       "id": "coreyhaines31/marketingskills:directory-submissions",
       "repo": "coreyhaines31/marketingskills",
@@ -415,7 +415,7 @@
       ]
     },
     {
-      "commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+      "commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:claude-code-guide",
       "repo": "davila7/claude-code-templates",
@@ -429,7 +429,7 @@
       ]
     },
     {
-      "commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+      "commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:owasp-security",
       "repo": "davila7/claude-code-templates",
@@ -461,7 +461,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bb-local-toolkit",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -499,7 +499,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bug-bounty",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:cloud-iam-deep",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -575,7 +575,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-brute-force",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -589,7 +589,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cicd",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -603,7 +603,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cloud-misconfig",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -623,7 +623,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-file-upload",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -661,7 +661,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-graphql",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -675,7 +675,7 @@
       ]
     },
     {
-      "commit": "82f130667e74cbe6cb41430df3c3e3f5fbc75628",
+      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-k8s",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -745,7 +745,7 @@
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:benchmark-models",
       "repo": "garrytan/gstack",
@@ -759,45 +759,45 @@
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:browse",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "src/cli.ts",
-          "line": 1350,
+          "line": 1429,
           "rule": "inj-override",
           "severity": "high"
         },
         {
           "file": "src/content-security.ts",
-          "line": 325,
+          "line": 315,
           "rule": "exfil-sink",
           "severity": "high"
         },
         {
           "file": "src/content-security.ts",
-          "line": 327,
+          "line": 317,
           "rule": "exfil-sink",
           "severity": "high"
         },
         {
           "file": "src/content-security.ts",
-          "line": 330,
+          "line": 320,
           "rule": "exfil-sink",
           "severity": "high"
         },
         {
           "file": "src/content-security.ts",
-          "line": 331,
+          "line": 321,
           "rule": "exfil-sink",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:careful",
       "repo": "garrytan/gstack",
@@ -835,7 +835,7 @@
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-12-07",
       "id": "garrytan/gstack:digital-twin",
       "repo": "garrytan/gstack",
@@ -849,20 +849,20 @@
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": ".github/docker/Dockerfile.ci",
-          "line": 115,
+          "line": 196,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "CHANGELOG.md",
-          "line": 18893,
+          "line": 19414,
           "rule": "exfil-sink",
           "severity": "high"
         },
@@ -887,7 +887,7 @@
       ]
     },
     {
-      "commit": "18febd270ae57c0d2e1c9926873e47838d15e60a",
+      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack-upgrade",
       "repo": "garrytan/gstack",
@@ -901,7 +901,7 @@
       ]
     },
     {
-      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "commit": "71bba676de49161ed8179a38954e7f3fa27e083b",
       "first_seen": "2026-11-02",
       "id": "heygen-com/hyperframes:frost-sequence-camera-orbit",
       "repo": "heygen-com/hyperframes",
@@ -915,7 +915,7 @@
       ]
     },
     {
-      "commit": "3d855cb6693311d16892ce15bd5b56c9e86fada9",
+      "commit": "71bba676de49161ed8179a38954e7f3fa27e083b",
       "first_seen": "2026-11-23",
       "id": "heygen-com/hyperframes:media-use",
       "repo": "heygen-com/hyperframes",
@@ -949,7 +949,7 @@
       ]
     },
     {
-      "commit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+      "commit": "930df75c30e135cb812d0284cbf1a33d536b7f07",
       "first_seen": "2026-11-23",
       "id": "mvanhorn/last30days-skill:last30days",
       "repo": "mvanhorn/last30days-skill",
@@ -969,7 +969,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-11-23",
       "id": "nanocoai/nanoclaw:add-codex",
       "repo": "nanocoai/nanoclaw",
@@ -1007,7 +1007,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-cursor",
       "repo": "nanocoai/nanoclaw",
@@ -1027,7 +1027,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-dashboard",
       "repo": "nanocoai/nanoclaw",
@@ -1041,7 +1041,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-iron-proxy",
       "repo": "nanocoai/nanoclaw",
@@ -1061,7 +1061,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-onecli",
       "repo": "nanocoai/nanoclaw",
@@ -1087,7 +1087,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-teams",
       "repo": "nanocoai/nanoclaw",
@@ -1101,7 +1101,7 @@
       ]
     },
     {
-      "commit": "7189cc58ef24e10c12734b7a466093ebd0bbd22a",
+      "commit": "b407698a9e8d7b9a3d10a123bcee8362178e55d7",
       "first_seen": "2026-10-26",
       "id": "nanocoai/nanoclaw:add-telegram",
       "repo": "nanocoai/nanoclaw",
@@ -1121,7 +1121,7 @@
       ]
     },
     {
-      "commit": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
+      "commit": "b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b",
       "first_seen": "2026-10-24",
       "id": "nexu-io/open-design:docs-page",
       "repo": "nexu-io/open-design",
@@ -1481,5 +1481,5 @@
       ]
     }
   ],
-  "updated": "2026-12-07T13:37:25Z"
+  "updated": "2026-12-14T19:27:22Z"
 }

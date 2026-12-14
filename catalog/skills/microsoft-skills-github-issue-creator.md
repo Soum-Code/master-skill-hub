@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:github-issue-creator`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/github-issue-creator --commit 47eb3888eb42aef074fcb617931bf6e5934e45d9 --expect-tree 8fbc55b5e2c919d4c13d8ca6376af774d6ac0fc18a275cc6d5027887f8c8b57f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/github-issue-creator --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 8fbc55b5e2c919d4c13d8ca6376af774d6ac0fc18a275cc6d5027887f8c8b57f --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

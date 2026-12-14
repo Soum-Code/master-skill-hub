@@ -47,12 +47,13 @@ The skill's own section headings, in order:
 
 - [anthropics/knowledge-work-plugins:data-visualization](anthropics-knowledge-work-plugins-data-visualization.md) - Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choo
 - [anthropics/knowledge-work-plugins:build-dashboard](anthropics-knowledge-work-plugins-build-dashboard.md) - Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview 
+- [huggingface/skills:hf-space-artifact](huggingface-skills-hf-space-artifact.md) - Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports
 - [dataviz](dataviz.md) - Create any chart, graph, plot, dashboard or data visualization in any medium (HTML/SVG artifact, matplotlib, p
 
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:create-viz`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/create-viz --commit 93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6 --expect-tree 2e1712470a1b7f1fe8c02244acad9cffec1c76d0b2faeafeaab99a91b1a5652c --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/create-viz --commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25 --expect-tree 2e1712470a1b7f1fe8c02244acad9cffec1c76d0b2faeafeaab99a91b1a5652c --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._
