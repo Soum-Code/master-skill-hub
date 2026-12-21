@@ -64,6 +64,7 @@ The skill's own section headings, in order:
 
 ## Related skills
 
+- [leonxlnx/taste-skill:taste-style-character](leonxlnx-taste-skill-taste-style-character.md) - Use with character directions in Taste Skill for original figures that teach an interaction or react to state.
 - [bm:sketch-wrap-up](bm-sketch-wrap-up.md) - Package sketch design findings into a persistent project skill for future build conversations
 
 ## Invoke / install

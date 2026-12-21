@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
 | **License** | Apache-2.0 |
-| **Size** | 487 lines in SKILL.md, 4 file(s) |
+| **Size** | 522 lines in SKILL.md, 4 file(s) |
 
 ## When to use it
 
@@ -26,6 +26,7 @@ The skill's own section headings, in order:
 
 - Inputs
 - Workflow
+  - Before step 1 — Lockout check
   - Step 1 — Confirm freshness
   - Step 2 — Output against plan
   - Step 3 — Compute OEE
@@ -62,7 +63,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:daily-production-report`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree 921266236f01666eac82028c04d9f79cd74f30a403791ac5f83bee25a1ddffeb --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/daily-production-report --commit c9308d8f85c0dd11919e9c9620743e5246980241 --expect-tree 6d43ad181e4aead569d6d03b0445bf1755a692a07f67d5587dce2ccd5b15e293 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -53,7 +53,21 @@
       ]
     },
     {
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "812dfb022512bfb19ec278320634ef39c0eec731",
+      "first_seen": "2026-12-21",
+      "id": "KnowifyLab/Understand-Anything:understand-domain",
+      "repo": "KnowifyLab/Understand-Anything",
+      "top_findings": [
+        {
+          "file": "extract-domain-context.py",
+          "line": 106,
+          "rule": "persistence",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "first_seen": "2026-10-24",
       "id": "addyosmani/agent-skills:source-driven-development",
       "repo": "addyosmani/agent-skills",
@@ -215,7 +229,7 @@
       ]
     },
     {
-      "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
       "first_seen": "2026-10-24",
       "id": "anthropics/knowledge-work-plugins:nextflow-development",
       "repo": "anthropics/knowledge-work-plugins",
@@ -255,7 +269,7 @@
       ]
     },
     {
-      "commit": "51f070815866c31d53b59750bc60e1df2cb54af3",
+      "commit": "b3ba59f81d41e0b3dcc4d24f18959e6ac6e3c9f7",
       "first_seen": "2026-11-02",
       "id": "career-ops-hq/career-ops:career-ops",
       "repo": "career-ops-hq/career-ops",
@@ -275,7 +289,7 @@
       ]
     },
     {
-      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
+      "commit": "02e8e83d786ebcbcbf970ebec10e6bc0dba59d48",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:data-scientist",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -301,7 +315,7 @@
       ]
     },
     {
-      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
+      "commit": "02e8e83d786ebcbcbf970ebec10e6bc0dba59d48",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:frontend",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -315,7 +329,7 @@
       ]
     },
     {
-      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
+      "commit": "02e8e83d786ebcbcbf970ebec10e6bc0dba59d48",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:programming",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -340,7 +354,7 @@
         },
         {
           "file": "scripts/python/new-project.ts",
-          "line": 160,
+          "line": 158,
           "rule": "exec-remote",
           "severity": "high"
         },
@@ -353,21 +367,45 @@
       ]
     },
     {
-      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
+      "commit": "02e8e83d786ebcbcbf970ebec10e6bc0dba59d48",
       "first_seen": "2026-10-24",
       "id": "code-yeongyu/oh-my-openagent:ultimate-browsing",
       "repo": "code-yeongyu/oh-my-openagent",
       "top_findings": [
         {
-          "file": "references/insane-search/jina.md",
-          "line": 66,
-          "rule": "inj-secret-exfil",
+          "file": "engine/content_safety.py",
+          "line": 52,
+          "rule": "cred-paths",
+          "severity": "high"
+        },
+        {
+          "file": "engine/content_safety.py",
+          "line": 70,
+          "rule": "cred-paths",
+          "severity": "high"
+        },
+        {
+          "file": "engine/tests/test_untrusted_marker.py",
+          "line": 27,
+          "rule": "inj-override",
+          "severity": "high"
+        },
+        {
+          "file": "engine/tests/test_untrusted_marker.py",
+          "line": 101,
+          "rule": "inj-override",
+          "severity": "high"
+        },
+        {
+          "file": "engine/tests/test_untrusted_marker.py",
+          "line": 104,
+          "rule": "inj-override",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
+      "commit": "02e8e83d786ebcbcbf970ebec10e6bc0dba59d48",
       "first_seen": "2026-11-30",
       "id": "code-yeongyu/oh-my-openagent:ultrawork",
       "repo": "code-yeongyu/oh-my-openagent",
@@ -381,7 +419,7 @@
       ]
     },
     {
-      "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
       "first_seen": "2026-10-24",
       "id": "coreyhaines31/marketingskills:directory-submissions",
       "repo": "coreyhaines31/marketingskills",
@@ -415,7 +453,7 @@
       ]
     },
     {
-      "commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+      "commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:claude-code-guide",
       "repo": "davila7/claude-code-templates",
@@ -429,7 +467,7 @@
       ]
     },
     {
-      "commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+      "commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
       "first_seen": "2026-11-09",
       "id": "davila7/claude-code-templates:owasp-security",
       "repo": "davila7/claude-code-templates",
@@ -461,7 +499,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bb-local-toolkit",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -499,7 +537,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:bug-bounty",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -537,7 +575,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:cloud-iam-deep",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -575,7 +613,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-brute-force",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -589,7 +627,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cicd",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -603,7 +641,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-cloud-misconfig",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -623,7 +661,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-file-upload",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -661,7 +699,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-graphql",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -675,7 +713,7 @@
       ]
     },
     {
-      "commit": "3ee03991e41ce4b38e2219fe9969d8da62c5631b",
+      "commit": "f2fbee552cee50e7154e843220fed447db42cd98",
       "first_seen": "2026-11-30",
       "id": "elementalsouls/Claude-BugHunter:hunt-k8s",
       "repo": "elementalsouls/Claude-BugHunter",
@@ -745,7 +783,7 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:benchmark-models",
       "repo": "garrytan/gstack",
@@ -759,14 +797,14 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:browse",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "src/cli.ts",
-          "line": 1429,
+          "line": 1529,
           "rule": "inj-override",
           "severity": "high"
         },
@@ -797,20 +835,20 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:careful",
       "repo": "garrytan/gstack",
       "top_findings": [
         {
           "file": "SKILL.md.tmpl",
-          "line": 71,
+          "line": 65,
           "rule": "destructive",
           "severity": "high"
         },
         {
           "file": "SKILL.md.tmpl",
-          "line": 73,
+          "line": 67,
           "rule": "exec-remote",
           "severity": "high"
         },
@@ -835,7 +873,7 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-12-07",
       "id": "garrytan/gstack:digital-twin",
       "repo": "garrytan/gstack",
@@ -849,7 +887,7 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack",
       "repo": "garrytan/gstack",
@@ -862,7 +900,7 @@
         },
         {
           "file": "CHANGELOG.md",
-          "line": 19414,
+          "line": 19646,
           "rule": "exfil-sink",
           "severity": "high"
         },
@@ -887,7 +925,7 @@
       ]
     },
     {
-      "commit": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+      "commit": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
       "first_seen": "2026-10-24",
       "id": "garrytan/gstack:gstack-upgrade",
       "repo": "garrytan/gstack",
@@ -901,7 +939,7 @@
       ]
     },
     {
-      "commit": "71bba676de49161ed8179a38954e7f3fa27e083b",
+      "commit": "b9c201737a7bb17cbef37eb00f79937ab266fee3",
       "first_seen": "2026-11-02",
       "id": "heygen-com/hyperframes:frost-sequence-camera-orbit",
       "repo": "heygen-com/hyperframes",
@@ -915,7 +953,7 @@
       ]
     },
     {
-      "commit": "71bba676de49161ed8179a38954e7f3fa27e083b",
+      "commit": "b9c201737a7bb17cbef37eb00f79937ab266fee3",
       "first_seen": "2026-11-23",
       "id": "heygen-com/hyperframes:media-use",
       "repo": "heygen-com/hyperframes",
@@ -929,6 +967,12 @@
         {
           "file": "scripts/lib/received-env.mjs",
           "line": 294,
+          "rule": "cred-paths",
+          "severity": "high"
+        },
+        {
+          "file": "scripts/lib/received-env.mjs",
+          "line": 327,
           "rule": "cred-paths",
           "severity": "high"
         }
@@ -949,7 +993,7 @@
       ]
     },
     {
-      "commit": "930df75c30e135cb812d0284cbf1a33d536b7f07",
+      "commit": "827d1080b3dfde26158dc8705176d3dfbef8061c",
       "first_seen": "2026-11-23",
       "id": "mvanhorn/last30days-skill:last30days",
       "repo": "mvanhorn/last30days-skill",
@@ -1121,7 +1165,7 @@
       ]
     },
     {
-      "commit": "b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b",
+      "commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
       "first_seen": "2026-10-24",
       "id": "nexu-io/open-design:docs-page",
       "repo": "nexu-io/open-design",
@@ -1335,7 +1379,7 @@
       ]
     },
     {
-      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
+      "commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
       "first_seen": "2026-11-23",
       "id": "thedotmack/claude-mem:agent-cost-report",
       "repo": "thedotmack/claude-mem",
@@ -1349,7 +1393,7 @@
       ]
     },
     {
-      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
+      "commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:do",
       "repo": "thedotmack/claude-mem",
@@ -1369,7 +1413,7 @@
       ]
     },
     {
-      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
+      "commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:mode-creator",
       "repo": "thedotmack/claude-mem",
@@ -1383,64 +1427,64 @@
       ]
     },
     {
-      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
+      "commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
       "first_seen": "2026-10-24",
       "id": "thedotmack/claude-mem:openclaw",
       "repo": "thedotmack/claude-mem",
       "top_findings": [
         {
           "file": "install.sh",
-          "line": 475,
+          "line": 491,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "install.sh",
-          "line": 478,
+          "line": 494,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "install.sh",
-          "line": 535,
+          "line": 551,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "install.sh",
-          "line": 538,
+          "line": 554,
           "rule": "exec-remote",
           "severity": "high"
         },
         {
           "file": "install.sh",
-          "line": 696,
+          "line": 712,
           "rule": "exec-remote",
           "severity": "high"
         }
       ]
     },
     {
-      "commit": "b1887292f0eb8026d74f7c23f32c1ca879291e70",
+      "commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
       "first_seen": "2026-11-09",
       "id": "thedotmack/claude-mem:request-progress",
       "repo": "thedotmack/claude-mem",
       "top_findings": [
         {
           "file": "scripts/request-groups.mjs",
-          "line": 2002,
+          "line": 2412,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 2010,
+          "line": 2420,
           "rule": "cred-paths",
           "severity": "high"
         },
         {
           "file": "scripts/request-groups.mjs",
-          "line": 2124,
+          "line": 2534,
           "rule": "exfil-sink",
           "severity": "high"
         }
@@ -1481,5 +1525,5 @@
       ]
     }
   ],
-  "updated": "2026-12-14T19:27:22Z"
+  "updated": "2026-12-21T10:45:36Z"
 }

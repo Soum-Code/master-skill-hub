@@ -46,6 +46,7 @@ The skill's own section headings, in order:
 - [anthropics/skills:academy-guide](anthropics-skills-academy-guide.md) - Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product
 - [affaan-m/ECC:search-first](affaan-m-ecc-search-first.md) - Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before wr
 - [skill-hub:ml-interview-prep](skill-hub-ml-interview-prep.md) - Interview preparation for ML engineer, AI engineer, MLOps, data scientist and applied-LLM roles. Use for "prep
+- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whet
 
 ## Invoke / install
 

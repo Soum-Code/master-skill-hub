@@ -2,7 +2,7 @@
 
 UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish.
 
-56 skill(s). Back to the [catalog](../README.md).
+68 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -41,6 +41,18 @@ UI/UX, design systems, typography, layout, accessibility, landing pages, visual 
 | [`huggingface/skills:hf-space-artifact`](../skills/huggingface-skills-hf-space-artifact.md) | Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/JS, Transformers.js)  | verified |
 | [`huggingface/skills:hf-space-static`](../skills/huggingface-skills-hf-space-static.md) | Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or update a static page o | verified |
 | [`impeccable:impeccable`](../skills/impeccable-impeccable.md) | Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a | installed |
+| [`leonxlnx/taste-skill:taste-brand-mark`](../skills/leonxlnx-taste-skill-taste-brand-mark.md) | Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity. | verified |
+| [`leonxlnx/taste-skill:taste-data-picture`](../skills/leonxlnx-taste-skill-taste-data-picture.md) | Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities or events. | verified |
+| [`leonxlnx/taste-skill:taste-illustrate`](../skills/leonxlnx-taste-skill-taste-illustrate.md) | Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for a photographic page | verified |
+| [`leonxlnx/taste-skill:taste-mascot`](../skills/leonxlnx-taste-skill-taste-mascot.md) | Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide. | verified |
+| [`leonxlnx/taste-skill:taste-style-character`](../skills/leonxlnx-taste-skill-taste-style-character.md) | Use with character directions in Taste Skill for original figures that teach an interaction or react to state. | verified |
+| [`leonxlnx/taste-skill:taste-style-index`](../skills/leonxlnx-taste-skill-taste-style-index.md) | Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule. | verified |
+| [`leonxlnx/taste-skill:taste-style-objects`](../skills/leonxlnx-taste-skill-taste-style-objects.md) | Use with object directions in Taste Skill for a product, material sample or still life. | verified |
+| [`leonxlnx/taste-skill:taste-style-photographic`](../skills/leonxlnx-taste-skill-taste-style-photographic.md) | Frame photos or film for Taste Skill on phones and desktops. | verified |
+| [`leonxlnx/taste-skill:taste-style-print`](../skills/leonxlnx-taste-skill-taste-style-print.md) | Use with print directions in Taste Skill for posters, publications and invitations. | verified |
+| [`leonxlnx/taste-skill:taste-style-signal`](../skills/leonxlnx-taste-skill-taste-style-signal.md) | Use with signal directions in Taste Skill for software marketing, sound and data examples. | verified |
+| [`leonxlnx/taste-skill:taste-style-space`](../skills/leonxlnx-taste-skill-taste-style-space.md) | Frame architecture, venues and routes in Taste Skill. | verified |
+| [`leonxlnx/taste-skill:taste-style-type`](../skills/leonxlnx-taste-skill-taste-style-type.md) | Use for type directions in Taste Skill and pages led by lettering. | verified |
 | [`openai/skills:figma`](../skills/openai-skills-figma.md) | Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task in | verified |
 | [`openai/skills:figma-code-connect-components`](../skills/openai-skills-figma-code-connect-components.md) | Connects Figma design components to code components using Code Connect mapping tools. Use when user says "code connect", "connect this component to code", "map this compo | verified |
 | [`openai/skills:figma-create-new-file`](../skills/openai-skills-figma-create-new-file.md) | Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan res | verified |

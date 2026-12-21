@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:cost-estimation`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-cost/skills/cost-estimation --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 2b85378cdf309f6ea340bb3437ec2746158693ba26bcf5433d8441cf97857d7a --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-cost/skills/cost-estimation --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree 2b85378cdf309f6ea340bb3437ec2746158693ba26bcf5433d8441cf97857d7a --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -40,9 +40,9 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [anthropics/claude-plugins-official:example-skill](anthropics-claude-plugins-official-example-skill.md) - This skill should be used when the user asks to "demonstrate skills", "show skill format", "create a skill tem
+- [leonxlnx/taste-skill:taste-style-signal](leonxlnx-taste-skill-taste-style-signal.md) - Use with signal directions in Taste Skill for software marketing, sound and data examples.
 - [anthropics/claude-code:Agent Development](anthropics-claude-code-agent-development.md) - This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent 
 - [anthropics/claude-plugins-official:agent-development](anthropics-claude-plugins-official-agent-development.md) - This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent 
-- [anthropics/claude-code:Plugin Settings](anthropics-claude-code-plugin-settings.md) - This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-conf
 
 ## Invoke / install
 

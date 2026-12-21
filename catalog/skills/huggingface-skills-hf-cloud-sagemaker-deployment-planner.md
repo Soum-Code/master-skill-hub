@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-cloud-sagemaker-deployment-planner`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-cloud-sagemaker-deployment-planner --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 8a0a269f31487fe45447621d73c11f3a3900e57c49e4aa348d90737723596dd2 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-cloud-sagemaker-deployment-planner --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree 8a0a269f31487fe45447621d73c11f3a3900e57c49e4aa348d90737723596dd2 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

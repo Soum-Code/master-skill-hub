@@ -2,7 +2,7 @@
 
 Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts.
 
-36 skill(s). Back to the [catalog](../README.md).
+37 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -39,6 +39,7 @@ Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, soci
 | [`anthropics/skills:pptx`](../skills/anthropics-skills-pptx.md) | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; read | verified |
 | [`bm:session-report`](../skills/bm-session-report.md) | Generate a session report with token usage estimates, work summary, and outcomes | installed |
 | [`frontend-slides`](../skills/frontend-slides.md) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to  | installed |
+| [`leonxlnx/taste-skill:taste-copywriting`](../skills/leonxlnx-taste-skill-taste-copywriting.md) | Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. | verified |
 | [`microsoft/skills:kql`](../skills/microsoft-skills-kql.md) | KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns | verified |
 | [`openai/skills:pdf`](../skills/openai-skills-pdf.md) | Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools | verified |
 | [`vercel-labs/agent-skills:writing-guidelines`](../skills/vercel-labs-agent-skills-writing-guidelines.md) | Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check thi | verified |

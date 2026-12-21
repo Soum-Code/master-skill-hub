@@ -1,28 +1,28 @@
 # Skill catalog
 
-760 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
+777 skills across 20 packs. Every page is generated from the skill's own SKILL.md, so the descriptions are the authors' words, not a summary I made up.
 
 ## Packs (industries and roles)
 
 | Pack | Skills | What it covers |
 |---|---|---|
 | [Software Development](packs/software-dev.md) | 131 | Writing, reviewing, debugging, testing and architecting code across languages. |
-| [Spec-driven Dev Workflow](packs/dev-workflow.md) | 86 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
-| [AI / ML Engineering](packs/ai-ml.md) | 73 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
+| [Spec-driven Dev Workflow](packs/dev-workflow.md) | 87 | Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style). |
+| [AI / ML Engineering](packs/ai-ml.md) | 74 | LLM apps, agents, RAG, prompt and eval work, model APIs, MCP, notebooks, ML research. |
+| [Web, Frontend & UI Design](packs/web-frontend-design.md) | 68 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
 | [Claude / Skills / Plugin Tooling](packs/meta-tooling.md) | 66 | Building and tuning skills, plugins, MCP servers, hooks, settings, keybindings, mods. |
 | [MLOps / DevOps / Cloud](packs/mlops-devops.md) | 60 | CI/CD, deployment, containers, infra, monitoring, incidents, runbooks, release management. |
-| [Web, Frontend & UI Design](packs/web-frontend-design.md) | 56 | UI/UX, design systems, typography, layout, accessibility, landing pages, visual polish. |
-| [Documents, Writing & Content](packs/docs-content.md) | 36 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
+| [Documents, Writing & Content](packs/docs-content.md) | 37 | Word/PDF/slides, technical writing, editing, humanizing text, comms, blogs, social posts. |
 | [Data & Analytics](packs/data-analytics.md) | 29 | SQL, spreadsheets, dashboards, charts, statistics, metrics, BI, data cleaning. |
-| [Operations & Business](packs/operations-business.md) | 26 | Process design, capacity planning, vendor management, status reports, change management. |
+| [Operations & Business](packs/operations-business.md) | 27 | Process design, capacity planning, vendor management, status reports, change management. |
 | [Productivity & Automation](packs/productivity-automation.md) | 26 | Tasks, memory, scheduling, recurring jobs, inbox, notes, daily briefs, personal workflows. |
 | [Browser & Web Automation](packs/browser-automation.md) | 25 | Driving browsers, scraping, form filling, E2E tests, screenshots, web research. |
 | [Communication & Collaboration](packs/communication-collab.md) | 22 | Slack, email, meetings, standups, internal comms, stakeholder updates, briefings. |
 | [Product Management](packs/product-mgmt.md) | 21 | PRDs, roadmaps, specs, sprint planning, stakeholder updates, user research synthesis. |
 | [Security & Privacy](packs/security.md) | 21 | Security review, vulnerability analysis, secrets hygiene, threat modelling, safe skill vetting. |
 | [Careers, Jobs & Hiring](packs/careers-jobs.md) | 18 | Resumes, CVs, cover letters, LinkedIn, interview prep, portfolios, job search, networking. |
+| [Creative & Media](packs/creative-media.md) | 17 | Generative art, GIFs, imagery, themes, branding, video/audio helpers. |
 | [Legal & Compliance](packs/legal-compliance.md) | 17 | Contract review, NDAs, compliance checks, risk assessment, e-signature, privacy/DPA. |
-| [Creative & Media](packs/creative-media.md) | 16 | Generative art, GIFs, imagery, themes, branding, video/audio helpers. |
 | [Finance & Accounting](packs/finance-accounting.md) | 14 | Journal entries, reconciliations, close, financial statements, audit support, SOX, variance analysis. |
 | [Research & Learning](packs/research-learning.md) | 13 | Deep research, literature review, brainstorming, explaining, study and teaching aids. |
 | [general](packs/general.md) | 4 |  |
@@ -54,7 +54,7 @@
 ## Pending review
 
 - [400 candidates](candidates.md) vetted and waiting for a human OK
-- [68 quarantined](quarantine.md) repos that failed vetting
+- [69 quarantined](quarantine.md) repos that failed vetting
 
 ## Everything, A to Z
 
@@ -617,7 +617,8 @@
 | [`google-gemini/gemini-cli:string-reviewer`](skills/google-gemini-gemini-cli-string-reviewer.md) | software-dev | Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity, usefulnes |
 | [`google-gemini/gemini-cli:tui-tester`](skills/google-gemini-gemini-cli-tui-tester.md) | software-dev | Expert guidance for testing Gemini CLI behavior and visual output using terminal automation. |
 | [`google-gemini/gemini-skills:gemini-api-dev`](skills/google-gemini-gemini-skills-gemini-api-dev.md) | software-dev | Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video gen |
-| [`google-gemini/gemini-skills:gemini-live-api-dev`](skills/google-gemini-gemini-skills-gemini-live-api-dev.md) | software-dev | Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3. |
+| [`google-gemini/gemini-skills:gemini-embeddings-rag`](skills/google-gemini-gemini-skills-gemini-embeddings-rag.md) | ai-ml | Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searching embeddings, choosing a vector database |
+| [`google-gemini/gemini-skills:gemini-live-api-dev`](skills/google-gemini-gemini-skills-gemini-live-api-dev.md) | software-dev | Use this skill when building real-time, bidirectional audio/video streaming applications with Gemini Live 1 (gemini-live-1), Gemini Live Duplex 1 (gem |
 | [`google-gemini/gemini-skills:gemini-omni-flash-api`](skills/google-gemini-gemini-skills-gemini-omni-flash-api.md) | creative-media | Use this skill for generative video editing, text-to-video, image- and video-referenced video generation, first-frame-to-video, first-and-last-frame t |
 | [`google-gemini/gemini-skills:genie-4-live-world`](skills/google-gemini-gemini-skills-genie-4-live-world.md) | creative-media | Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) over the Live Interactions API ( |
 | [`huggingface/skills:hf-cloud-python-env-setup`](skills/huggingface-skills-hf-cloud-python-env-setup.md) | meta-tooling | Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code w |
@@ -658,6 +659,22 @@
 | [`legal:signature-request`](skills/legal-signature-request.md) | legal-compliance | Prepare and route a document for e-signature — run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is  |
 | [`legal:triage-nda`](skills/legal-triage-nda.md) | legal-compliance | Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review). Use when a new NDA a |
 | [`legal:vendor-check`](skills/legal-vendor-check.md) | legal-compliance | Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document storage — with gap analysis and upc |
+| [`leonxlnx/taste-skill:taste-brand-mark`](skills/leonxlnx-taste-skill-taste-brand-mark.md) | web-frontend-design | Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity. |
+| [`leonxlnx/taste-skill:taste-copywriting`](skills/leonxlnx-taste-skill-taste-copywriting.md) | docs-content | Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, er |
+| [`leonxlnx/taste-skill:taste-data-picture`](skills/leonxlnx-taste-skill-taste-data-picture.md) | web-frontend-design | Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities |
+| [`leonxlnx/taste-skill:taste-illustrate`](skills/leonxlnx-taste-skill-taste-illustrate.md) | web-frontend-design | Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for |
+| [`leonxlnx/taste-skill:taste-image-direction`](skills/leonxlnx-taste-skill-taste-image-direction.md) | creative-media | Compose local photographs into an editorial sequence for a place, project or product. Use it when crop, scale and the relationship between frames can  |
+| [`leonxlnx/taste-skill:taste-mascot`](skills/leonxlnx-taste-skill-taste-mascot.md) | web-frontend-design | Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide. |
+| [`leonxlnx/taste-skill:taste-style-character`](skills/leonxlnx-taste-skill-taste-style-character.md) | web-frontend-design | Use with character directions in Taste Skill for original figures that teach an interaction or react to state. |
+| [`leonxlnx/taste-skill:taste-style-index`](skills/leonxlnx-taste-skill-taste-style-index.md) | web-frontend-design | Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule. |
+| [`leonxlnx/taste-skill:taste-style-objects`](skills/leonxlnx-taste-skill-taste-style-objects.md) | web-frontend-design | Use with object directions in Taste Skill for a product, material sample or still life. |
+| [`leonxlnx/taste-skill:taste-style-operations`](skills/leonxlnx-taste-skill-taste-style-operations.md) | operations-business | Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review. |
+| [`leonxlnx/taste-skill:taste-style-photographic`](skills/leonxlnx-taste-skill-taste-style-photographic.md) | web-frontend-design | Frame photos or film for Taste Skill on phones and desktops. |
+| [`leonxlnx/taste-skill:taste-style-print`](skills/leonxlnx-taste-skill-taste-style-print.md) | web-frontend-design | Use with print directions in Taste Skill for posters, publications and invitations. |
+| [`leonxlnx/taste-skill:taste-style-signal`](skills/leonxlnx-taste-skill-taste-style-signal.md) | web-frontend-design | Use with signal directions in Taste Skill for software marketing, sound and data examples. |
+| [`leonxlnx/taste-skill:taste-style-space`](skills/leonxlnx-taste-skill-taste-style-space.md) | web-frontend-design | Frame architecture, venues and routes in Taste Skill. |
+| [`leonxlnx/taste-skill:taste-style-type`](skills/leonxlnx-taste-skill-taste-style-type.md) | web-frontend-design | Use for type directions in Taste Skill and pages led by lettering. |
+| [`leonxlnx/taste-skill:taste-style-workspace`](skills/leonxlnx-taste-skill-taste-style-workspace.md) | dev-workflow | Use with workspace directions in Taste Skill for editors, settings, dashboards and queues. |
 | [`linkedin-humanizer`](skills/linkedin-humanizer.md) | careers-jobs | Remove the AI tells human readers and LinkedIn's AI-slop filter react to in a post or comment: 2026 vocabulary by paragraph density, reveal bridges, s |
 | [`linkedin-profile-optimizer`](skills/linkedin-profile-optimizer.md) | careers-jobs | Audit and rewrite a LinkedIn profile end-to-end for 2026: headline, About 7-step, Featured, banner, photo, Experience metrics, Skills, custom URL, rec |
 | [`loop`](skills/loop.md) | productivity-automation | Run a prompt or slash command on a recurring interval, or let the model self-pace. Use when the user wants to poll for status or repeat something on a |
@@ -816,7 +833,7 @@
 | [`vercel-labs/agent-skills:vercel-react-view-transitions`](skills/vercel-labs-agent-skills-vercel-react-view-transitions.md) | web-frontend-design | Guide for implementing smooth, native-feeling animations using React's View Transition API (`` component, `addTransitionType`, and CSS view transition |
 | [`vercel-labs/agent-skills:web-design-guidelines`](skills/vercel-labs-agent-skills-web-design-guidelines.md) | software-dev | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "chec |
 | [`vercel-labs/agent-skills:writing-guidelines`](skills/vercel-labs-agent-skills-writing-guidelines.md) | docs-content | Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and  |
-| [`vercel-labs/skills:find-skills`](skills/vercel-labs-skills-find-skills.md) | meta-tooling | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or e |
+| [`vercel-labs/skills:find-skills`](skills/vercel-labs-skills-find-skills.md) | meta-tooling | Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary |
 | [`vercel-labs/skills:pr-labeling`](skills/vercel-labs-skills-pr-labeling.md) | mlops-devops | Classify a skills CLI pull request from its description and patch, while respecting existing labels. |
 | [`vercel-labs/skills:triage`](skills/vercel-labs-skills-triage.md) | software-dev | Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention. |
 | [`workflow-authoring`](skills/workflow-authoring.md) | meta-tooling | Reference for writing a Workflow tool script that orchestrates multiple subagents - script API, resume, quality patterns, worked examples. |

@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-sandbox`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-sandbox --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 1f4ac0b65a2e146e13a6d1f3cdecbd8cd7a9a02160cfd2f93305898029c99786 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-sandbox --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree 1f4ac0b65a2e146e13a6d1f3cdecbd8cd7a9a02160cfd2f93305898029c99786 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

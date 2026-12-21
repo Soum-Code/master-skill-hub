@@ -62,7 +62,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:huggingface-spaces`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 96a109f250da2115070c532e9b65a2bebd8b9f3bd2fa3b58850c32f8f442a02f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/huggingface-spaces --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree fe38a85e83e02d9190d1eea2f1e1dff05823111a5b9a3c99f6239fae25283495 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

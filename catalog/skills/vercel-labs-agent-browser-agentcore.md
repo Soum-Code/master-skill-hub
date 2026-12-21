@@ -52,7 +52,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-browser:agentcore`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/agentcore --commit d0f06133e8e30f699c6ac7d435e4dd04c899beea --expect-tree a0a45d30f61ac972b940ca35246d8c6fcc8355c6b05ee21d708373967fbb8afc --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/agentcore --commit 04a1760c08d130cb8d2da1073d1f9cb5a7b6503d --expect-tree a0a45d30f61ac972b940ca35246d8c6fcc8355c6b05ee21d708373967fbb8afc --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -51,7 +51,7 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [affaan-m/ECC:agent-sort](affaan-m-ecc-agent-sort.md) - Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and e
-- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for 
+- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whet
 - [affaan-m/ECC:workspace-surface-audit](affaan-m-ecc-workspace-surface-audit.md) - Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the h
 - [anthropic-skills:morning](anthropic-skills-morning.md) - Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only 
 

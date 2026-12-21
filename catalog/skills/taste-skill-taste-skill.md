@@ -66,9 +66,9 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [taste-skill:stitch-skill](taste-skill-stitch-skill.md) - Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium,
-- [example-skills:frontend-design](example-skills-frontend-design.md) - Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w
-- [frontend-design:frontend-design](frontend-design-frontend-design.md) - Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w
-- [affaan-m/ECC:frontend-design-direction](affaan-m-ecc-frontend-design-direction.md) - Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites,
+- [leonxlnx/taste-skill:taste-copywriting](leonxlnx-taste-skill-taste-copywriting.md) - Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product desc
+- [leonxlnx/taste-skill:taste-style-type](leonxlnx-taste-skill-taste-style-type.md) - Use for type directions in Taste Skill and pages led by lettering.
+- [leonxlnx/taste-skill:taste-style-index](leonxlnx-taste-skill-taste-style-index.md) - Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule.
 
 ## Invoke / install
 

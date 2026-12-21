@@ -54,7 +54,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:sql-queries`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/sql-queries --commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25 --expect-tree c30fd7ee92029ad0151eb60b0bab429afaa288d09110fdde8579195ecfb4f960 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path data/skills/sql-queries --commit cda82fc853026cda5cfac488ea6d931cf5c89859 --expect-tree c30fd7ee92029ad0151eb60b0bab429afaa288d09110fdde8579195ecfb4f960 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

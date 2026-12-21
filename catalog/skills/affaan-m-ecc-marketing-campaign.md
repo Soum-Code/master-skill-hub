@@ -47,6 +47,7 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [affaan-m/ECC:content-engine](affaan-m-ecc-content-engine.md) - Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-pla
+- [leonxlnx/taste-skill:taste-copywriting](leonxlnx-taste-skill-taste-copywriting.md) - Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product desc
 
 ## Invoke / install
 

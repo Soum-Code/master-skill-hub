@@ -47,6 +47,7 @@ The skill's own section headings, in order:
 ## Related skills
 
 - [affaan-m/ECC:claude-devfleet](affaan-m-ecc-claude-devfleet.md) - Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated
+- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whet
 
 ## Invoke / install
 

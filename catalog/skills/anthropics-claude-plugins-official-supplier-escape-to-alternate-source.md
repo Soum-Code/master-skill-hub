@@ -52,7 +52,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:supplier-escape-to-alternate-source`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree 432f938012c929557c8464f14e7593140973006089de0b803a569ba9f2c940ef --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/supplier-escape-to-alternate-source --commit c9308d8f85c0dd11919e9c9620743e5246980241 --expect-tree 432f938012c929557c8464f14e7593140973006089de0b803a569ba9f2c940ef --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

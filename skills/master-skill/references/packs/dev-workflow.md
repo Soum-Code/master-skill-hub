@@ -83,6 +83,7 @@
 - `bm:validate-phase` - Retroactively audit and fill Nyquist validation gaps for a completed phase
 - `bm:verify-work` - Validate built features through conversational UAT
 - `bm:workstreams` - Manage parallel workstreams — list, create, switch, status, progress, complete, and resume
+- `leonxlnx/taste-skill:taste-style-workspace` - Use with workspace directions in Taste Skill for editors, settings, dashboards and queues.
 - `microsoft/skills:cost-estimation` - Forecast Azure spend and price planned resources or workloads. WHEN: "forecast Azure spending", "project next month cost", "compare forecast to my planning target", "how much will Azure cost
 - `openai/skills:define-goal` - Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuz
 - `product-management:sprint-planning` - Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kicking off a new sprint, sizing a backlog against team availability (accounting for PTO and meeti

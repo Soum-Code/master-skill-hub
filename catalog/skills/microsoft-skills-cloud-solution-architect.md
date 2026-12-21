@@ -71,7 +71,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:cloud-solution-architect`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/cloud-solution-architect --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 00e36216a8312dc4023167cf9d25dfaba84a1d151b7a111a7a0c892cc375f88d --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/cloud-solution-architect --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree 00e36216a8312dc4023167cf9d25dfaba84a1d151b7a111a7a0c892cc375f88d --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

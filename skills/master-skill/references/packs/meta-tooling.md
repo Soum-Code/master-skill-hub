@@ -64,5 +64,5 @@
 - `skill-hub:master-skill` - Router for every other skill. Use at the start of any non-trivial request, and whenever it is unclear which skill, plugin or workflow fits - "which skill should I use", "best skill for this"
 - `skill-hub:skill-vetter` - Security-vet an Agent Skill, plugin folder or a GitHub repo of skills before installing or sharing it. Use whenever the user is about to install, copy, or enable a third-party skill; asks "i
 - `update-config` - Configure the Claude Code harness via settings.json - hooks, permissions, environment variables and other automated behaviours.
-- `vercel-labs/skills:find-skills` - Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilitie
+- `vercel-labs/skills:find-skills` - Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capab
 - `workflow-authoring` - Reference for writing a Workflow tool script that orchestrates multiple subagents - script API, resume, quality patterns, worked examples.

@@ -47,7 +47,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:cost-governance`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-cost/skills/cost-governance --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree d375d0335dc01d5adff2caddaef2f495ce9471c9596928b12e703e5792470939 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-cost/skills/cost-governance --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree d375d0335dc01d5adff2caddaef2f495ce9471c9596928b12e703e5792470939 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

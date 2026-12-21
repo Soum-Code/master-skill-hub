@@ -62,7 +62,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/knowledge-work-plugins:customer-escalation`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-escalation --commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25 --expect-tree 76cbe08aa4f6d796589d8981d8cc351966357dedc24cd6077d03e5aa58e71c86 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/knowledge-work-plugins --path customer-support/skills/customer-escalation --commit cda82fc853026cda5cfac488ea6d931cf5c89859 --expect-tree 76cbe08aa4f6d796589d8981d8cc351966357dedc24cd6077d03e5aa58e71c86 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

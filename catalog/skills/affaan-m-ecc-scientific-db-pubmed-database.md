@@ -46,7 +46,7 @@ The skill's own section headings, in order:
 - [affaan-m/ECC:scientific-db-uspto-database](affaan-m-ecc-scientific-db-uspto-database.md) - USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assign
 - [affaan-m/ECC:scientific-pkg-gget](affaan-m-ecc-scientific-pkg-gget.md) - gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrich
 - [affaan-m/ECC:scientific-thinking-literature-review](affaan-m-ecc-scientific-thinking-literature-review.md) - Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including se
-- [affaan-m/ECC:exa-search](affaan-m-ecc-exa-search.md) - Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code exampl
+- [google-gemini/gemini-skills:gemini-embeddings-rag](google-gemini-gemini-skills-gemini-embeddings-rag.md) - Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searchin
 
 ## Invoke / install
 

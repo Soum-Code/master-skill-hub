@@ -1,6 +1,6 @@
 # find-skills
 
-> Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+> Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.
 
 | | |
 |---|---|
@@ -10,11 +10,11 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
 | **License** | MIT |
-| **Size** | 142 lines in SKILL.md, 1 file(s) |
+| **Size** | 143 lines in SKILL.md, 1 file(s) |
 
 ## When to use it
 
-- This skill should be used when the user is looking for functionality that might exist as an installable skill.
+- Use when the user asks to find or install a skill, or asks whether one exists for a task.
 
 ## What it says up front
 
@@ -47,15 +47,15 @@ The skill's own section headings, in order:
 
 ## Related skills
 
-- [google-gemini/gemini-cli:skill-creator](google-gemini-gemini-cli-skill-creator.md) - Guide for creating effective skills. This skill should be used when users want to create a new skill (or updat
 - [affaan-m/ECC:ecc-guide](affaan-m-ecc-ecc-guide.md) - Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install 
 - [affaan-m/ECC:skill-scout](affaan-m-ecc-skill-scout.md) - Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the us
-- [anthropics/claude-plugins-official:example-skill](anthropics-claude-plugins-official-example-skill.md) - This skill should be used when the user asks to "demonstrate skills", "show skill format", "create a skill tem
+- [google-gemini/gemini-cli:skill-creator](google-gemini-gemini-cli-skill-creator.md) - Guide for creating effective skills. This skill should be used when users want to create a new skill (or updat
+- [bm:quick](bm-quick.md) - Execute a quick task with GSD guarantees (atomic commits, state tracking) but skip optional agents
 
 ## Invoke / install
 
 - Invoke: `/vercel-labs/skills:find-skills`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit 5a6667828c196eb777dd1dc55189464b6f08a333 --expect-tree 3345a412fa273126511a93c88265e62d62e2a21e808b99e83333cac20a96df79 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/skills --path skills/find-skills --commit fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75 --expect-tree 15eea0029a8b963aa7f5522deb59e4f395fc24a9e3b7cab03ce8ee1691fdf300 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

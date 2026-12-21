@@ -56,13 +56,13 @@ The skill's own section headings, in order:
 
 - [microsoft/skills:azure-ai-openai-dotnet](microsoft-skills-azure-ai-openai-dotnet.md) - Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embe
 - [microsoft/skills:azure-eventhub-dotnet](microsoft-skills-azure-eventhub-dotnet.md) - Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient
-- [google-gemini/gemini-skills:gemini-live-api-dev](google-gemini-gemini-skills-gemini-live-api-dev.md) - Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migr
 - [microsoft/skills:azure-ai-projects-dotnet](microsoft-skills-azure-ai-projects-dotnet.md) - Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections,
+- [microsoft/skills:azure-eventgrid-dotnet](microsoft-skills-azure-eventgrid-dotnet.md) - Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use f
 
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-ai-voicelive-dotnet`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 6e81899a41c44bb93cef80907dbbf0d70ba7af46f848aea3ac0260e48acd627f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree 6e81899a41c44bb93cef80907dbbf0d70ba7af46f848aea3ac0260e48acd627f --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -10,7 +10,7 @@
 | **Status** | verified (vetted at pinned commit) |
 | **Origin** | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
 | **License** | Apache-2.0 |
-| **Size** | 331 lines in SKILL.md, 2 file(s) |
+| **Size** | 344 lines in SKILL.md, 2 file(s) |
 
 ## When to use it
 
@@ -56,7 +56,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:rfq-to-quote`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree 5e3696d68a931b2882b5d7a79af4c47f8763c515a07653a0c67dadf9b31e878f --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/rfq-to-quote --commit c9308d8f85c0dd11919e9c9620743e5246980241 --expect-tree ad284d529253c96682b7007d4e8d9f66a24dba5c626ed410364302408a58446e --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

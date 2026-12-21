@@ -2,7 +2,7 @@
 
 Process design, capacity planning, vendor management, status reports, change management.
 
-26 skill(s). Back to the [catalog](../README.md).
+27 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -24,6 +24,7 @@ Process design, capacity planning, vendor management, status reports, change man
 | [`anthropics/claude-plugins-official:supplier-quote-request`](../skills/anthropics-claude-plugins-official-supplier-quote-request.md) | Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the demand picture, the quality clause list, commercial te | verified |
 | [`anthropics/knowledge-work-plugins:draft-response`](../skills/anthropics-knowledge-work-plugins-draft-response.md) | Draft a professional customer-facing response tailored to the situation and relationship. Use when answering a product question, responding to an escalation or outage, de | verified |
 | [`finance:close-management`](../skills/finance-close-management.md) | Manage the month-end close process with task sequencing, dependencies, and status tracking. Use when planning the close calendar, tracking close progress, identifying blo | installed |
+| [`leonxlnx/taste-skill:taste-style-operations`](../skills/leonxlnx-taste-skill-taste-style-operations.md) | Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review. | verified |
 | [`microsoft/skills:aks-cost-optimization`](../skills/microsoft-skills-aks-cost-optimization.md) | Analyze advanced AKS cost efficiency. WHEN: "AKS NAP readiness", "AKS bin packing", "AKS node scaling bottleneck", "AKS blocked scale-down", "AKS storage cost". DO NOT US | verified |
 | [`microsoft/skills:aks-known-issues`](../skills/microsoft-skills-aks-known-issues.md) | Lookup documented AKS fixes only when the prompt includes an exact catalog signature and all of its qualifiers: VMCannotFitEphemeralOSDisk; NodePoolMcVersionIncompatible; | verified |
 | [`microsoft/skills:cost-optimization`](../skills/microsoft-skills-cost-optimization.md) | Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: "optimize Azure costs", "reduce cloud spending", "rightsize resources", "find idle reso | verified |

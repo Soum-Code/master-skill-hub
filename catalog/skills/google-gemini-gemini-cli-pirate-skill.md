@@ -28,14 +28,10 @@
 
 - Declares no pre-approved tools; Claude asks as usual.
 
-## Related skills
-
-- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for 
-
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:pirate-skill`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit 1ae374fd57f77d95d0860c506b7e0c235cc0e085 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/sdk/test-data/skills/pirate-skill --commit 84cf74b131c2fce9c57d6f7aa7fff2602149b146 --expect-tree 38089d7351b1552b18fde19f917aeba97746ebfcec4a10f728f25dd2282f4c88 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

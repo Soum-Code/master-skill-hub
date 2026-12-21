@@ -59,7 +59,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/anthropics/claude-plugins-official:root-cause-capa`
-- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/root-cause-capa --commit 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a --expect-tree 73cc288c68a7e423b1719e68a2148781a245abcffd58ee9d305d694ea19c8738 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py anthropics/claude-plugins-official --path plugins/claude-for-manufacturing/skills/root-cause-capa --commit c9308d8f85c0dd11919e9c9620743e5246980241 --expect-tree 73cc288c68a7e423b1719e68a2148781a245abcffd58ee9d305d694ea19c8738 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -71,7 +71,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:azure-ai-openai-dotnet`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 2032bca0c465bb8d3e27cdb2977158df0834bc04889fbeb5a43c87d337058ca0 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree 2032bca0c465bb8d3e27cdb2977158df0834bc04889fbeb5a43c87d337058ca0 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

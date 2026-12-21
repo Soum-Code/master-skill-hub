@@ -35,6 +35,18 @@
 - `huggingface/skills:hf-space-artifact` - Create and publish a Hugging Face Space as a live, shareable artifact: dashboards, charts, interactive reports, games, browser-ML demos (static HTML/JS, Transformers.js) or Python/GPU apps (
 - `huggingface/skills:hf-space-static` - Publish or update a static HTML/CSS/JS website, report, or browser artifact on Hugging Face Spaces. Use only when the user asks to host, deploy, or update a static page or client-side web ar
 - `impeccable:impeccable` - Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface.
+- `leonxlnx/taste-skill:taste-brand-mark` - Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.
+- `leonxlnx/taste-skill:taste-data-picture` - Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities or events.
+- `leonxlnx/taste-skill:taste-illustrate` - Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for a photographic page.
+- `leonxlnx/taste-skill:taste-mascot` - Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide.
+- `leonxlnx/taste-skill:taste-style-character` - Use with character directions in Taste Skill for original figures that teach an interaction or react to state.
+- `leonxlnx/taste-skill:taste-style-index` - Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule.
+- `leonxlnx/taste-skill:taste-style-objects` - Use with object directions in Taste Skill for a product, material sample or still life.
+- `leonxlnx/taste-skill:taste-style-photographic` - Frame photos or film for Taste Skill on phones and desktops.
+- `leonxlnx/taste-skill:taste-style-print` - Use with print directions in Taste Skill for posters, publications and invitations.
+- `leonxlnx/taste-skill:taste-style-signal` - Use with signal directions in Taste Skill for software marketing, sound and data examples.
+- `leonxlnx/taste-skill:taste-style-space` - Frame architecture, venues and routes in Taste Skill.
+- `leonxlnx/taste-skill:taste-style-type` - Use for type directions in Taste Skill and pages led by lettering.
 - `openai/skills:figma` - Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, n
 - `openai/skills:figma-code-connect-components` - Connects Figma design components to code components using Code Connect mapping tools. Use when user says "code connect", "connect this component to code", "map this component", "link compone
 - `openai/skills:figma-create-new-file` - Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan resolution via whoami i

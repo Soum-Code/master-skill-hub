@@ -58,15 +58,15 @@ The skill's own section headings, in order:
 
 ## Related skills
 
-- [vercel-labs/agent-browser:agent-browser](vercel-labs-agent-browser-agent-browser.md) - Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating 
 - [vercel-labs/agent-browser:electron](vercel-labs-agent-browser-electron.md) - Automate Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify, etc.) using agent-browser via
 - [vercel-labs/agent-browser:agentcore](vercel-labs-agent-browser-agentcore.md) - Run agent-browser on AWS Bedrock AgentCore cloud browsers. Use when the user wants to use AgentCore, run brows
+- [vercel-labs/agent-browser:agent-browser](vercel-labs-agent-browser-agent-browser.md) - Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating 
 - [agent-browser](agent-browser.md) - Fast browser automation CLI for AI agents (vercel-labs/agent-browser). Use when the user asks to interact with
 
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-browser:slack`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/slack --commit d0f06133e8e30f699c6ac7d435e4dd04c899beea --expect-tree c0326012821de932a827a916121d9045c83e2b97df5fff911e70ecb21ec9b3e0 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/slack --commit 04a1760c08d130cb8d2da1073d1f9cb5a7b6503d --expect-tree c0326012821de932a827a916121d9045c83e2b97df5fff911e70ecb21ec9b3e0 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

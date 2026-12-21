@@ -53,13 +53,13 @@ The skill's own section headings, in order:
 
 - [microsoft/skills:skill-creator](microsoft-skills-skill-creator.md) - Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry service
 - [affaan-m/ECC:skill-scout](affaan-m-ecc-skill-scout.md) - Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the us
-- [vercel-labs/skills:find-skills](vercel-labs-skills-find-skills.md) - Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for 
 - [google-gemini/gemini-cli:pr-address-comments](google-gemini-gemini-cli-pr-address-comments.md) - Use this skill if the user asks you to help them address GitHub PR comments for their current branch of the Ge
+- [anthropics/claude-plugins-official:example-skill](anthropics-claude-plugins-official-example-skill.md) - This skill should be used when the user asks to "demonstrate skills", "show skill format", "create a skill tem
 
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:skill-creator`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/core/src/skills/builtin/skill-creator --commit 1ae374fd57f77d95d0860c506b7e0c235cc0e085 --expect-tree b196c180b23f9d706b05bf8f98447fb15fdbe2add6b3c05fe0464aaaa5d4cd33 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path packages/core/src/skills/builtin/skill-creator --commit 84cf74b131c2fce9c57d6f7aa7fff2602149b146 --expect-tree b196c180b23f9d706b05bf8f98447fb15fdbe2add6b3c05fe0464aaaa5d4cd33 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

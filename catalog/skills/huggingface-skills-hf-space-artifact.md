@@ -49,7 +49,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-space-artifact`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-space-artifact --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree d390c3f3a39a6c50383f0dc7b1b17d65afba804130cf05e04ded4d1d8ce0008b --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-space-artifact --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree d390c3f3a39a6c50383f0dc7b1b17d65afba804130cf05e04ded4d1d8ce0008b --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

@@ -2,7 +2,7 @@
 
 Phase/milestone based project execution - plan, discuss, execute, verify, ship (GSD / Buildomator style).
 
-86 skill(s). Back to the [catalog](../README.md).
+87 skill(s). Back to the [catalog](../README.md).
 
 | Skill | What it does | Status |
 |---|---|---|
@@ -89,6 +89,7 @@ Phase/milestone based project execution - plan, discuss, execute, verify, ship (
 | [`bm:validate-phase`](../skills/bm-validate-phase.md) | Retroactively audit and fill Nyquist validation gaps for a completed phase | installed |
 | [`bm:verify-work`](../skills/bm-verify-work.md) | Validate built features through conversational UAT | installed |
 | [`bm:workstreams`](../skills/bm-workstreams.md) | Manage parallel workstreams — list, create, switch, status, progress, complete, and resume | installed |
+| [`leonxlnx/taste-skill:taste-style-workspace`](../skills/leonxlnx-taste-skill-taste-style-workspace.md) | Use with workspace directions in Taste Skill for editors, settings, dashboards and queues. | verified |
 | [`microsoft/skills:cost-estimation`](../skills/microsoft-skills-cost-estimation.md) | Forecast Azure spend and price planned resources or workloads. WHEN: "forecast Azure spending", "project next month cost", "compare forecast to my planning target", "how  | verified |
 | [`openai/skills:define-goal`](../skills/openai-skills-define-goal.md) | Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success cri | verified |
 | [`product-management:sprint-planning`](../skills/product-management-sprint-planning.md) | Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kicking off a new sprint, sizing a backlog against team availability (accounti | installed |

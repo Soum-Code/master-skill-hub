@@ -44,6 +44,10 @@ The skill's own section headings, in order:
 
 - Declares no pre-approved tools; Claude asks as usual.
 
+## Related skills
+
+- [leonxlnx/taste-skill:taste-style-character](leonxlnx-taste-skill-taste-style-character.md) - Use with character directions in Taste Skill for original figures that teach an interaction or react to state.
+
 ## Invoke / install
 
 - Invoke: `/affaan-m/ECC:blender-motion-state-inspection`

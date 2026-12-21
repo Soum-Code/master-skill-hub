@@ -56,10 +56,10 @@ The skill's own section headings, in order:
 
 ## Related skills
 
+- [google-gemini/gemini-skills:gemini-embeddings-rag](google-gemini-gemini-skills-gemini-embeddings-rag.md) - Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searchin
 - [modelcontextprotocol/specification:search-mcp-github](modelcontextprotocol-specification-search-mcp-github.md) - Search MCP PRs, issues, and discussions across the modelcontextprotocol GitHub org
 - [productivity:memory-management](productivity-memory-management.md) - Two-tier memory system that makes Claude a true workplace collaborator. Decodes shorthand, acronyms, nicknames
 - [productivity:task-management](productivity-task-management.md) - Simple task management using a shared TASKS.md file. Reference this when the user asks about their tasks, want
-- [affaan-m/ECC:project-flow-ops](affaan-m-ecc-project-flow-ops.md) - Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and
 
 ## Invoke / install
 

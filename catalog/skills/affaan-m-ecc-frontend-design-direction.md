@@ -48,7 +48,7 @@ The skill's own section headings, in order:
 - [openai/skills:figma-implement-design](openai-skills-figma-implement-design.md) - Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementin
 - [example-skills:frontend-design](example-skills-frontend-design.md) - Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w
 - [frontend-design:frontend-design](frontend-design-frontend-design.md) - Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps w
-- [affaan-m/ECC:frontend-patterns](affaan-m-ecc-frontend-patterns.md) - Frontend development patterns for React, Next.js, state management, performance optimization, and UI best prac
+- [leonxlnx/taste-skill:taste-copywriting](leonxlnx-taste-skill-taste-copywriting.md) - Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product desc
 
 ## Invoke / install
 

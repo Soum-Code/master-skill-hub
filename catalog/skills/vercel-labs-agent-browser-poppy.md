@@ -46,7 +46,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/vercel-labs/agent-browser:poppy`
-- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/poppy --commit d0f06133e8e30f699c6ac7d435e4dd04c899beea --expect-tree 41cbc8262896f562c7cc3445a9b78d649d7f6df614adb9e5704025d9ecdfcf20 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py vercel-labs/agent-browser --path skill-data/poppy --commit 04a1760c08d130cb8d2da1073d1f9cb5a7b6503d --expect-tree 41cbc8262896f562c7cc3445a9b78d649d7f6df614adb9e5704025d9ecdfcf20 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

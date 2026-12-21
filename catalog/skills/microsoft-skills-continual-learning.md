@@ -52,7 +52,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:continual-learning`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/continual-learning --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree 10b9af8687d649b3e84a5fc675000659c9d3f04192e5c2aed950f3fa0ea313d1 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/continual-learning --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree 10b9af8687d649b3e84a5fc675000659c9d3f04192e5c2aed950f3fa0ea313d1 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

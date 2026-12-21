@@ -70,7 +70,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:transformers-js`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/transformers-js --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 86a55d4e08a97843c1e997b1b291e3b18d32fbd27895eade5ed976f1e208e6ce --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/transformers-js --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree 86a55d4e08a97843c1e997b1b291e3b18d32fbd27895eade5ed976f1e208e6ce --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

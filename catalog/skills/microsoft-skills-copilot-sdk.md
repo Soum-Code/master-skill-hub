@@ -68,12 +68,12 @@ The skill's own section headings, in order:
 - [affaan-m/ECC:search-first](affaan-m-ecc-search-first.md) - Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before wr
 - [example-skills:mcp-builder](example-skills-mcp-builder.md) - Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with externa
 - [affaan-m/ECC:mcp-server-patterns](affaan-m-ecc-mcp-server-patterns.md) - Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HT
-- [google-gemini/gemini-skills:gemini-live-api-dev](google-gemini-gemini-skills-gemini-live-api-dev.md) - Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migr
+- [affaan-m/ECC:error-handling](affaan-m-ecc-error-handling.md) - Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, r
 
 ## Invoke / install
 
 - Invoke: `/microsoft/skills:copilot-sdk`
-- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/copilot-sdk --commit 97ff865966d669c47be27703977f30df64d3533b --expect-tree bc7427d5af874029378a9574bd4d8885d798614e03f9ef9c2b9cc8835ec15af7 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py microsoft/skills --path .github/skills/copilot-sdk --commit a50fc3f32c922763fef923d8ce4623fd5badbf73 --expect-tree bc7427d5af874029378a9574bd4d8885d798614e03f9ef9c2b9cc8835ec15af7 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

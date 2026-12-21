@@ -33,6 +33,7 @@
 - `anthropics/skills:pptx` - Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or ext
 - `bm:session-report` - Generate a session report with token usage estimates, work summary, and outcomes
 - `frontend-slides` - Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slide
+- `leonxlnx/taste-skill:taste-copywriting` - Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise 
 - `microsoft/skills:kql` - KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns, serialization, mem
 - `openai/skills:pdf` - Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`
 - `vercel-labs/agent-skills:writing-guidelines` - Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check this page against the w

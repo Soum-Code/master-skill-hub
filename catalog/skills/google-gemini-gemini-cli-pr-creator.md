@@ -45,7 +45,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/google-gemini/gemini-cli:pr-creator`
-- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/pr-creator --commit 1ae374fd57f77d95d0860c506b7e0c235cc0e085 --expect-tree 8127a16bc3f8e2b1b68d9f8efaea6141888ff156552705ecefb06887864e79db --apply`
+- Install: `python skills/skill-vetter/scripts/install.py google-gemini/gemini-cli --path .gemini/skills/pr-creator --commit 84cf74b131c2fce9c57d6f7aa7fff2602149b146 --expect-tree 8127a16bc3f8e2b1b68d9f8efaea6141888ff156552705ecefb06887864e79db --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

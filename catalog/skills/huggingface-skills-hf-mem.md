@@ -37,7 +37,7 @@
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-mem`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path skills/hf-mem --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree d68b21de2727a32e81b41b46d16f8c5c04194d2ea5625ed2851d2a58833414fd --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._

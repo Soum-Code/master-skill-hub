@@ -49,7 +49,7 @@ The skill's own section headings, in order:
 ## Invoke / install
 
 - Invoke: `/huggingface/skills:hf-jobs`
-- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-jobs --commit b6c2970abe68217cdca8236c92c1cb82cbb1b0c7 --expect-tree 6bf6f3c03e552b8fd597a256b30070b6b969dc6498e573949639a8f40f35bc92 --apply`
+- Install: `python skills/skill-vetter/scripts/install.py huggingface/skills --path mcp-skills/review/legacy/hf-jobs --commit a36995947892afcd42e27f168c9d9962f54ff273 --expect-tree 6bf6f3c03e552b8fd597a256b30070b6b969dc6498e573949639a8f40f35bc92 --apply`
 
 ---
 _Generated from the skill's own metadata by [master-skill-hub](https://github.com/Soum-Code/master-skill-hub). Nothing here is hand-written opinion._
